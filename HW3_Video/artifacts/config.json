@@ -1,0 +1,128 @@
+{
+  "seed": 17,
+  "device": "NVIDIA GeForce RTX 4060 Ti",
+  "torch": "2.8.0+cu128",
+  "amp": "torch.bfloat16",
+  "data": {
+    "dataset": "sayakpaul/ucf101-subset",
+    "revision": "b9984b8d2a95e4a1879e1b071e9433858d0bc24a",
+    "split_seed": 17,
+    "split": "regrouped by UCF group"
+  },
+  "classes": [
+    "ApplyEyeMakeup",
+    "ApplyLipstick",
+    "Archery",
+    "BabyCrawling",
+    "BalanceBeam",
+    "BandMarching",
+    "BaseballPitch",
+    "Basketball",
+    "BasketballDunk",
+    "BenchPress"
+  ],
+  "counts": {
+    "train": 240,
+    "val": 77,
+    "test": 83
+  },
+  "clips_with_avi_frame_count_mismatch": 11,
+  "models": {
+    "dino": {
+      "id": "facebook/dinov2-small",
+      "revision": "ed25f3a31f01632728cabb09d1542f84ab7b0056"
+    },
+    "videomae": {
+      "id": "MCG-NJU/videomae-base-finetuned-kinetics",
+      "revision": "488eb9a0565f257b32866000305c8178965eb9f6"
+    },
+    "raft": "Raft_Small_Weights.C_T_V2"
+  },
+  "frames": 16,
+  "anchor_index_zero_based": 8,
+  "image_side": 224,
+  "training": {
+    "single": {
+      "lr": [
+        0.003,
+        0.01
+      ],
+      "steps": 100,
+      "batch": 32,
+      "validate_every": 10
+    },
+    "mean": {
+      "lr": [
+        0.003,
+        0.01
+      ],
+      "steps": 100,
+      "batch": 32,
+      "validate_every": 10
+    },
+    "gru": {
+      "lr": [
+        0.001,
+        0.003
+      ],
+      "steps": 100,
+      "batch": 32,
+      "validate_every": 10
+    },
+    "videomae": {
+      "lr": [
+        0.0001,
+        0.0003
+      ],
+      "steps": 50,
+      "batch": 4,
+      "validate_every": 10
+    }
+  },
+  "optimizer": {
+    "name": "AdamW",
+    "weight_decay": 0.01,
+    "clip_norm": 5.0
+  },
+  "checkpoint_selection": "max validation macro recall; min validation cross-entropy",
+  "selected": {
+    "single": {
+      "lr": 0.01,
+      "step": 70,
+      "val_macro_recall": 0.9482143521308899,
+      "val_loss": 0.4003371000289917,
+      "parameters": 3850
+    },
+    "mean": {
+      "lr": 0.003,
+      "step": 40,
+      "val_macro_recall": 0.9357143640518188,
+      "val_loss": 1.5374372005462646,
+      "parameters": 3850
+    },
+    "gru": {
+      "lr": 0.003,
+      "step": 90,
+      "val_macro_recall": 0.9339286088943481,
+      "val_loss": 0.256385862827301,
+      "parameters": 198666
+    },
+    "videomae": {
+      "lr": 0.0003,
+      "step": 50,
+      "val_macro_recall": 1.0,
+      "val_loss": 0.01886468194425106,
+      "parameters": 7096330,
+      "changed_last_block_tensors": 15,
+      "changed_norm_tensors": 2
+    }
+  },
+  "flow": {
+    "side": 256,
+    "frames": 8,
+    "grid_min": 32,
+    "grid_max": 224,
+    "grid_step": 32,
+    "fb_threshold": 3
+  }
+}

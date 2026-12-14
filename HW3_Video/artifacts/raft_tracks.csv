@@ -1,0 +1,4 @@
+﻿video,true,first_frame,last_frame,points,survived,lost_by_boundary,lost_by_fb_error,median_fb_px,p90_fb_px,mean_global_shift_px,p90_residual_motion_px,median_track_displacement_px,single,mean,gru,videomae
+v_BabyCrawling_g08_c02,BabyCrawling,51,58,49,48,0,1,0.24286971986293793,0.7930341958999634,1.8968466520309448,3.918738603591919,11.964466094970703,BabyCrawling,BabyCrawling,BabyCrawling,BabyCrawling
+v_BaseballPitch_g01_c04,BaseballPitch,48,55,49,47,0,2,0.07271674275398254,0.17798684537410736,0.47791844606399536,0.1959758847951889,2.4206161499023438,Archery,Basketball,Archery,BaseballPitch
+v_BandMarching_g20_c04,BandMarching,78,85,49,47,0,2,0.20495061576366425,0.5000255703926086,0.7485372424125671,0.7953883409500122,5.0837178230285645,BandMarching,BandMarching,BandMarching,BandMarching

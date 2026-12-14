@@ -1,0 +1,4816 @@
+{
+  "source": {
+    "dataset": "sayakpaul/ucf101-subset",
+    "revision": "b9984b8d2a95e4a1879e1b071e9433858d0bc24a",
+    "split_seed": 17,
+    "split": "regrouped by UCF group"
+  },
+  "seed": 17,
+  "clips_per_class": 4,
+  "base_model": "HuggingFaceTB/SmolVLM-256M-Instruct",
+  "base_revision": "d039ab0d4b9311b617e8ffec1d06c8464364aeb3",
+  "checkpoint": "weights/connector_lora.safetensors",
+  "classes": [
+    "ApplyEyeMakeup",
+    "ApplyLipstick",
+    "Archery",
+    "BabyCrawling",
+    "BalanceBeam",
+    "BandMarching",
+    "BaseballPitch",
+    "Basketball",
+    "BasketballDunk",
+    "BenchPress"
+  ],
+  "prompts": {
+    "number": {
+      "question": "What action is shown in the image sequence? Answer with the class number only. 1: Apply Eye Makeup | 2: Apply Lipstick | 3: Archery | 4: Baby Crawling | 5: Balance Beam | 6: Band Marching | 7: Baseball Pitch | 8: Basketball | 9: Basketball Dunk | 10: Bench Press",
+      "answers": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ]
+    },
+    "described-number": {
+      "question": "What action is shown in the image sequence? Answer with the class number only. 1: apply eye shadow or eyeliner around an eye | 2: apply lipstick to the lips | 3: draw a bow and shoot an arrow | 4: a baby moves on hands and knees | 5: a gymnast performs on a narrow raised beam | 6: a band marches while playing musical instruments | 7: a pitcher throws a baseball toward home plate | 8: dribble or shoot a basketball from the court | 9: jump and push a basketball down through the hoop | 10: lie on a bench and press a barbell upward",
+      "answers": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ]
+    },
+    "name": {
+      "question": "What action is shown in the image sequence? Answer using the exact action name only. 1: applying eye makeup | 2: applying lipstick | 3: archery | 4: baby crawling | 5: balance beam gymnastics | 6: marching band | 7: baseball pitching | 8: playing basketball | 9: basketball dunk | 10: bench pressing",
+      "answers": [
+        "applying eye makeup",
+        "applying lipstick",
+        "archery",
+        "baby crawling",
+        "balance beam gymnastics",
+        "marching band",
+        "baseball pitching",
+        "playing basketball",
+        "basketball dunk",
+        "bench pressing"
+      ]
+    },
+    "description": {
+      "question": "What action is shown in the image sequence? Answer using the exact action description only. 1: apply eye shadow or eyeliner around an eye | 2: apply lipstick to the lips | 3: draw a bow and shoot an arrow | 4: a baby moves on hands and knees | 5: a gymnast performs on a narrow raised beam | 6: a band marches while playing musical instruments | 7: a pitcher throws a baseball toward home plate | 8: dribble or shoot a basketball from the court | 9: jump and push a basketball down through the hoop | 10: lie on a bench and press a barbell upward",
+      "answers": [
+        "apply eye shadow or eyeliner around an eye",
+        "apply lipstick to the lips",
+        "draw a bow and shoot an arrow",
+        "a baby moves on hands and knees",
+        "a gymnast performs on a narrow raised beam",
+        "a band marches while playing musical instruments",
+        "a pitcher throws a baseball toward home plate",
+        "dribble or shoot a basketball from the court",
+        "jump and push a basketball down through the hoop",
+        "lie on a bench and press a barbell upward"
+      ]
+    }
+  },
+  "selection_metric": "total correct across all four conditions, then mean reciprocal rank, then rule order",
+  "candidate_summary": [
+    {
+      "rule": {
+        "prompt": "number",
+        "end_of_utterance": true,
+        "normalize_by_length": false,
+        "gray_weight": 0.0
+      },
+      "correct": 17,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 5,
+          "accuracy": 0.125,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 5,
+          "accuracy": 0.125,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 5,
+          "accuracy": 0.125,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 2,
+          "accuracy": 0.05,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.296934523809524
+    },
+    {
+      "rule": {
+        "prompt": "number",
+        "end_of_utterance": true,
+        "normalize_by_length": false,
+        "gray_weight": 0.5
+      },
+      "correct": 10,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 0,
+          "accuracy": 0.0,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 4,
+          "accuracy": 0.1,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 3,
+          "accuracy": 0.075,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 3,
+          "accuracy": 0.075,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.27884672619047646
+    },
+    {
+      "rule": {
+        "prompt": "number",
+        "end_of_utterance": true,
+        "normalize_by_length": false,
+        "gray_weight": 1.0
+      },
+      "correct": 18,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 1,
+          "accuracy": 0.025,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 6,
+          "accuracy": 0.15,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 6,
+          "accuracy": 0.15,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 5,
+          "accuracy": 0.125,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.2999801587301591
+    },
+    {
+      "rule": {
+        "prompt": "number",
+        "end_of_utterance": true,
+        "normalize_by_length": true,
+        "gray_weight": 0.0
+      },
+      "correct": 17,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 5,
+          "accuracy": 0.125,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 5,
+          "accuracy": 0.125,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 5,
+          "accuracy": 0.125,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 2,
+          "accuracy": 0.05,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.3052058531746032
+    },
+    {
+      "rule": {
+        "prompt": "number",
+        "end_of_utterance": true,
+        "normalize_by_length": true,
+        "gray_weight": 0.5
+      },
+      "correct": 11,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 0,
+          "accuracy": 0.0,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 4,
+          "accuracy": 0.1,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 4,
+          "accuracy": 0.1,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 3,
+          "accuracy": 0.075,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.2841617063492067
+    },
+    {
+      "rule": {
+        "prompt": "number",
+        "end_of_utterance": true,
+        "normalize_by_length": true,
+        "gray_weight": 1.0
+      },
+      "correct": 15,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 1,
+          "accuracy": 0.025,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 5,
+          "accuracy": 0.125,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 5,
+          "accuracy": 0.125,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 4,
+          "accuracy": 0.1,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.2835342261904766
+    },
+    {
+      "rule": {
+        "prompt": "number",
+        "end_of_utterance": false,
+        "normalize_by_length": false,
+        "gray_weight": 0.0
+      },
+      "correct": 28,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 6,
+          "accuracy": 0.15,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 7,
+          "accuracy": 0.175,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 9,
+          "accuracy": 0.225,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 6,
+          "accuracy": 0.15,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.34933035714285754
+    },
+    {
+      "rule": {
+        "prompt": "number",
+        "end_of_utterance": false,
+        "normalize_by_length": false,
+        "gray_weight": 0.5
+      },
+      "correct": 29,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 5,
+          "accuracy": 0.125,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 11,
+          "accuracy": 0.275,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 7,
+          "accuracy": 0.175,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 6,
+          "accuracy": 0.15,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.37342757936507986
+    },
+    {
+      "rule": {
+        "prompt": "number",
+        "end_of_utterance": false,
+        "normalize_by_length": false,
+        "gray_weight": 1.0
+      },
+      "correct": 21,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 5,
+          "accuracy": 0.125,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 6,
+          "accuracy": 0.15,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 5,
+          "accuracy": 0.125,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 5,
+          "accuracy": 0.125,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.34656498015873055
+    },
+    {
+      "rule": {
+        "prompt": "number",
+        "end_of_utterance": false,
+        "normalize_by_length": true,
+        "gray_weight": 0.0
+      },
+      "correct": 28,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 6,
+          "accuracy": 0.15,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 7,
+          "accuracy": 0.175,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 9,
+          "accuracy": 0.225,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 6,
+          "accuracy": 0.15,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.3473363095238099
+    },
+    {
+      "rule": {
+        "prompt": "number",
+        "end_of_utterance": false,
+        "normalize_by_length": true,
+        "gray_weight": 0.5
+      },
+      "correct": 30,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 5,
+          "accuracy": 0.125,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 11,
+          "accuracy": 0.275,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 7,
+          "accuracy": 0.175,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 7,
+          "accuracy": 0.175,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.3747594246031752
+    },
+    {
+      "rule": {
+        "prompt": "number",
+        "end_of_utterance": false,
+        "normalize_by_length": true,
+        "gray_weight": 1.0
+      },
+      "correct": 19,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 5,
+          "accuracy": 0.125,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 4,
+          "accuracy": 0.1,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 5,
+          "accuracy": 0.125,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 5,
+          "accuracy": 0.125,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.3418154761904765
+    },
+    {
+      "rule": {
+        "prompt": "described-number",
+        "end_of_utterance": true,
+        "normalize_by_length": false,
+        "gray_weight": 0.0
+      },
+      "correct": 14,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 4,
+          "accuracy": 0.1,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 4,
+          "accuracy": 0.1,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 5,
+          "accuracy": 0.125,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 1,
+          "accuracy": 0.025,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.2938442460317462
+    },
+    {
+      "rule": {
+        "prompt": "described-number",
+        "end_of_utterance": true,
+        "normalize_by_length": false,
+        "gray_weight": 0.5
+      },
+      "correct": 11,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 2,
+          "accuracy": 0.05,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 3,
+          "accuracy": 0.075,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 5,
+          "accuracy": 0.125,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 1,
+          "accuracy": 0.025,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.28195436507936544
+    },
+    {
+      "rule": {
+        "prompt": "described-number",
+        "end_of_utterance": true,
+        "normalize_by_length": false,
+        "gray_weight": 1.0
+      },
+      "correct": 12,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 3,
+          "accuracy": 0.075,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 2,
+          "accuracy": 0.05,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 3,
+          "accuracy": 0.075,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 4,
+          "accuracy": 0.1,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.2802876984126986
+    },
+    {
+      "rule": {
+        "prompt": "described-number",
+        "end_of_utterance": true,
+        "normalize_by_length": true,
+        "gray_weight": 0.0
+      },
+      "correct": 14,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 4,
+          "accuracy": 0.1,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 4,
+          "accuracy": 0.1,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 5,
+          "accuracy": 0.125,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 1,
+          "accuracy": 0.025,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.29270585317460335
+    },
+    {
+      "rule": {
+        "prompt": "described-number",
+        "end_of_utterance": true,
+        "normalize_by_length": true,
+        "gray_weight": 0.5
+      },
+      "correct": 11,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 2,
+          "accuracy": 0.05,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 3,
+          "accuracy": 0.075,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 5,
+          "accuracy": 0.125,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 1,
+          "accuracy": 0.025,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.28031498015873046
+    },
+    {
+      "rule": {
+        "prompt": "described-number",
+        "end_of_utterance": true,
+        "normalize_by_length": true,
+        "gray_weight": 1.0
+      },
+      "correct": 15,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 3,
+          "accuracy": 0.075,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 3,
+          "accuracy": 0.075,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 4,
+          "accuracy": 0.1,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 5,
+          "accuracy": 0.125,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.2909151785714288
+    },
+    {
+      "rule": {
+        "prompt": "described-number",
+        "end_of_utterance": false,
+        "normalize_by_length": false,
+        "gray_weight": 0.0
+      },
+      "correct": 21,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 5,
+          "accuracy": 0.125,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 6,
+          "accuracy": 0.15,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 5,
+          "accuracy": 0.125,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 5,
+          "accuracy": 0.125,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.31951140873015915
+    },
+    {
+      "rule": {
+        "prompt": "described-number",
+        "end_of_utterance": false,
+        "normalize_by_length": false,
+        "gray_weight": 0.5
+      },
+      "correct": 26,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 4,
+          "accuracy": 0.1,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 9,
+          "accuracy": 0.225,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 7,
+          "accuracy": 0.175,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 6,
+          "accuracy": 0.15,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.3554216269841274
+    },
+    {
+      "rule": {
+        "prompt": "described-number",
+        "end_of_utterance": false,
+        "normalize_by_length": false,
+        "gray_weight": 1.0
+      },
+      "correct": 19,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 6,
+          "accuracy": 0.15,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 4,
+          "accuracy": 0.1,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 4,
+          "accuracy": 0.1,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 5,
+          "accuracy": 0.125,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.3400669642857145
+    },
+    {
+      "rule": {
+        "prompt": "described-number",
+        "end_of_utterance": false,
+        "normalize_by_length": true,
+        "gray_weight": 0.0
+      },
+      "correct": 21,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 5,
+          "accuracy": 0.125,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 6,
+          "accuracy": 0.15,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 5,
+          "accuracy": 0.125,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 5,
+          "accuracy": 0.125,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.31996775793650845
+    },
+    {
+      "rule": {
+        "prompt": "described-number",
+        "end_of_utterance": false,
+        "normalize_by_length": true,
+        "gray_weight": 0.5
+      },
+      "correct": 26,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 4,
+          "accuracy": 0.1,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 8,
+          "accuracy": 0.2,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 9,
+          "accuracy": 0.225,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 5,
+          "accuracy": 0.125,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.35449404761904835
+    },
+    {
+      "rule": {
+        "prompt": "described-number",
+        "end_of_utterance": false,
+        "normalize_by_length": true,
+        "gray_weight": 1.0
+      },
+      "correct": 22,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 5,
+          "accuracy": 0.125,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 6,
+          "accuracy": 0.15,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 4,
+          "accuracy": 0.1,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 7,
+          "accuracy": 0.175,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.3561408730158732
+    },
+    {
+      "rule": {
+        "prompt": "name",
+        "end_of_utterance": true,
+        "normalize_by_length": false,
+        "gray_weight": 0.0
+      },
+      "correct": 34,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 9,
+          "accuracy": 0.225,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 9,
+          "accuracy": 0.225,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 8,
+          "accuracy": 0.2,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 8,
+          "accuracy": 0.2,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.4530406746031749
+    },
+    {
+      "rule": {
+        "prompt": "name",
+        "end_of_utterance": true,
+        "normalize_by_length": false,
+        "gray_weight": 0.5
+      },
+      "correct": 58,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 15,
+          "accuracy": 0.375,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 16,
+          "accuracy": 0.4,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 14,
+          "accuracy": 0.35,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 13,
+          "accuracy": 0.325,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.5629340277777778
+    },
+    {
+      "rule": {
+        "prompt": "name",
+        "end_of_utterance": true,
+        "normalize_by_length": false,
+        "gray_weight": 1.0
+      },
+      "correct": 83,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 22,
+          "accuracy": 0.55,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 21,
+          "accuracy": 0.525,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 21,
+          "accuracy": 0.525,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 19,
+          "accuracy": 0.475,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.6789533730158729
+    },
+    {
+      "rule": {
+        "prompt": "name",
+        "end_of_utterance": true,
+        "normalize_by_length": true,
+        "gray_weight": 0.0
+      },
+      "correct": 43,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 13,
+          "accuracy": 0.325,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 12,
+          "accuracy": 0.3,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 9,
+          "accuracy": 0.225,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 9,
+          "accuracy": 0.225,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.45027777777777844
+    },
+    {
+      "rule": {
+        "prompt": "name",
+        "end_of_utterance": true,
+        "normalize_by_length": true,
+        "gray_weight": 0.5
+      },
+      "correct": 56,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 17,
+          "accuracy": 0.425,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 15,
+          "accuracy": 0.375,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 13,
+          "accuracy": 0.325,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 11,
+          "accuracy": 0.275,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.5221577380952385
+    },
+    {
+      "rule": {
+        "prompt": "name",
+        "end_of_utterance": true,
+        "normalize_by_length": true,
+        "gray_weight": 1.0
+      },
+      "correct": 85,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 23,
+          "accuracy": 0.575,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 21,
+          "accuracy": 0.525,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 22,
+          "accuracy": 0.55,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 19,
+          "accuracy": 0.475,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.6711086309523808
+    },
+    {
+      "rule": {
+        "prompt": "name",
+        "end_of_utterance": false,
+        "normalize_by_length": false,
+        "gray_weight": 0.0
+      },
+      "correct": 38,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 11,
+          "accuracy": 0.275,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 9,
+          "accuracy": 0.225,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 10,
+          "accuracy": 0.25,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 8,
+          "accuracy": 0.2,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.4680257936507938
+    },
+    {
+      "rule": {
+        "prompt": "name",
+        "end_of_utterance": false,
+        "normalize_by_length": false,
+        "gray_weight": 0.5
+      },
+      "correct": 76,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 23,
+          "accuracy": 0.575,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 20,
+          "accuracy": 0.5,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 17,
+          "accuracy": 0.425,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 16,
+          "accuracy": 0.4,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.6364558531746034
+    },
+    {
+      "rule": {
+        "prompt": "name",
+        "end_of_utterance": false,
+        "normalize_by_length": false,
+        "gray_weight": 1.0
+      },
+      "correct": 95,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 25,
+          "accuracy": 0.625,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 24,
+          "accuracy": 0.6,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 23,
+          "accuracy": 0.575,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 23,
+          "accuracy": 0.575,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.7319146825396824
+    },
+    {
+      "rule": {
+        "prompt": "name",
+        "end_of_utterance": false,
+        "normalize_by_length": true,
+        "gray_weight": 0.0
+      },
+      "correct": 35,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 12,
+          "accuracy": 0.3,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 8,
+          "accuracy": 0.2,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 9,
+          "accuracy": 0.225,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 6,
+          "accuracy": 0.15,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.43017857142857185
+    },
+    {
+      "rule": {
+        "prompt": "name",
+        "end_of_utterance": false,
+        "normalize_by_length": true,
+        "gray_weight": 0.5
+      },
+      "correct": 57,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 17,
+          "accuracy": 0.425,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 15,
+          "accuracy": 0.375,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 13,
+          "accuracy": 0.325,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 12,
+          "accuracy": 0.3,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.5178224206349211
+    },
+    {
+      "rule": {
+        "prompt": "name",
+        "end_of_utterance": false,
+        "normalize_by_length": true,
+        "gray_weight": 1.0
+      },
+      "correct": 96,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 24,
+          "accuracy": 0.6,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 25,
+          "accuracy": 0.625,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 23,
+          "accuracy": 0.575,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 24,
+          "accuracy": 0.6,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.7097023809523809
+    },
+    {
+      "rule": {
+        "prompt": "description",
+        "end_of_utterance": true,
+        "normalize_by_length": false,
+        "gray_weight": 0.0
+      },
+      "correct": 34,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 7,
+          "accuracy": 0.175,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 9,
+          "accuracy": 0.225,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 9,
+          "accuracy": 0.225,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 9,
+          "accuracy": 0.225,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.37712549603174667
+    },
+    {
+      "rule": {
+        "prompt": "description",
+        "end_of_utterance": true,
+        "normalize_by_length": false,
+        "gray_weight": 0.5
+      },
+      "correct": 39,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 9,
+          "accuracy": 0.225,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 9,
+          "accuracy": 0.225,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 10,
+          "accuracy": 0.25,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 11,
+          "accuracy": 0.275,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.4112028769841275
+    },
+    {
+      "rule": {
+        "prompt": "description",
+        "end_of_utterance": true,
+        "normalize_by_length": false,
+        "gray_weight": 1.0
+      },
+      "correct": 47,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 11,
+          "accuracy": 0.275,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 13,
+          "accuracy": 0.325,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 12,
+          "accuracy": 0.3,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 11,
+          "accuracy": 0.275,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.45738343253968294
+    },
+    {
+      "rule": {
+        "prompt": "description",
+        "end_of_utterance": true,
+        "normalize_by_length": true,
+        "gray_weight": 0.0
+      },
+      "correct": 32,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 8,
+          "accuracy": 0.2,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 7,
+          "accuracy": 0.175,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 8,
+          "accuracy": 0.2,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 9,
+          "accuracy": 0.225,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.37250992063492094
+    },
+    {
+      "rule": {
+        "prompt": "description",
+        "end_of_utterance": true,
+        "normalize_by_length": true,
+        "gray_weight": 0.5
+      },
+      "correct": 32,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 9,
+          "accuracy": 0.225,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 7,
+          "accuracy": 0.175,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 8,
+          "accuracy": 0.2,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 8,
+          "accuracy": 0.2,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.4054166666666671
+    },
+    {
+      "rule": {
+        "prompt": "description",
+        "end_of_utterance": true,
+        "normalize_by_length": true,
+        "gray_weight": 1.0
+      },
+      "correct": 45,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 10,
+          "accuracy": 0.25,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 13,
+          "accuracy": 0.325,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 12,
+          "accuracy": 0.3,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 10,
+          "accuracy": 0.25,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.44760912698412747
+    },
+    {
+      "rule": {
+        "prompt": "description",
+        "end_of_utterance": false,
+        "normalize_by_length": false,
+        "gray_weight": 0.0
+      },
+      "correct": 33,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 6,
+          "accuracy": 0.15,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 10,
+          "accuracy": 0.25,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 9,
+          "accuracy": 0.225,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 8,
+          "accuracy": 0.2,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.37035962301587344
+    },
+    {
+      "rule": {
+        "prompt": "description",
+        "end_of_utterance": false,
+        "normalize_by_length": false,
+        "gray_weight": 0.5
+      },
+      "correct": 38,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 8,
+          "accuracy": 0.2,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 9,
+          "accuracy": 0.225,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 10,
+          "accuracy": 0.25,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 11,
+          "accuracy": 0.275,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.40940476190476244
+    },
+    {
+      "rule": {
+        "prompt": "description",
+        "end_of_utterance": false,
+        "normalize_by_length": false,
+        "gray_weight": 1.0
+      },
+      "correct": 48,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 11,
+          "accuracy": 0.275,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 14,
+          "accuracy": 0.35,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 12,
+          "accuracy": 0.3,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 11,
+          "accuracy": 0.275,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.4640724206349211
+    },
+    {
+      "rule": {
+        "prompt": "description",
+        "end_of_utterance": false,
+        "normalize_by_length": true,
+        "gray_weight": 0.0
+      },
+      "correct": 33,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 8,
+          "accuracy": 0.2,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 8,
+          "accuracy": 0.2,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 8,
+          "accuracy": 0.2,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 9,
+          "accuracy": 0.225,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.37707837301587344
+    },
+    {
+      "rule": {
+        "prompt": "description",
+        "end_of_utterance": false,
+        "normalize_by_length": true,
+        "gray_weight": 0.5
+      },
+      "correct": 36,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 9,
+          "accuracy": 0.225,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 9,
+          "accuracy": 0.225,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 8,
+          "accuracy": 0.2,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 10,
+          "accuracy": 0.25,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.41489831349206413
+    },
+    {
+      "rule": {
+        "prompt": "description",
+        "end_of_utterance": false,
+        "normalize_by_length": true,
+        "gray_weight": 1.0
+      },
+      "correct": 46,
+      "metrics": {
+        "single": {
+          "n": 40,
+          "correct": 11,
+          "accuracy": 0.275,
+          "out_of_list": 0
+        },
+        "forward": {
+          "n": 40,
+          "correct": 14,
+          "accuracy": 0.35,
+          "out_of_list": 0
+        },
+        "reverse": {
+          "n": 40,
+          "correct": 11,
+          "accuracy": 0.275,
+          "out_of_list": 0
+        },
+        "repeat": {
+          "n": 40,
+          "correct": 10,
+          "accuracy": 0.25,
+          "out_of_list": 0
+        }
+      },
+      "mrr": 0.45802827380952416
+    }
+  ],
+  "selected": {
+    "rule": {
+      "prompt": "name",
+      "end_of_utterance": false,
+      "normalize_by_length": true,
+      "gray_weight": 1.0
+    },
+    "correct": 96,
+    "metrics": {
+      "single": {
+        "n": 40,
+        "correct": 24,
+        "accuracy": 0.6,
+        "out_of_list": 0
+      },
+      "forward": {
+        "n": 40,
+        "correct": 25,
+        "accuracy": 0.625,
+        "out_of_list": 0
+      },
+      "reverse": {
+        "n": 40,
+        "correct": 23,
+        "accuracy": 0.575,
+        "out_of_list": 0
+      },
+      "repeat": {
+        "n": 40,
+        "correct": 24,
+        "accuracy": 0.6,
+        "out_of_list": 0
+      }
+    },
+    "mrr": 0.7097023809523809
+  },
+  "rows": [
+    {
+      "id": "v_BalanceBeam_g06_c05",
+      "group": "BalanceBeam_g06",
+      "frame_indices": [
+        0,
+        34,
+        67,
+        101
+      ],
+      "class_number": 5,
+      "class_name": "BalanceBeam",
+      "raw": {
+        "single": "5",
+        "forward": "2",
+        "reverse": "3",
+        "repeat": "5"
+      },
+      "parsed": {
+        "single": 5,
+        "forward": 2,
+        "reverse": 3,
+        "repeat": 5
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -1.7320197423299153,
+          "2": -1.7324282328287761,
+          "3": -1.7428984642028809,
+          "4": -2.3143868446350098,
+          "5": 0.41630013783772785,
+          "6": -1.0462617874145508,
+          "7": -0.5351753234863281,
+          "8": -1.7939963340759277,
+          "9": -0.6759719848632812,
+          "10": -1.3388128280639648
+        },
+        "forward": {
+          "1": -1.2195126215616863,
+          "2": -0.5148458480834961,
+          "3": -1.311551570892334,
+          "4": -2.9005837440490723,
+          "5": -0.6299556096394857,
+          "6": -1.5129952430725098,
+          "7": -0.9502719243367513,
+          "8": -1.982633113861084,
+          "9": -0.9938834508260092,
+          "10": -2.1581778526306152
+        },
+        "reverse": {
+          "1": -1.1589368184407551,
+          "2": -0.5787204106648763,
+          "3": -0.34739017486572266,
+          "4": -2.3973727226257324,
+          "5": -0.6248337427775065,
+          "6": -1.1816163063049316,
+          "7": -0.40483538309733075,
+          "8": -1.4128828048706055,
+          "9": -0.5554221471150717,
+          "10": -1.776811122894287
+        },
+        "repeat": {
+          "1": -1.6631625493367512,
+          "2": -1.3361937204996746,
+          "3": -1.444920539855957,
+          "4": -2.147554874420166,
+          "5": -0.01969114939371745,
+          "6": -1.3416657447814941,
+          "7": -1.0512650807698567,
+          "8": -2.541666030883789,
+          "9": -1.146841049194336,
+          "10": -2.1310477256774902
+        }
+      }
+    },
+    {
+      "id": "v_BaseballPitch_g25_c01",
+      "group": "BaseballPitch_g25",
+      "frame_indices": [
+        0,
+        44,
+        88,
+        132
+      ],
+      "class_number": 7,
+      "class_name": "BaseballPitch",
+      "raw": {
+        "single": "7",
+        "forward": "7",
+        "reverse": "7",
+        "repeat": "7"
+      },
+      "parsed": {
+        "single": 7,
+        "forward": 7,
+        "reverse": 7,
+        "repeat": 7
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -0.8399372100830078,
+          "2": -0.7569599151611328,
+          "3": -0.8597202301025391,
+          "4": -1.094632625579834,
+          "5": -0.38102086385091144,
+          "6": -0.6398191452026367,
+          "7": 0.6621494293212891,
+          "8": 0.24811697006225586,
+          "9": 0.08884811401367188,
+          "10": -0.08917379379272461
+        },
+        "forward": {
+          "1": -1.6370852788289387,
+          "2": -1.263999303181966,
+          "3": -1.121232509613037,
+          "4": -1.6764097213745117,
+          "5": -0.6198549270629883,
+          "6": -0.940213680267334,
+          "7": 0.3139486312866211,
+          "8": -0.1304788589477539,
+          "9": -0.4674816131591797,
+          "10": -0.46029043197631836
+        },
+        "reverse": {
+          "1": -1.497282346089681,
+          "2": -1.3335870107014973,
+          "3": -1.2302556037902832,
+          "4": -2.011693000793457,
+          "5": -0.5804039637247721,
+          "6": -0.7289204597473145,
+          "7": 0.3526426951090495,
+          "8": -0.2970156669616699,
+          "9": -0.5796915690104166,
+          "10": -0.5227160453796387
+        },
+        "repeat": {
+          "1": -0.6165183385213217,
+          "2": -0.32608604431152344,
+          "3": -1.1485223770141602,
+          "4": -2.0002365112304688,
+          "5": -0.8349335988362631,
+          "6": -1.5691046714782715,
+          "7": -0.0698687235514323,
+          "8": -0.8574361801147461,
+          "9": -0.652363141377767,
+          "10": -0.9291186332702637
+        }
+      }
+    },
+    {
+      "id": "v_ApplyLipstick_g17_c01",
+      "group": "ApplyLipstick_g17",
+      "frame_indices": [
+        0,
+        53,
+        107,
+        160
+      ],
+      "class_number": 2,
+      "class_name": "ApplyLipstick",
+      "raw": {
+        "single": "2",
+        "forward": "2",
+        "reverse": "2",
+        "repeat": "2"
+      },
+      "parsed": {
+        "single": 2,
+        "forward": 2,
+        "reverse": 2,
+        "repeat": 2
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -0.8054316838582357,
+          "2": -0.5970996220906576,
+          "3": -1.5438227653503418,
+          "4": -1.02787446975708,
+          "5": -0.6854597727457682,
+          "6": -1.4988079071044922,
+          "7": -0.7978922526041666,
+          "8": -0.9352855682373047,
+          "9": -0.7716121673583984,
+          "10": -1.0472478866577148
+        },
+        "forward": {
+          "1": -1.2299658457438152,
+          "2": -0.7307573954264323,
+          "3": -2.116260051727295,
+          "4": -2.135866641998291,
+          "5": -1.9987961451212566,
+          "6": -3.1771960258483887,
+          "7": -1.8613033294677734,
+          "8": -2.652578830718994,
+          "9": -1.7114184697469075,
+          "10": -2.4237380027770996
+        },
+        "reverse": {
+          "1": -1.0204203923543294,
+          "2": -0.4377002716064453,
+          "3": -1.670443058013916,
+          "4": -1.569108486175537,
+          "5": -1.5391817092895508,
+          "6": -2.6376843452453613,
+          "7": -1.557212193806966,
+          "8": -1.7935080528259277,
+          "9": -1.3377087910970051,
+          "10": -1.7018647193908691
+        },
+        "repeat": {
+          "1": -1.0486447016398113,
+          "2": -0.7570590972900391,
+          "3": -2.0317678451538086,
+          "4": -2.316673755645752,
+          "5": -1.7624705632527669,
+          "6": -2.577052593231201,
+          "7": -1.6435559590657551,
+          "8": -1.8256711959838867,
+          "9": -1.4136966069539387,
+          "10": -1.9250597953796387
+        }
+      }
+    },
+    {
+      "id": "v_BenchPress_g17_c02",
+      "group": "BenchPress_g17",
+      "frame_indices": [
+        0,
+        22,
+        45,
+        67
+      ],
+      "class_number": 10,
+      "class_name": "BenchPress",
+      "raw": {
+        "single": "5",
+        "forward": "2",
+        "reverse": "2",
+        "repeat": "2"
+      },
+      "parsed": {
+        "single": 5,
+        "forward": 2,
+        "reverse": 2,
+        "repeat": 2
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -0.4852418899536133,
+          "2": -0.48546791076660156,
+          "3": -0.39079713821411133,
+          "4": -0.7968196868896484,
+          "5": -0.04276148478190104,
+          "6": -0.6699562072753906,
+          "7": -0.24583053588867188,
+          "8": -0.9293560981750488,
+          "9": -0.422299067179362,
+          "10": -0.26757335662841797
+        },
+        "forward": {
+          "1": -0.6060908635457357,
+          "2": -0.14846070607503256,
+          "3": -1.3196625709533691,
+          "4": -1.7641987800598145,
+          "5": -0.6721439361572266,
+          "6": -1.114058017730713,
+          "7": -1.0456136067708333,
+          "8": -1.989121437072754,
+          "9": -1.295833905537923,
+          "10": -1.02632474899292
+        },
+        "reverse": {
+          "1": -0.5563589731852213,
+          "2": -0.1820363998413086,
+          "3": -1.1108002662658691,
+          "4": -1.500823974609375,
+          "5": -0.5254173278808594,
+          "6": -1.0304255485534668,
+          "7": -0.9407161076863607,
+          "8": -1.6865711212158203,
+          "9": -1.1505581537882488,
+          "10": -0.8570008277893066
+        },
+        "repeat": {
+          "1": -0.23358821868896484,
+          "2": -0.02602704366048177,
+          "3": -1.1740326881408691,
+          "4": -1.6421427726745605,
+          "5": -0.7173967361450195,
+          "6": -1.0310969352722168,
+          "7": -1.105070432027181,
+          "8": -1.7109265327453613,
+          "9": -1.365229606628418,
+          "10": -0.8211836814880371
+        }
+      }
+    },
+    {
+      "id": "v_BaseballPitch_g16_c03",
+      "group": "BaseballPitch_g16",
+      "frame_indices": [
+        0,
+        42,
+        83,
+        125
+      ],
+      "class_number": 7,
+      "class_name": "BaseballPitch",
+      "raw": {
+        "single": "7",
+        "forward": "7",
+        "reverse": "7",
+        "repeat": "7"
+      },
+      "parsed": {
+        "single": 7,
+        "forward": 7,
+        "reverse": 7,
+        "repeat": 7
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -0.9431781768798828,
+          "2": -1.0686124165852864,
+          "3": -0.6002779006958008,
+          "4": -0.38181066513061523,
+          "5": -0.30018075307210285,
+          "6": -0.3487081527709961,
+          "7": 0.7637844085693359,
+          "8": 0.11147928237915039,
+          "9": -0.0170745849609375,
+          "10": 0.004505634307861328
+        },
+        "forward": {
+          "1": -0.9482091267903646,
+          "2": -1.0351142883300781,
+          "3": -0.9004020690917969,
+          "4": -1.3552989959716797,
+          "5": -0.7334251403808594,
+          "6": -0.6927695274353027,
+          "7": 0.27764352162679035,
+          "8": -0.3238348960876465,
+          "9": -0.534443219502767,
+          "10": -0.44321203231811523
+        },
+        "reverse": {
+          "1": -0.9627250035603842,
+          "2": -0.8820311228434244,
+          "3": -1.6504597663879395,
+          "4": -2.0972161293029785,
+          "5": -1.228598912556966,
+          "6": -1.0322155952453613,
+          "7": -0.21911080678304037,
+          "8": -0.8225984573364258,
+          "9": -1.02477232615153,
+          "10": -1.062340259552002
+        },
+        "repeat": {
+          "1": -0.8703006108601888,
+          "2": -0.9553127288818359,
+          "3": -1.0719809532165527,
+          "4": -1.2832164764404297,
+          "5": -0.6924546559651693,
+          "6": -0.617917537689209,
+          "7": 0.17742188771565756,
+          "8": -0.5097436904907227,
+          "9": -0.6346025466918945,
+          "10": -0.425992488861084
+        }
+      }
+    },
+    {
+      "id": "v_BaseballPitch_g11_c04",
+      "group": "BaseballPitch_g11",
+      "frame_indices": [
+        0,
+        19,
+        38,
+        57
+      ],
+      "class_number": 7,
+      "class_name": "BaseballPitch",
+      "raw": {
+        "single": "7",
+        "forward": "1",
+        "reverse": "8",
+        "repeat": "8"
+      },
+      "parsed": {
+        "single": 7,
+        "forward": 1,
+        "reverse": 8,
+        "repeat": 8
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -0.8964630762736002,
+          "2": -1.4383131663004558,
+          "3": -1.205190658569336,
+          "4": -2.1530232429504395,
+          "5": -0.887614885965983,
+          "6": -0.24316692352294922,
+          "7": 0.9336404800415039,
+          "8": 0.7467584609985352,
+          "9": -0.05076917012532552,
+          "10": -0.2563323974609375
+        },
+        "forward": {
+          "1": -0.24313767751057944,
+          "2": -0.6609026590983073,
+          "3": -1.7189183235168457,
+          "4": -3.9848084449768066,
+          "5": -1.6074310938517253,
+          "6": -1.2891240119934082,
+          "7": -0.2950226465861003,
+          "8": -0.3379368782043457,
+          "9": -1.5683012008666992,
+          "10": -2.052863597869873
+        },
+        "reverse": {
+          "1": -0.11233743031819661,
+          "2": -0.3630377451578776,
+          "3": -1.3201074600219727,
+          "4": -3.8671164512634277,
+          "5": -1.2813644409179688,
+          "6": -1.2183480262756348,
+          "7": -0.1683791478474935,
+          "8": 0.06246376037597656,
+          "9": -1.3086903889973958,
+          "10": -1.4238762855529785
+        },
+        "repeat": {
+          "1": 0.373987356821696,
+          "2": -0.04369799296061198,
+          "3": -1.4665145874023438,
+          "4": -2.990021228790283,
+          "5": -0.9030507405598959,
+          "6": -1.2187228202819824,
+          "7": 0.042579332987467446,
+          "8": 0.45401573181152344,
+          "9": -1.092607816060384,
+          "10": -1.1219916343688965
+        }
+      }
+    },
+    {
+      "id": "v_BalanceBeam_g07_c02",
+      "group": "BalanceBeam_g07",
+      "frame_indices": [
+        0,
+        36,
+        73,
+        109
+      ],
+      "class_number": 5,
+      "class_name": "BalanceBeam",
+      "raw": {
+        "single": "5",
+        "forward": "2",
+        "reverse": "5",
+        "repeat": "5"
+      },
+      "parsed": {
+        "single": 5,
+        "forward": 2,
+        "reverse": 5,
+        "repeat": 5
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -1.3867661158243816,
+          "2": -1.2623729705810547,
+          "3": -1.28242826461792,
+          "4": -0.9625978469848633,
+          "5": 0.0530548095703125,
+          "6": -0.46756553649902344,
+          "7": -0.11614990234375,
+          "8": -0.7520723342895508,
+          "9": -0.3510761260986328,
+          "10": -0.24703407287597656
+        },
+        "forward": {
+          "1": -1.176894187927246,
+          "2": -0.2615044911702474,
+          "3": -2.2097091674804688,
+          "4": -2.116178512573242,
+          "5": -0.38806819915771484,
+          "6": -1.6181178092956543,
+          "7": -0.8613726298014323,
+          "8": -2.084473133087158,
+          "9": -0.9131625493367513,
+          "10": -1.710822582244873
+        },
+        "reverse": {
+          "1": -1.6704339981079102,
+          "2": -1.171285629272461,
+          "3": -2.5585455894470215,
+          "4": -2.5429463386535645,
+          "5": -0.4170373280843099,
+          "6": -1.9081902503967285,
+          "7": -0.9002408981323242,
+          "8": -2.752375602722168,
+          "9": -1.0981391270955403,
+          "10": -2.2886996269226074
+        },
+        "repeat": {
+          "1": -1.472791035970052,
+          "2": -1.1849619547526042,
+          "3": -1.8135476112365723,
+          "4": -1.5868711471557617,
+          "5": -0.5162563323974609,
+          "6": -0.8575167655944824,
+          "7": -0.5257806777954102,
+          "8": -1.319603443145752,
+          "9": -0.7391360600789388,
+          "10": -1.0731987953186035
+        }
+      }
+    },
+    {
+      "id": "v_BasketballDunk_g14_c06",
+      "group": "BasketballDunk_g14",
+      "frame_indices": [
+        0,
+        41,
+        83,
+        124
+      ],
+      "class_number": 9,
+      "class_name": "BasketballDunk",
+      "raw": {
+        "single": "9",
+        "forward": "9",
+        "reverse": "9",
+        "repeat": "9"
+      },
+      "parsed": {
+        "single": 9,
+        "forward": 9,
+        "reverse": 9,
+        "repeat": 9
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -0.6159400939941406,
+          "2": -0.616790771484375,
+          "3": -1.044339656829834,
+          "4": -1.5295381546020508,
+          "5": -1.1123911539713542,
+          "6": -1.3204584121704102,
+          "7": -0.2372579574584961,
+          "8": 0.017566680908203125,
+          "9": 0.5279410680135092,
+          "10": -0.9666872024536133
+        },
+        "forward": {
+          "1": -1.1635020573933919,
+          "2": -1.2900098164876301,
+          "3": -1.4884033203125,
+          "4": -3.356203556060791,
+          "5": -1.5212141672770183,
+          "6": -1.838010311126709,
+          "7": -1.0215257008870442,
+          "8": -1.14019775390625,
+          "9": -0.39043331146240234,
+          "10": -2.353445529937744
+        },
+        "reverse": {
+          "1": -1.1334342956542969,
+          "2": -1.3438434600830078,
+          "3": -1.150315284729004,
+          "4": -2.768965244293213,
+          "5": -1.56329345703125,
+          "6": -1.6718440055847168,
+          "7": -1.0670251846313477,
+          "8": -0.5368165969848633,
+          "9": -0.4244782129923503,
+          "10": -1.7343697547912598
+        },
+        "repeat": {
+          "1": -1.0619516372680664,
+          "2": -1.1065711975097656,
+          "3": -2.333493232727051,
+          "4": -3.712639331817627,
+          "5": -2.0849459966023765,
+          "6": -2.355186939239502,
+          "7": -1.8889764149983723,
+          "8": -1.7581257820129395,
+          "9": -0.8416792551676432,
+          "10": -2.7415308952331543
+        }
+      }
+    },
+    {
+      "id": "v_Archery_g25_c04",
+      "group": "Archery_g25",
+      "frame_indices": [
+        0,
+        86,
+        172,
+        258
+      ],
+      "class_number": 3,
+      "class_name": "Archery",
+      "raw": {
+        "single": "7",
+        "forward": "3",
+        "reverse": "3",
+        "repeat": "2"
+      },
+      "parsed": {
+        "single": 7,
+        "forward": 3,
+        "reverse": 3,
+        "repeat": 2
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -1.030931790669759,
+          "2": -0.6974697113037109,
+          "3": -1.8381824493408203,
+          "4": -2.0814414024353027,
+          "5": -1.343897819519043,
+          "6": -1.7079896926879883,
+          "7": -0.6443510055541992,
+          "8": -1.9121527671813965,
+          "9": -1.3910458882649739,
+          "10": -1.2117223739624023
+        },
+        "forward": {
+          "1": -1.20911439259847,
+          "2": -2.209770838419596,
+          "3": -0.45659875869750977,
+          "4": -3.3556504249572754,
+          "5": -2.0458027521769204,
+          "6": -2.6117424964904785,
+          "7": -1.5555686950683594,
+          "8": -2.3428444862365723,
+          "9": -1.985627810160319,
+          "10": -2.0295214653015137
+        },
+        "reverse": {
+          "1": -1.2339897155761719,
+          "2": -1.9012260437011719,
+          "3": -0.9833931922912598,
+          "4": -3.4117941856384277,
+          "5": -2.0730886459350586,
+          "6": -2.8103747367858887,
+          "7": -1.4414126078287761,
+          "8": -2.69260311126709,
+          "9": -2.0523881912231445,
+          "10": -2.1865639686584473
+        },
+        "repeat": {
+          "1": -1.0210946400960286,
+          "2": -0.6466188430786133,
+          "3": -2.4034204483032227,
+          "4": -3.196411609649658,
+          "5": -2.0388816197713218,
+          "6": -3.0507912635803223,
+          "7": -1.486673355102539,
+          "8": -3.5106983184814453,
+          "9": -2.616098721822103,
+          "10": -2.242967128753662
+        }
+      }
+    },
+    {
+      "id": "v_BasketballDunk_g07_c05",
+      "group": "BasketballDunk_g07",
+      "frame_indices": [
+        0,
+        12,
+        24,
+        36
+      ],
+      "class_number": 9,
+      "class_name": "BasketballDunk",
+      "raw": {
+        "single": "9",
+        "forward": "9",
+        "reverse": "9",
+        "repeat": "9"
+      },
+      "parsed": {
+        "single": 9,
+        "forward": 9,
+        "reverse": 9,
+        "repeat": 9
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -0.27843189239501953,
+          "2": -0.3620917002360026,
+          "3": -0.9807529449462891,
+          "4": -1.6731386184692383,
+          "5": -0.45061683654785156,
+          "6": -0.1493692398071289,
+          "7": 0.3892183303833008,
+          "8": 0.6197504997253418,
+          "9": 0.8582970301310221,
+          "10": -0.9101552963256836
+        },
+        "forward": {
+          "1": -1.423789342244466,
+          "2": -1.2172540028889973,
+          "3": -1.6150832176208496,
+          "4": -2.6561694145202637,
+          "5": -1.4202674229939778,
+          "6": -2.332894802093506,
+          "7": -1.0830265680948894,
+          "8": -0.5749073028564453,
+          "9": -0.474667231241862,
+          "10": -2.9284958839416504
+        },
+        "reverse": {
+          "1": -1.3316609064737956,
+          "2": -1.0419387817382812,
+          "3": -1.516552448272705,
+          "4": -2.4267239570617676,
+          "5": -1.4557100931803386,
+          "6": -2.0310606956481934,
+          "7": -1.1384776433308919,
+          "8": -1.0839924812316895,
+          "9": -0.6574916839599609,
+          "10": -2.7678513526916504
+        },
+        "repeat": {
+          "1": -1.1981407801310222,
+          "2": -1.0759830474853516,
+          "3": -1.8043780326843262,
+          "4": -2.2987656593322754,
+          "5": -1.274489402770996,
+          "6": -1.416243076324463,
+          "7": -0.8065662384033203,
+          "8": -0.47655820846557617,
+          "9": -0.3964192072550456,
+          "10": -2.4760890007019043
+        }
+      }
+    },
+    {
+      "id": "v_BandMarching_g15_c05",
+      "group": "BandMarching_g15",
+      "frame_indices": [
+        0,
+        157,
+        313,
+        470
+      ],
+      "class_number": 6,
+      "class_name": "BandMarching",
+      "raw": {
+        "single": "6",
+        "forward": "6",
+        "reverse": "6",
+        "repeat": "6"
+      },
+      "parsed": {
+        "single": 6,
+        "forward": 6,
+        "reverse": 6,
+        "repeat": 6
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -1.5411014556884766,
+          "2": -1.5835812886555989,
+          "3": -1.8821673393249512,
+          "4": -2.146300792694092,
+          "5": -1.6284812291463215,
+          "6": 0.41601133346557617,
+          "7": -0.1578200658162435,
+          "8": -0.8339986801147461,
+          "9": -0.3732716242472331,
+          "10": -1.3152351379394531
+        },
+        "forward": {
+          "1": -1.7536725997924805,
+          "2": -1.7567602793375652,
+          "3": -2.173276901245117,
+          "4": -4.228600978851318,
+          "5": -2.5064484278361,
+          "6": 0.6409668922424316,
+          "7": -0.958716074625651,
+          "8": -1.931182861328125,
+          "9": -1.1419076919555664,
+          "10": -2.639064311981201
+        },
+        "reverse": {
+          "1": -1.3484455744425456,
+          "2": -1.4338111877441406,
+          "3": -2.2068405151367188,
+          "4": -3.8632664680480957,
+          "5": -2.1669143040974936,
+          "6": 0.45903968811035156,
+          "7": -0.8613255818684896,
+          "8": -1.639760971069336,
+          "9": -1.0593811670939128,
+          "10": -2.2929911613464355
+        },
+        "repeat": {
+          "1": -1.176203727722168,
+          "2": -1.0527242024739583,
+          "3": -1.9566235542297363,
+          "4": -2.605635166168213,
+          "5": -1.871137301127116,
+          "6": 0.45901918411254883,
+          "7": -0.6487042109171549,
+          "8": -1.5020732879638672,
+          "9": -0.6518363952636719,
+          "10": -1.841951847076416
+        }
+      }
+    },
+    {
+      "id": "v_Basketball_g03_c04",
+      "group": "Basketball_g03",
+      "frame_indices": [
+        0,
+        26,
+        53,
+        79
+      ],
+      "class_number": 8,
+      "class_name": "Basketball",
+      "raw": {
+        "single": "5",
+        "forward": "9",
+        "reverse": "9",
+        "repeat": "9"
+      },
+      "parsed": {
+        "single": 5,
+        "forward": 9,
+        "reverse": 9,
+        "repeat": 9
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -1.4197670618693035,
+          "2": -1.7951844533284504,
+          "3": -1.4742164611816406,
+          "4": -2.2757205963134766,
+          "5": -0.4711793263753255,
+          "6": -1.1252975463867188,
+          "7": -0.6621964772542318,
+          "8": -1.9599990844726562,
+          "9": -0.49654992421468097,
+          "10": -1.6016788482666016
+        },
+        "forward": {
+          "1": -1.0978196461995442,
+          "2": -1.765612284342448,
+          "3": -1.110252857208252,
+          "4": -2.821568012237549,
+          "5": -0.7842938105265299,
+          "6": -1.5856280326843262,
+          "7": -0.9907010396321615,
+          "8": -2.045398235321045,
+          "9": -0.3050387700398763,
+          "10": -1.8842263221740723
+        },
+        "reverse": {
+          "1": -1.0989761352539062,
+          "2": -2.0585155487060547,
+          "3": -1.1158461570739746,
+          "4": -2.47664213180542,
+          "5": -0.4958524703979492,
+          "6": -1.2080903053283691,
+          "7": -0.785822868347168,
+          "8": -2.019782066345215,
+          "9": -0.24643675486246744,
+          "10": -1.5184073448181152
+        },
+        "repeat": {
+          "1": -1.0944779713948567,
+          "2": -1.9710814158121746,
+          "3": -0.13364315032958984,
+          "4": -1.7187223434448242,
+          "5": -0.5684286753336588,
+          "6": -1.5629076957702637,
+          "7": -0.8793884913126627,
+          "8": -2.186967372894287,
+          "9": -0.019612630208333332,
+          "10": -0.9162077903747559
+        }
+      }
+    },
+    {
+      "id": "v_ApplyEyeMakeup_g06_c03",
+      "group": "ApplyEyeMakeup_g06",
+      "frame_indices": [
+        0,
+        81,
+        163,
+        244
+      ],
+      "class_number": 1,
+      "class_name": "ApplyEyeMakeup",
+      "raw": {
+        "single": "1",
+        "forward": "1",
+        "reverse": "1",
+        "repeat": "1"
+      },
+      "parsed": {
+        "single": 1,
+        "forward": 1,
+        "reverse": 1,
+        "repeat": 1
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -1.1474850972493489,
+          "2": -1.2724215189615886,
+          "3": -2.034627914428711,
+          "4": -2.699016571044922,
+          "5": -1.7796262105305989,
+          "6": -2.209042549133301,
+          "7": -1.5762132008870442,
+          "8": -1.7697958946228027,
+          "9": -1.696523666381836,
+          "10": -2.393132209777832
+        },
+        "forward": {
+          "1": -1.2909523646036785,
+          "2": -1.4993133544921875,
+          "3": -2.809751510620117,
+          "4": -3.7016663551330566,
+          "5": -2.2164093653361,
+          "6": -3.558910846710205,
+          "7": -2.4331372578938804,
+          "8": -2.889171600341797,
+          "9": -2.4727131525675454,
+          "10": -3.277458667755127
+        },
+        "reverse": {
+          "1": -1.3523232142130535,
+          "2": -1.9773858388264973,
+          "3": -2.9602394104003906,
+          "4": -3.667665958404541,
+          "5": -2.45095157623291,
+          "6": -3.8815598487854004,
+          "7": -2.509654998779297,
+          "8": -3.0769143104553223,
+          "9": -2.659618059794108,
+          "10": -3.8358922004699707
+        },
+        "repeat": {
+          "1": -1.4316447575887044,
+          "2": -1.8065821329752605,
+          "3": -2.310614585876465,
+          "4": -3.751974582672119,
+          "5": -2.3645029067993164,
+          "6": -3.40311861038208,
+          "7": -2.321882883707682,
+          "8": -2.894712448120117,
+          "9": -2.344590187072754,
+          "10": -3.3289027214050293
+        }
+      }
+    },
+    {
+      "id": "v_BandMarching_g21_c06",
+      "group": "BandMarching_g21",
+      "frame_indices": [
+        0,
+        112,
+        223,
+        335
+      ],
+      "class_number": 6,
+      "class_name": "BandMarching",
+      "raw": {
+        "single": "6",
+        "forward": "6",
+        "reverse": "6",
+        "repeat": "6"
+      },
+      "parsed": {
+        "single": 6,
+        "forward": 6,
+        "reverse": 6,
+        "repeat": 6
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -1.2635847727457683,
+          "2": -1.5972976684570312,
+          "3": -1.5333046913146973,
+          "4": -2.0751590728759766,
+          "5": -1.0084139506022136,
+          "6": 1.034416675567627,
+          "7": 0.15035502115885416,
+          "8": -0.4135899543762207,
+          "9": -0.388241449991862,
+          "10": -0.654759407043457
+        },
+        "forward": {
+          "1": -1.1581017176310222,
+          "2": -1.001800537109375,
+          "3": -1.960306167602539,
+          "4": -3.254101276397705,
+          "5": -1.6636679967244465,
+          "6": 0.3696274757385254,
+          "7": -0.7444184621175131,
+          "8": -1.736227035522461,
+          "9": -1.2247514724731445,
+          "10": -2.1004843711853027
+        },
+        "reverse": {
+          "1": -1.1877565383911133,
+          "2": -0.9405829111735026,
+          "3": -1.8578534126281738,
+          "4": -3.0321125984191895,
+          "5": -1.3638728459676106,
+          "6": 0.07356500625610352,
+          "7": -0.7520011266072592,
+          "8": -1.9330272674560547,
+          "9": -1.153577486673991,
+          "10": -1.8085598945617676
+        },
+        "repeat": {
+          "1": -1.5287199020385742,
+          "2": -1.156179428100586,
+          "3": -1.6536502838134766,
+          "4": -2.438368320465088,
+          "5": -1.433641751607259,
+          "6": 0.22315263748168945,
+          "7": -0.3156318664550781,
+          "8": -1.2796144485473633,
+          "9": -0.7184610366821289,
+          "10": -0.8293681144714355
+        }
+      }
+    },
+    {
+      "id": "v_ApplyLipstick_g09_c04",
+      "group": "ApplyLipstick_g09",
+      "frame_indices": [
+        0,
+        70,
+        139,
+        209
+      ],
+      "class_number": 2,
+      "class_name": "ApplyLipstick",
+      "raw": {
+        "single": "2",
+        "forward": "2",
+        "reverse": "2",
+        "repeat": "2"
+      },
+      "parsed": {
+        "single": 2,
+        "forward": 2,
+        "reverse": 2,
+        "repeat": 2
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -0.8554385503133138,
+          "2": 0.10272216796875,
+          "3": -1.303950309753418,
+          "4": -1.906062126159668,
+          "5": -1.5597505569458008,
+          "6": -1.689535140991211,
+          "7": -1.2368752161661785,
+          "8": -1.3076720237731934,
+          "9": -1.272634506225586,
+          "10": -1.418482780456543
+        },
+        "forward": {
+          "1": -0.7762044270833334,
+          "2": -0.4016183217366536,
+          "3": -1.157114028930664,
+          "4": -2.1869869232177734,
+          "5": -1.8265832265218098,
+          "6": -2.555600643157959,
+          "7": -2.1717211405436196,
+          "8": -1.9216504096984863,
+          "9": -1.6597897211710613,
+          "10": -2.3788838386535645
+        },
+        "reverse": {
+          "1": -0.5948899586995443,
+          "2": -0.3040262858072917,
+          "3": -1.27498197555542,
+          "4": -2.4004054069519043,
+          "5": -2.0009711583455405,
+          "6": -2.5635533332824707,
+          "7": -2.229193369547526,
+          "8": -2.0389037132263184,
+          "9": -1.708605130513509,
+          "10": -2.535256862640381
+        },
+        "repeat": {
+          "1": -0.7456258138020834,
+          "2": -0.6632544199625651,
+          "3": -1.1224637031555176,
+          "4": -2.185507297515869,
+          "5": -1.7952499389648438,
+          "6": -2.3015074729919434,
+          "7": -1.6406421661376953,
+          "8": -2.0402159690856934,
+          "9": -1.5094550450642903,
+          "10": -1.8672213554382324
+        }
+      }
+    },
+    {
+      "id": "v_BasketballDunk_g19_c03",
+      "group": "BasketballDunk_g19",
+      "frame_indices": [
+        0,
+        19,
+        38,
+        57
+      ],
+      "class_number": 9,
+      "class_name": "BasketballDunk",
+      "raw": {
+        "single": "9",
+        "forward": "9",
+        "reverse": "9",
+        "repeat": "9"
+      },
+      "parsed": {
+        "single": 9,
+        "forward": 9,
+        "reverse": 9,
+        "repeat": 9
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -1.3774725596110027,
+          "2": -1.4194399515787761,
+          "3": -1.5411815643310547,
+          "4": -2.2449164390563965,
+          "5": -0.9702990849812826,
+          "6": -0.9460878372192383,
+          "7": -0.15449206034342447,
+          "8": -0.8778820037841797,
+          "9": 0.21422417958577475,
+          "10": -1.3511686325073242
+        },
+        "forward": {
+          "1": -1.6175543467203777,
+          "2": -1.3269367218017578,
+          "3": -1.404007911682129,
+          "4": -3.3301796913146973,
+          "5": -1.4276259740193684,
+          "6": -1.5740628242492676,
+          "7": -0.5503571828206381,
+          "8": -1.5171332359313965,
+          "9": -0.17874908447265625,
+          "10": -2.079667568206787
+        },
+        "reverse": {
+          "1": -1.5934604008992512,
+          "2": -1.6361147562662761,
+          "3": -1.5402092933654785,
+          "4": -3.097446918487549,
+          "5": -1.5902153650919597,
+          "6": -1.6555447578430176,
+          "7": -0.40660985310872394,
+          "8": -1.5995683670043945,
+          "9": 0.0071798960367838545,
+          "10": -2.2143874168395996
+        },
+        "repeat": {
+          "1": -1.416550636291504,
+          "2": -0.9168049494425455,
+          "3": -1.6968908309936523,
+          "4": -2.727303981781006,
+          "5": -1.2955989837646484,
+          "6": -1.144538402557373,
+          "7": -0.7572488784790039,
+          "8": -1.4659738540649414,
+          "9": -0.454010009765625,
+          "10": -1.8968491554260254
+        }
+      }
+    },
+    {
+      "id": "v_BenchPress_g03_c06",
+      "group": "BenchPress_g03",
+      "frame_indices": [
+        0,
+        27,
+        55,
+        82
+      ],
+      "class_number": 10,
+      "class_name": "BenchPress",
+      "raw": {
+        "single": "7",
+        "forward": "2",
+        "reverse": "2",
+        "repeat": "2"
+      },
+      "parsed": {
+        "single": 7,
+        "forward": 2,
+        "reverse": 2,
+        "repeat": 2
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -1.1213665008544922,
+          "2": -0.32976214090983075,
+          "3": -1.9412264823913574,
+          "4": -2.226639747619629,
+          "5": -0.4248358408610026,
+          "6": -1.3420219421386719,
+          "7": -0.2495555877685547,
+          "8": -2.254706859588623,
+          "9": -0.7678842544555664,
+          "10": -1.3393287658691406
+        },
+        "forward": {
+          "1": -1.2230920791625977,
+          "2": 0.06781228383382161,
+          "3": -2.5000429153442383,
+          "4": -3.0514845848083496,
+          "5": -1.0347083409627278,
+          "6": -1.8970246315002441,
+          "7": -1.2395750681559246,
+          "8": -3.0504932403564453,
+          "9": -1.7165129979451497,
+          "10": -1.654721736907959
+        },
+        "reverse": {
+          "1": -1.4085687001546223,
+          "2": 0.007504781087239583,
+          "3": -2.7778916358947754,
+          "4": -3.3736395835876465,
+          "5": -1.293209711710612,
+          "6": -2.100658893585205,
+          "7": -1.3139975865681965,
+          "8": -3.323655128479004,
+          "9": -1.82994810740153,
+          "10": -2.0589118003845215
+        },
+        "repeat": {
+          "1": -1.5191968282063801,
+          "2": -0.22856267293294272,
+          "3": -2.681084156036377,
+          "4": -3.1145100593566895,
+          "5": -1.0004456837972004,
+          "6": -2.3122878074645996,
+          "7": -1.2076918284098308,
+          "8": -3.4490222930908203,
+          "9": -1.5937986373901367,
+          "10": -2.159729480743408
+        }
+      }
+    },
+    {
+      "id": "v_BabyCrawling_g21_c04",
+      "group": "BabyCrawling_g21",
+      "frame_indices": [
+        0,
+        63,
+        125,
+        188
+      ],
+      "class_number": 4,
+      "class_name": "BabyCrawling",
+      "raw": {
+        "single": "5",
+        "forward": "4",
+        "reverse": "4",
+        "repeat": "4"
+      },
+      "parsed": {
+        "single": 5,
+        "forward": 4,
+        "reverse": 4,
+        "repeat": 4
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -1.4839420318603516,
+          "2": -1.0259774525960286,
+          "3": -1.5548744201660156,
+          "4": -0.39058876037597656,
+          "5": -0.3406960169474284,
+          "6": -0.955479621887207,
+          "7": -0.6092758178710938,
+          "8": -1.1266846656799316,
+          "9": -0.6930033365885416,
+          "10": -0.8810338973999023
+        },
+        "forward": {
+          "1": -1.1241995493570964,
+          "2": -0.7532599767049154,
+          "3": -1.7233009338378906,
+          "4": -0.42600393295288086,
+          "5": -1.0515788396199544,
+          "6": -2.214447498321533,
+          "7": -1.1492176055908203,
+          "8": -2.115572452545166,
+          "9": -1.216780662536621,
+          "10": -1.1872668266296387
+        },
+        "reverse": {
+          "1": -1.1791833241780598,
+          "2": -0.8067366282145182,
+          "3": -1.5650124549865723,
+          "4": -0.7446441650390625,
+          "5": -0.9523932139078776,
+          "6": -1.8768963813781738,
+          "7": -1.0941473642985027,
+          "8": -2.001258373260498,
+          "9": -1.182472546895345,
+          "10": -1.1289610862731934
+        },
+        "repeat": {
+          "1": -1.6245187123616536,
+          "2": -1.7965075174967449,
+          "3": -1.7811408042907715,
+          "4": -0.702120304107666,
+          "5": -0.9642903010050455,
+          "6": -2.02907133102417,
+          "7": -1.3473701477050781,
+          "8": -2.3738389015197754,
+          "9": -1.2326526641845703,
+          "10": -1.4513239860534668
+        }
+      }
+    },
+    {
+      "id": "v_BabyCrawling_g13_c05",
+      "group": "BabyCrawling_g13",
+      "frame_indices": [
+        0,
+        28,
+        56,
+        84
+      ],
+      "class_number": 4,
+      "class_name": "BabyCrawling",
+      "raw": {
+        "single": "4",
+        "forward": "4",
+        "reverse": "4",
+        "repeat": "1"
+      },
+      "parsed": {
+        "single": 4,
+        "forward": 4,
+        "reverse": 4,
+        "repeat": 1
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -1.09674072265625,
+          "2": -1.1805508931477864,
+          "3": -1.2900514602661133,
+          "4": -0.3374300003051758,
+          "5": -0.5347042083740234,
+          "6": -0.8588676452636719,
+          "7": -0.49024804433186847,
+          "8": -1.0625882148742676,
+          "9": -0.6104056040445963,
+          "10": -0.4353055953979492
+        },
+        "forward": {
+          "1": -0.9112930297851562,
+          "2": -1.4960397084554036,
+          "3": -1.386526107788086,
+          "4": -0.47432661056518555,
+          "5": -0.5998570124308268,
+          "6": -1.6662192344665527,
+          "7": -1.095009167989095,
+          "8": -1.427600383758545,
+          "9": -1.2091687520345051,
+          "10": -0.5972208976745605
+        },
+        "reverse": {
+          "1": -0.9603649775187174,
+          "2": -1.6712023417154949,
+          "3": -1.7507987022399902,
+          "4": -0.3770632743835449,
+          "5": -0.9845441182454427,
+          "6": -1.8273835182189941,
+          "7": -1.3228915532430012,
+          "8": -1.7844324111938477,
+          "9": -1.4509375890096028,
+          "10": -1.0985779762268066
+        },
+        "repeat": {
+          "1": -0.8660033543904623,
+          "2": -1.4924901326497395,
+          "3": -2.089207172393799,
+          "4": -1.2455525398254395,
+          "5": -1.0129839579264324,
+          "6": -1.6386475563049316,
+          "7": -1.2380380630493164,
+          "8": -1.8764433860778809,
+          "9": -1.4111089706420898,
+          "10": -0.8991446495056152
+        }
+      }
+    },
+    {
+      "id": "v_ApplyEyeMakeup_g01_c01",
+      "group": "ApplyEyeMakeup_g01",
+      "frame_indices": [
+        0,
+        54,
+        109,
+        163
+      ],
+      "class_number": 1,
+      "class_name": "ApplyEyeMakeup",
+      "raw": {
+        "single": "1",
+        "forward": "1",
+        "reverse": "1",
+        "repeat": "1"
+      },
+      "parsed": {
+        "single": 1,
+        "forward": 1,
+        "reverse": 1,
+        "repeat": 1
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -0.4055827458699544,
+          "2": -1.2809149424235027,
+          "3": -1.3710932731628418,
+          "4": -1.4731206893920898,
+          "5": -0.9806391398111979,
+          "6": -1.3190746307373047,
+          "7": -1.0832583109537761,
+          "8": -1.2269096374511719,
+          "9": -1.1047172546386719,
+          "10": -1.4131927490234375
+        },
+        "forward": {
+          "1": -0.4107065200805664,
+          "2": -1.244082768758138,
+          "3": -1.4355201721191406,
+          "4": -2.594165325164795,
+          "5": -1.6136420567830403,
+          "6": -2.278282642364502,
+          "7": -2.1184374491373696,
+          "8": -1.7672452926635742,
+          "9": -2.1345300674438477,
+          "10": -1.9868760108947754
+        },
+        "reverse": {
+          "1": -0.4315462112426758,
+          "2": -1.348287582397461,
+          "3": -1.3694944381713867,
+          "4": -2.2136759757995605,
+          "5": -1.652819315592448,
+          "6": -2.3531718254089355,
+          "7": -2.041681925455729,
+          "8": -1.8141794204711914,
+          "9": -2.0930115381876626,
+          "10": -1.8519625663757324
+        },
+        "repeat": {
+          "1": -0.5449469884236654,
+          "2": -1.8368721008300781,
+          "3": -1.5301899909973145,
+          "4": -2.409364700317383,
+          "5": -1.3399445215861003,
+          "6": -2.1934237480163574,
+          "7": -2.105963389078776,
+          "8": -2.0643973350524902,
+          "9": -1.9782520929972331,
+          "10": -2.1728625297546387
+        }
+      }
+    },
+    {
+      "id": "v_BaseballPitch_g09_c02",
+      "group": "BaseballPitch_g09",
+      "frame_indices": [
+        0,
+        25,
+        49,
+        74
+      ],
+      "class_number": 7,
+      "class_name": "BaseballPitch",
+      "raw": {
+        "single": "7",
+        "forward": "7",
+        "reverse": "7",
+        "repeat": "7"
+      },
+      "parsed": {
+        "single": 7,
+        "forward": 7,
+        "reverse": 7,
+        "repeat": 7
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -1.6850865681966145,
+          "2": -2.061220169067383,
+          "3": -2.1854724884033203,
+          "4": -2.142885684967041,
+          "5": -1.115134874979655,
+          "6": -1.3286523818969727,
+          "7": 0.03535906473795573,
+          "8": -1.1579909324645996,
+          "9": -0.7567262649536133,
+          "10": -1.2713212966918945
+        },
+        "forward": {
+          "1": -1.215628941853841,
+          "2": -1.8031387329101562,
+          "3": -2.283792495727539,
+          "4": -2.0966920852661133,
+          "5": -1.3248923619588215,
+          "6": -1.618776798248291,
+          "7": -0.1525080998738607,
+          "8": -1.3622779846191406,
+          "9": -1.3079989751180012,
+          "10": -1.5966544151306152
+        },
+        "reverse": {
+          "1": -1.2698434193929036,
+          "2": -2.2727317810058594,
+          "3": -2.1026415824890137,
+          "4": -2.161655902862549,
+          "5": -1.4708951314290364,
+          "6": -1.7421917915344238,
+          "7": -0.03878657023111979,
+          "8": -1.5381746292114258,
+          "9": -1.3895991643269856,
+          "10": -1.848884105682373
+        },
+        "repeat": {
+          "1": -1.0195960998535156,
+          "2": -1.441576639811198,
+          "3": -2.229640007019043,
+          "4": -2.5375590324401855,
+          "5": -1.4032344818115234,
+          "6": -1.947176456451416,
+          "7": -0.36784108479817706,
+          "8": -1.7436466217041016,
+          "9": -1.5270121892293294,
+          "10": -1.7280192375183105
+        }
+      }
+    },
+    {
+      "id": "v_ApplyEyeMakeup_g09_c06",
+      "group": "ApplyEyeMakeup_g09",
+      "frame_indices": [
+        0,
+        62,
+        125,
+        187
+      ],
+      "class_number": 1,
+      "class_name": "ApplyEyeMakeup",
+      "raw": {
+        "single": "1",
+        "forward": "1",
+        "reverse": "1",
+        "repeat": "1"
+      },
+      "parsed": {
+        "single": 1,
+        "forward": 1,
+        "reverse": 1,
+        "repeat": 1
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -0.9071000417073568,
+          "2": -1.1153214772542317,
+          "3": -1.8434114456176758,
+          "4": -2.7518930435180664,
+          "5": -1.4712228775024414,
+          "6": -1.7056427001953125,
+          "7": -1.6483116149902344,
+          "8": -1.3010711669921875,
+          "9": -1.417660395304362,
+          "10": -2.6803245544433594
+        },
+        "forward": {
+          "1": -0.7986291249593099,
+          "2": -1.0070247650146484,
+          "3": -2.3492817878723145,
+          "4": -4.087860584259033,
+          "5": -2.3734057744344077,
+          "6": -2.9274773597717285,
+          "7": -2.8855679829915366,
+          "8": -2.626067638397217,
+          "9": -2.519267717997233,
+          "10": -4.650388240814209
+        },
+        "reverse": {
+          "1": -0.9869893391927084,
+          "2": -1.2369066874186199,
+          "3": -2.5796170234680176,
+          "4": -3.646235942840576,
+          "5": -2.2956374486287436,
+          "6": -3.024540424346924,
+          "7": -2.730670928955078,
+          "8": -2.7958059310913086,
+          "9": -2.5002177556355796,
+          "10": -4.756310939788818
+        },
+        "repeat": {
+          "1": -0.5343888600667318,
+          "2": -0.9093335469563802,
+          "3": -1.092942237854004,
+          "4": -2.8974900245666504,
+          "5": -1.3012765248616536,
+          "6": -2.484184741973877,
+          "7": -2.572652816772461,
+          "8": -1.622518539428711,
+          "9": -2.0386343002319336,
+          "10": -3.183581829071045
+        }
+      }
+    },
+    {
+      "id": "v_ApplyLipstick_g02_c01",
+      "group": "ApplyLipstick_g02",
+      "frame_indices": [
+        0,
+        42,
+        84,
+        126
+      ],
+      "class_number": 2,
+      "class_name": "ApplyLipstick",
+      "raw": {
+        "single": "2",
+        "forward": "2",
+        "reverse": "1",
+        "repeat": "2"
+      },
+      "parsed": {
+        "single": 2,
+        "forward": 2,
+        "reverse": 1,
+        "repeat": 2
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -0.9974749883015951,
+          "2": -0.705784797668457,
+          "3": -2.3439717292785645,
+          "4": -2.2581090927124023,
+          "5": -1.972643534342448,
+          "6": -2.4946956634521484,
+          "7": -1.4601580301920574,
+          "8": -1.8778362274169922,
+          "9": -1.4758904774983723,
+          "10": -2.4805965423583984
+        },
+        "forward": {
+          "1": -1.4355627695719402,
+          "2": -1.310421625773112,
+          "3": -1.9376544952392578,
+          "4": -2.955819606781006,
+          "5": -3.1756035486857095,
+          "6": -4.272401332855225,
+          "7": -2.324981689453125,
+          "8": -3.198376178741455,
+          "9": -2.2519025802612305,
+          "10": -3.7262930870056152
+        },
+        "reverse": {
+          "1": -1.654200553894043,
+          "2": -1.6959082285563152,
+          "3": -1.9970417022705078,
+          "4": -3.0843348503112793,
+          "5": -3.172516187032064,
+          "6": -4.308262348175049,
+          "7": -2.2236735026041665,
+          "8": -3.562209129333496,
+          "9": -2.2477687199910483,
+          "10": -4.237532138824463
+        },
+        "repeat": {
+          "1": -1.0516071319580078,
+          "2": -0.8436107635498047,
+          "3": -2.113288402557373,
+          "4": -3.030007839202881,
+          "5": -2.894558906555176,
+          "6": -3.893892765045166,
+          "7": -2.330776850382487,
+          "8": -3.298591136932373,
+          "9": -2.2893234888712564,
+          "10": -3.898441791534424
+        }
+      }
+    },
+    {
+      "id": "v_ApplyLipstick_g24_c05",
+      "group": "ApplyLipstick_g24",
+      "frame_indices": [
+        0,
+        96,
+        191,
+        287
+      ],
+      "class_number": 2,
+      "class_name": "ApplyLipstick",
+      "raw": {
+        "single": "1",
+        "forward": "1",
+        "reverse": "1",
+        "repeat": "1"
+      },
+      "parsed": {
+        "single": 1,
+        "forward": 1,
+        "reverse": 1,
+        "repeat": 1
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -0.826196034749349,
+          "2": -0.8266798655192057,
+          "3": -2.6638808250427246,
+          "4": -1.9022321701049805,
+          "5": -1.47852357228597,
+          "6": -2.2952489852905273,
+          "7": -1.7232729593912761,
+          "8": -1.6869330406188965,
+          "9": -1.931679407755534,
+          "10": -2.7751731872558594
+        },
+        "forward": {
+          "1": -0.8023049036661783,
+          "2": -1.3863881429036458,
+          "3": -2.7427878379821777,
+          "4": -3.326598644256592,
+          "5": -2.5637966791788735,
+          "6": -2.819871425628662,
+          "7": -2.692723592122396,
+          "8": -3.1099166870117188,
+          "9": -2.7597290674845376,
+          "10": -4.915200710296631
+        },
+        "reverse": {
+          "1": -0.9516757329305013,
+          "2": -1.410848617553711,
+          "3": -2.379173755645752,
+          "4": -3.0949931144714355,
+          "5": -2.3282607396443686,
+          "6": -2.526608943939209,
+          "7": -2.490297317504883,
+          "8": -3.012673854827881,
+          "9": -2.700489362080892,
+          "10": -4.782886028289795
+        },
+        "repeat": {
+          "1": -0.6922804514567057,
+          "2": -1.0265185038248699,
+          "3": -2.633237361907959,
+          "4": -3.0646605491638184,
+          "5": -1.6054385503133137,
+          "6": -2.660217761993408,
+          "7": -2.534386952718099,
+          "8": -2.8378753662109375,
+          "9": -2.5760857264200845,
+          "10": -3.9575095176696777
+        }
+      }
+    },
+    {
+      "id": "v_Basketball_g25_c02",
+      "group": "Basketball_g25",
+      "frame_indices": [
+        0,
+        59,
+        119,
+        178
+      ],
+      "class_number": 8,
+      "class_name": "Basketball",
+      "raw": {
+        "single": "9",
+        "forward": "9",
+        "reverse": "9",
+        "repeat": "9"
+      },
+      "parsed": {
+        "single": 9,
+        "forward": 9,
+        "reverse": 9,
+        "repeat": 9
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -1.2039718627929688,
+          "2": -1.4541333516438801,
+          "3": -1.3265066146850586,
+          "4": -1.670407772064209,
+          "5": -0.789088249206543,
+          "6": -0.9815101623535156,
+          "7": -0.39943663279215497,
+          "8": -1.0542855262756348,
+          "9": -0.017792701721191406,
+          "10": -1.1626720428466797
+        },
+        "forward": {
+          "1": -1.1715189615885417,
+          "2": -1.1719474792480469,
+          "3": -0.8084506988525391,
+          "4": -2.4867634773254395,
+          "5": -0.9093030293782552,
+          "6": -0.9159226417541504,
+          "7": -0.6341692606608073,
+          "8": -0.8760128021240234,
+          "9": 0.19945907592773438,
+          "10": -1.2949671745300293
+        },
+        "reverse": {
+          "1": -1.0445276896158855,
+          "2": -1.4619731903076172,
+          "3": -1.203016757965088,
+          "4": -2.8109726905822754,
+          "5": -0.9643074671427408,
+          "6": -1.3112645149230957,
+          "7": -0.9245036443074545,
+          "8": -1.5665931701660156,
+          "9": -0.25980154673258465,
+          "10": -1.6488871574401855
+        },
+        "repeat": {
+          "1": -0.8736035029093424,
+          "2": -0.9156217575073242,
+          "3": -1.2755670547485352,
+          "4": -2.3186988830566406,
+          "5": -1.241289774576823,
+          "6": -1.3300881385803223,
+          "7": -1.0008665720621746,
+          "8": -1.576796531677246,
+          "9": -0.49314244588216144,
+          "10": -1.635730266571045
+        }
+      }
+    },
+    {
+      "id": "v_Archery_g19_c03",
+      "group": "Archery_g19",
+      "frame_indices": [
+        0,
+        53,
+        105,
+        158
+      ],
+      "class_number": 3,
+      "class_name": "Archery",
+      "raw": {
+        "single": "3",
+        "forward": "3",
+        "reverse": "3",
+        "repeat": "3"
+      },
+      "parsed": {
+        "single": 3,
+        "forward": 3,
+        "reverse": 3,
+        "repeat": 3
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -1.413082440694173,
+          "2": -1.9552478790283203,
+          "3": -0.389312744140625,
+          "4": -1.788865089416504,
+          "5": -1.2118539810180664,
+          "6": -1.083491325378418,
+          "7": -0.8381385803222656,
+          "8": -1.3997950553894043,
+          "9": -0.8045879999796549,
+          "10": -1.5104503631591797
+        },
+        "forward": {
+          "1": -1.5284013748168945,
+          "2": -1.8626556396484375,
+          "3": 0.11150169372558594,
+          "4": -3.0480875968933105,
+          "5": -1.069607416788737,
+          "6": -2.0901474952697754,
+          "7": -1.4590975443522136,
+          "8": -1.6328258514404297,
+          "9": -1.0739898681640625,
+          "10": -1.9097542762756348
+        },
+        "reverse": {
+          "1": -1.2528683344523113,
+          "2": -1.796518325805664,
+          "3": -0.24353504180908203,
+          "4": -2.7720189094543457,
+          "5": -1.2033522923787434,
+          "6": -1.9138894081115723,
+          "7": -1.3418232599894206,
+          "8": -1.6280336380004883,
+          "9": -1.3616326649983723,
+          "10": -1.7868599891662598
+        },
+        "repeat": {
+          "1": -0.9501810073852539,
+          "2": -1.286251703898112,
+          "3": -0.09887266159057617,
+          "4": -2.291492462158203,
+          "5": -1.1758063634236653,
+          "6": -1.468966007232666,
+          "7": -1.5163224538167317,
+          "8": -1.70271635055542,
+          "9": -1.3258355458577473,
+          "10": -1.602872371673584
+        }
+      }
+    },
+    {
+      "id": "v_BasketballDunk_g20_c05",
+      "group": "BasketballDunk_g20",
+      "frame_indices": [
+        0,
+        24,
+        47,
+        71
+      ],
+      "class_number": 9,
+      "class_name": "BasketballDunk",
+      "raw": {
+        "single": "7",
+        "forward": "9",
+        "reverse": "7",
+        "repeat": "9"
+      },
+      "parsed": {
+        "single": 7,
+        "forward": 9,
+        "reverse": 7,
+        "repeat": 9
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -1.0352624257405598,
+          "2": -0.9526309967041016,
+          "3": -1.1715707778930664,
+          "4": -2.1328940391540527,
+          "5": -0.8034880956013998,
+          "6": -1.1659984588623047,
+          "7": -0.4315245946248372,
+          "8": -1.1941213607788086,
+          "9": -0.48497740427652997,
+          "10": -1.326995849609375
+        },
+        "forward": {
+          "1": -1.3820250829060872,
+          "2": -1.2587146759033203,
+          "3": -1.980750560760498,
+          "4": -3.7941184043884277,
+          "5": -2.201203982035319,
+          "6": -1.924577236175537,
+          "7": -1.0193494160970051,
+          "8": -2.5281362533569336,
+          "9": -0.9230613708496094,
+          "10": -2.925920009613037
+        },
+        "reverse": {
+          "1": -1.797856330871582,
+          "2": -1.3414414723714192,
+          "3": -2.359781265258789,
+          "4": -3.8878254890441895,
+          "5": -2.2213659286499023,
+          "6": -2.2954869270324707,
+          "7": -1.130423863728841,
+          "8": -3.0647549629211426,
+          "9": -1.1800476710001628,
+          "10": -3.0101351737976074
+        },
+        "repeat": {
+          "1": -1.5255165100097656,
+          "2": -1.362200419108073,
+          "3": -1.3686370849609375,
+          "4": -3.459751605987549,
+          "5": -1.3915691375732422,
+          "6": -2.3118414878845215,
+          "7": -1.0248527526855469,
+          "8": -1.8805055618286133,
+          "9": -0.7256701787312826,
+          "10": -1.8903517723083496
+        }
+      }
+    },
+    {
+      "id": "v_BalanceBeam_g25_c01",
+      "group": "BalanceBeam_g25",
+      "frame_indices": [
+        0,
+        26,
+        53,
+        79
+      ],
+      "class_number": 5,
+      "class_name": "BalanceBeam",
+      "raw": {
+        "single": "5",
+        "forward": "5",
+        "reverse": "5",
+        "repeat": "5"
+      },
+      "parsed": {
+        "single": 5,
+        "forward": 5,
+        "reverse": 5,
+        "repeat": 5
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -1.1562636693318684,
+          "2": -1.1981983184814453,
+          "3": -0.4678211212158203,
+          "4": -1.0467162132263184,
+          "5": 0.1070569356282552,
+          "6": -0.6814689636230469,
+          "7": -0.2723652521769206,
+          "8": -0.970369815826416,
+          "9": -0.23042901357014975,
+          "10": -0.690272331237793
+        },
+        "forward": {
+          "1": -1.8102525075276692,
+          "2": -1.3113447825113933,
+          "3": -1.3369574546813965,
+          "4": -1.595219612121582,
+          "5": -0.5467700958251953,
+          "6": -1.4915690422058105,
+          "7": -1.0856389999389648,
+          "8": -1.9103665351867676,
+          "9": -0.8991816838582357,
+          "10": -1.1602272987365723
+        },
+        "reverse": {
+          "1": -1.7444626490275066,
+          "2": -1.1203397115071614,
+          "3": -1.636927604675293,
+          "4": -1.8876891136169434,
+          "5": -0.6158107121785482,
+          "6": -1.5024991035461426,
+          "7": -0.9321152369181315,
+          "8": -2.04083251953125,
+          "9": -0.8162161509195963,
+          "10": -1.0132365226745605
+        },
+        "repeat": {
+          "1": -1.2904965082804363,
+          "2": -0.7914657592773438,
+          "3": -0.9549374580383301,
+          "4": -1.5413203239440918,
+          "5": -0.5352137883504232,
+          "6": -1.1290879249572754,
+          "7": -0.9742396672566732,
+          "8": -1.8919835090637207,
+          "9": -0.9155524571736654,
+          "10": -1.1250147819519043
+        }
+      }
+    },
+    {
+      "id": "v_Archery_g23_c05",
+      "group": "Archery_g23",
+      "frame_indices": [
+        0,
+        30,
+        60,
+        90
+      ],
+      "class_number": 3,
+      "class_name": "Archery",
+      "raw": {
+        "single": "7",
+        "forward": "3",
+        "reverse": "5",
+        "repeat": "5"
+      },
+      "parsed": {
+        "single": 7,
+        "forward": 3,
+        "reverse": 5,
+        "repeat": 5
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -1.3060258229573567,
+          "2": -2.389719009399414,
+          "3": -1.0235366821289062,
+          "4": -2.1769299507141113,
+          "5": -0.5987424850463867,
+          "6": -0.9247331619262695,
+          "7": -0.3686246871948242,
+          "8": -1.6514816284179688,
+          "9": -0.46219317118326825,
+          "10": -1.5654382705688477
+        },
+        "forward": {
+          "1": -0.9964694976806641,
+          "2": -1.9553966522216797,
+          "3": -0.5557098388671875,
+          "4": -2.1421613693237305,
+          "5": -0.6178690592447916,
+          "6": -1.4449448585510254,
+          "7": -0.8975423177083334,
+          "8": -1.8735733032226562,
+          "9": -0.824316660563151,
+          "10": -1.2538533210754395
+        },
+        "reverse": {
+          "1": -1.038818359375,
+          "2": -1.9151840209960938,
+          "3": -0.8536911010742188,
+          "4": -2.045691967010498,
+          "5": -0.431027094523112,
+          "6": -1.3248047828674316,
+          "7": -0.8459272384643555,
+          "8": -1.7314305305480957,
+          "9": -0.7777407964070638,
+          "10": -1.1279520988464355
+        },
+        "repeat": {
+          "1": -1.3387126922607422,
+          "2": -2.174128214518229,
+          "3": -0.6008124351501465,
+          "4": -2.0860610008239746,
+          "5": -0.37665239969889325,
+          "6": -1.560370922088623,
+          "7": -0.9639708201090494,
+          "8": -1.9607934951782227,
+          "9": -0.7811301549275717,
+          "10": -1.488802433013916
+        }
+      }
+    },
+    {
+      "id": "v_BenchPress_g08_c05",
+      "group": "BenchPress_g08",
+      "frame_indices": [
+        0,
+        62,
+        124,
+        186
+      ],
+      "class_number": 10,
+      "class_name": "BenchPress",
+      "raw": {
+        "single": "7",
+        "forward": "2",
+        "reverse": "2",
+        "repeat": "7"
+      },
+      "parsed": {
+        "single": 7,
+        "forward": 2,
+        "reverse": 2,
+        "repeat": 7
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -1.6470219294230144,
+          "2": -1.2720508575439453,
+          "3": -2.3852386474609375,
+          "4": -3.4969491958618164,
+          "5": -1.0818847020467122,
+          "6": -1.723851203918457,
+          "7": -0.6751718521118164,
+          "8": -3.050281524658203,
+          "9": -1.3286431630452473,
+          "10": -1.7546310424804688
+        },
+        "forward": {
+          "1": -1.397947629292806,
+          "2": -0.31574440002441406,
+          "3": -1.8055391311645508,
+          "4": -3.1844801902770996,
+          "5": -1.5039749145507812,
+          "6": -1.3829045295715332,
+          "7": -0.6071770985921224,
+          "8": -2.7881898880004883,
+          "9": -1.3981269200642903,
+          "10": -0.8347010612487793
+        },
+        "reverse": {
+          "1": -1.426919937133789,
+          "2": -0.3867158889770508,
+          "3": -1.650883674621582,
+          "4": -2.899862766265869,
+          "5": -1.059596061706543,
+          "6": -1.40742826461792,
+          "7": -0.48757775624593097,
+          "8": -2.7118167877197266,
+          "9": -1.0483770370483398,
+          "10": -0.5632405281066895
+        },
+        "repeat": {
+          "1": -1.6599518458048503,
+          "2": -1.0355186462402344,
+          "3": -2.3022541999816895,
+          "4": -3.9547648429870605,
+          "5": -1.7007226943969727,
+          "6": -1.907209873199463,
+          "7": -0.9527858098347982,
+          "8": -3.855576515197754,
+          "9": -1.8656797409057617,
+          "10": -1.7761120796203613
+        }
+      }
+    },
+    {
+      "id": "v_Basketball_g05_c04",
+      "group": "Basketball_g05",
+      "frame_indices": [
+        0,
+        29,
+        57,
+        86
+      ],
+      "class_number": 8,
+      "class_name": "Basketball",
+      "raw": {
+        "single": "4",
+        "forward": "1",
+        "reverse": "1",
+        "repeat": "1"
+      },
+      "parsed": {
+        "single": 4,
+        "forward": 1,
+        "reverse": 1,
+        "repeat": 1
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -0.6071570714314779,
+          "2": -0.6905193328857422,
+          "3": -0.3142266273498535,
+          "4": -0.0024271011352539062,
+          "5": -0.12429300944010417,
+          "6": -0.4456348419189453,
+          "7": -0.34725062052408856,
+          "8": -0.6177000999450684,
+          "9": -0.3789380391438802,
+          "10": -0.5274562835693359
+        },
+        "forward": {
+          "1": -0.3770996729532878,
+          "2": -0.6695082982381185,
+          "3": -1.4326543807983398,
+          "4": -2.5295395851135254,
+          "5": -1.101820945739746,
+          "6": -1.4549508094787598,
+          "7": -1.1668723424275715,
+          "8": -1.822906494140625,
+          "9": -0.8179594675699869,
+          "10": -2.1352200508117676
+        },
+        "reverse": {
+          "1": -1.1140340169270833,
+          "2": -1.5735594431559246,
+          "3": -2.1263298988342285,
+          "4": -2.896851062774658,
+          "5": -1.3770112991333008,
+          "6": -1.8984789848327637,
+          "7": -1.5225613911946614,
+          "8": -2.337545394897461,
+          "9": -1.2303606669108074,
+          "10": -2.778592586517334
+        },
+        "repeat": {
+          "1": -0.21362622578938803,
+          "2": -0.2972838083902995,
+          "3": -0.26255035400390625,
+          "4": -0.3178410530090332,
+          "5": -0.3257935841878255,
+          "6": -0.5461468696594238,
+          "7": -0.6981029510498047,
+          "8": -1.1211514472961426,
+          "9": -0.6494108835856119,
+          "10": -0.5307869911193848
+        }
+      }
+    },
+    {
+      "id": "v_BabyCrawling_g06_c04",
+      "group": "BabyCrawling_g06",
+      "frame_indices": [
+        0,
+        37,
+        75,
+        112
+      ],
+      "class_number": 4,
+      "class_name": "BabyCrawling",
+      "raw": {
+        "single": "4",
+        "forward": "4",
+        "reverse": "4",
+        "repeat": "4"
+      },
+      "parsed": {
+        "single": 4,
+        "forward": 4,
+        "reverse": 4,
+        "repeat": 4
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -1.1087455749511719,
+          "2": -1.1087875366210938,
+          "3": -1.2196712493896484,
+          "4": 0.7615871429443359,
+          "5": -0.16534296671549478,
+          "6": -0.7377691268920898,
+          "7": -0.010056813557942709,
+          "8": -0.32007741928100586,
+          "9": -0.4337139129638672,
+          "10": -0.06706666946411133
+        },
+        "forward": {
+          "1": -0.5914281209309896,
+          "2": -0.21790504455566406,
+          "3": -1.501258373260498,
+          "4": -0.06992959976196289,
+          "5": -0.9776821136474609,
+          "6": -1.4300665855407715,
+          "7": -0.6529471079508463,
+          "8": -1.57612943649292,
+          "9": -1.0305976867675781,
+          "10": -0.7990574836730957
+        },
+        "reverse": {
+          "1": -0.7110080718994141,
+          "2": -0.2544066111246745,
+          "3": -1.445068359375,
+          "4": 0.18591690063476562,
+          "5": -1.0864200592041016,
+          "6": -1.2489495277404785,
+          "7": -0.6365690231323242,
+          "8": -1.0946807861328125,
+          "9": -0.9826507568359375,
+          "10": -0.8415799140930176
+        },
+        "repeat": {
+          "1": -0.6479514439900717,
+          "2": -0.31595325469970703,
+          "3": -1.3313822746276855,
+          "4": 0.01916360855102539,
+          "5": -1.0265391667683919,
+          "6": -1.4402318000793457,
+          "7": -0.5962734222412109,
+          "8": -1.4028916358947754,
+          "9": -1.218589464823405,
+          "10": -0.5135445594787598
+        }
+      }
+    },
+    {
+      "id": "v_BandMarching_g12_c02",
+      "group": "BandMarching_g12",
+      "frame_indices": [
+        0,
+        143,
+        285,
+        428
+      ],
+      "class_number": 6,
+      "class_name": "BandMarching",
+      "raw": {
+        "single": "6",
+        "forward": "1",
+        "reverse": "1",
+        "repeat": "1"
+      },
+      "parsed": {
+        "single": 6,
+        "forward": 1,
+        "reverse": 1,
+        "repeat": 1
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -1.0260642369588215,
+          "2": -1.1105696360270183,
+          "3": -1.428297996520996,
+          "4": -2.0776872634887695,
+          "5": -1.0561720530192058,
+          "6": 0.012772560119628906,
+          "7": -0.2681112289428711,
+          "8": -0.9933452606201172,
+          "9": -0.535124142964681,
+          "10": -1.4356908798217773
+        },
+        "forward": {
+          "1": -1.0016981760660808,
+          "2": -1.3445218404134114,
+          "3": -2.1069393157958984,
+          "4": -3.442505359649658,
+          "5": -2.011296272277832,
+          "6": -1.0337796211242676,
+          "7": -1.1372960408528645,
+          "8": -2.218783378601074,
+          "9": -1.481553077697754,
+          "10": -2.298856258392334
+        },
+        "reverse": {
+          "1": -1.1556498209635417,
+          "2": -1.2032063802083333,
+          "3": -2.4927992820739746,
+          "4": -3.8123068809509277,
+          "5": -2.1993748346964517,
+          "6": -1.5983710289001465,
+          "7": -1.4665412902832031,
+          "8": -2.9317264556884766,
+          "9": -1.756222089131673,
+          "10": -2.862971782684326
+        },
+        "repeat": {
+          "1": -0.8630851109822592,
+          "2": -0.8702227274576823,
+          "3": -2.4985227584838867,
+          "4": -3.8293776512145996,
+          "5": -2.0958757400512695,
+          "6": -1.4233908653259277,
+          "7": -1.2150650024414062,
+          "8": -2.525930881500244,
+          "9": -1.6320829391479492,
+          "10": -2.670736789703369
+        }
+      }
+    },
+    {
+      "id": "v_BenchPress_g16_c05",
+      "group": "BenchPress_g16",
+      "frame_indices": [
+        0,
+        41,
+        82,
+        123
+      ],
+      "class_number": 10,
+      "class_name": "BenchPress",
+      "raw": {
+        "single": "7",
+        "forward": "2",
+        "reverse": "2",
+        "repeat": "2"
+      },
+      "parsed": {
+        "single": 7,
+        "forward": 2,
+        "reverse": 2,
+        "repeat": 2
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -0.8492685953776041,
+          "2": -0.557610829671224,
+          "3": -1.7101569175720215,
+          "4": -2.190873622894287,
+          "5": -0.7552070617675781,
+          "6": -1.0366506576538086,
+          "7": -0.5381771723429362,
+          "8": -1.7163195610046387,
+          "9": -0.6663020451863607,
+          "10": -0.9419975280761719
+        },
+        "forward": {
+          "1": -0.8853677113850912,
+          "2": -0.2191311518351237,
+          "3": -2.4785995483398438,
+          "4": -3.408775806427002,
+          "5": -1.4624814987182617,
+          "6": -1.78975248336792,
+          "7": -1.3311468760172527,
+          "8": -2.745349884033203,
+          "9": -1.522901217142741,
+          "10": -1.7849011421203613
+        },
+        "reverse": {
+          "1": -0.7876625061035156,
+          "2": -0.12170950571695964,
+          "3": -2.3307881355285645,
+          "4": -3.4522509574890137,
+          "5": -1.3663355509440105,
+          "6": -1.6730427742004395,
+          "7": -1.2241106033325195,
+          "8": -2.613999366760254,
+          "9": -1.431544303894043,
+          "10": -1.6392617225646973
+        },
+        "repeat": {
+          "1": -0.7990868886311849,
+          "2": -0.17444737752278647,
+          "3": -2.046566963195801,
+          "4": -2.593275547027588,
+          "5": -1.2644116083780925,
+          "6": -1.4983372688293457,
+          "7": -1.2153139114379883,
+          "8": -2.448277473449707,
+          "9": -1.2393852869669597,
+          "10": -1.5039582252502441
+        }
+      }
+    },
+    {
+      "id": "v_BabyCrawling_g12_c03",
+      "group": "BabyCrawling_g12",
+      "frame_indices": [
+        0,
+        32,
+        63,
+        95
+      ],
+      "class_number": 4,
+      "class_name": "BabyCrawling",
+      "raw": {
+        "single": "4",
+        "forward": "2",
+        "reverse": "2",
+        "repeat": "2"
+      },
+      "parsed": {
+        "single": 4,
+        "forward": 2,
+        "reverse": 2,
+        "repeat": 2
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -0.9797274271647135,
+          "2": -0.39635594685872394,
+          "3": -1.6024627685546875,
+          "4": -0.2680783271789551,
+          "5": -0.2976582845052083,
+          "6": -1.1282777786254883,
+          "7": -0.5524492263793945,
+          "8": -1.1877107620239258,
+          "9": -0.7622887293497721,
+          "10": -0.9858579635620117
+        },
+        "forward": {
+          "1": -1.2644646962483723,
+          "2": -0.5976753234863281,
+          "3": -2.625605583190918,
+          "4": -1.431185245513916,
+          "5": -1.4496615727742512,
+          "6": -2.0004477500915527,
+          "7": -1.3572568893432617,
+          "8": -2.525169849395752,
+          "9": -1.6322088241577148,
+          "10": -2.0653185844421387
+        },
+        "reverse": {
+          "1": -1.1852620442708333,
+          "2": -0.6851650873819987,
+          "3": -2.855851650238037,
+          "4": -1.5245985984802246,
+          "5": -1.540953000386556,
+          "6": -2.5160632133483887,
+          "7": -1.4845250447591145,
+          "8": -2.804908275604248,
+          "9": -1.7773014704386394,
+          "10": -2.461329936981201
+        },
+        "repeat": {
+          "1": -0.9455868403116862,
+          "2": -0.32070446014404297,
+          "3": -2.4513535499572754,
+          "4": -1.1315979957580566,
+          "5": -1.170031229654948,
+          "6": -1.9668879508972168,
+          "7": -1.4097846349080403,
+          "8": -2.461573600769043,
+          "9": -1.6924346288045247,
+          "10": -1.8434491157531738
+        }
+      }
+    },
+    {
+      "id": "v_Basketball_g06_c02",
+      "group": "Basketball_g06",
+      "frame_indices": [
+        0,
+        33,
+        67,
+        100
+      ],
+      "class_number": 8,
+      "class_name": "Basketball",
+      "raw": {
+        "single": "9",
+        "forward": "9",
+        "reverse": "9",
+        "repeat": "9"
+      },
+      "parsed": {
+        "single": 9,
+        "forward": 9,
+        "reverse": 9,
+        "repeat": 9
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -1.1335420608520508,
+          "2": -1.425345738728841,
+          "3": -0.8126363754272461,
+          "4": -1.559096336364746,
+          "5": -0.43987496693929035,
+          "6": -1.2367420196533203,
+          "7": -0.39503828684488934,
+          "8": -1.0423212051391602,
+          "9": -0.11475944519042969,
+          "10": -0.8816051483154297
+        },
+        "forward": {
+          "1": -1.1382563908894856,
+          "2": -0.6390628814697266,
+          "3": -1.1594042778015137,
+          "4": -2.160007953643799,
+          "5": -0.6869176228841146,
+          "6": -1.4781947135925293,
+          "7": -1.0666672388712566,
+          "8": -1.1902923583984375,
+          "9": -0.4916083017985026,
+          "10": -1.0839486122131348
+        },
+        "reverse": {
+          "1": -1.1528695424397786,
+          "2": -1.0716819763183594,
+          "3": -0.8249530792236328,
+          "4": -1.8177504539489746,
+          "5": -0.7745291392008463,
+          "6": -1.2532248497009277,
+          "7": -0.8795483907063802,
+          "8": -0.9885320663452148,
+          "9": -0.40769100189208984,
+          "10": -1.0102486610412598
+        },
+        "repeat": {
+          "1": -1.1745866139729817,
+          "2": -1.1332283020019531,
+          "3": -0.7542028427124023,
+          "4": -2.139313220977783,
+          "5": -0.7432607014973959,
+          "6": -1.6508917808532715,
+          "7": -0.7735869089762369,
+          "8": -1.262038230895996,
+          "9": -0.4118509292602539,
+          "10": -1.0476393699645996
+        }
+      }
+    },
+    {
+      "id": "v_BalanceBeam_g09_c02",
+      "group": "BalanceBeam_g09",
+      "frame_indices": [
+        0,
+        26,
+        52,
+        78
+      ],
+      "class_number": 5,
+      "class_name": "BalanceBeam",
+      "raw": {
+        "single": "5",
+        "forward": "5",
+        "reverse": "5",
+        "repeat": "5"
+      },
+      "parsed": {
+        "single": 5,
+        "forward": 5,
+        "reverse": 5,
+        "repeat": 5
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -0.8004337946573893,
+          "2": -0.9675203959147135,
+          "3": -0.7579259872436523,
+          "4": -0.9925756454467773,
+          "5": -0.14220046997070312,
+          "6": -0.7484273910522461,
+          "7": -0.31781578063964844,
+          "8": -0.9206161499023438,
+          "9": -0.2975422541300456,
+          "10": -0.6530828475952148
+        },
+        "forward": {
+          "1": -1.4849735895792644,
+          "2": -1.5691006978352864,
+          "3": -1.7303733825683594,
+          "4": -2.0234947204589844,
+          "5": -0.4354063669840495,
+          "6": -1.525402545928955,
+          "7": -1.0463841756184895,
+          "8": -1.7414798736572266,
+          "9": -1.0450658798217773,
+          "10": -2.2510008811950684
+        },
+        "reverse": {
+          "1": -2.111569086710612,
+          "2": -2.3632214864095054,
+          "3": -3.1973628997802734,
+          "4": -3.391967296600342,
+          "5": -1.6719611485799153,
+          "6": -2.0782618522644043,
+          "7": -2.1570154825846353,
+          "8": -3.050881862640381,
+          "9": -2.013702074686686,
+          "10": -4.260079860687256
+        },
+        "repeat": {
+          "1": -0.7966852188110352,
+          "2": -0.9654639561971029,
+          "3": -0.7303872108459473,
+          "4": -1.3007001876831055,
+          "5": -0.43419742584228516,
+          "6": -0.9042534828186035,
+          "7": -0.6391302744547526,
+          "8": -1.3106427192687988,
+          "9": -0.5919214884440104,
+          "10": -0.7553153038024902
+        }
+      }
+    },
+    {
+      "id": "v_BandMarching_g09_c07",
+      "group": "BandMarching_g09",
+      "frame_indices": [
+        0,
+        44,
+        87,
+        131
+      ],
+      "class_number": 6,
+      "class_name": "BandMarching",
+      "raw": {
+        "single": "7",
+        "forward": "6",
+        "reverse": "6",
+        "repeat": "6"
+      },
+      "parsed": {
+        "single": 7,
+        "forward": 6,
+        "reverse": 6,
+        "repeat": 6
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -1.1039737065633137,
+          "2": -1.3545424143473308,
+          "3": -1.3192448616027832,
+          "4": -1.2659292221069336,
+          "5": -1.0609957377115886,
+          "6": -0.3228168487548828,
+          "7": -0.2519238789876302,
+          "8": -0.7273263931274414,
+          "9": -0.4623715082804362,
+          "10": -0.9850673675537109
+        },
+        "forward": {
+          "1": -1.1338551839192708,
+          "2": -1.2198479970296223,
+          "3": -1.8520183563232422,
+          "4": -2.2788848876953125,
+          "5": -1.3706728617350261,
+          "6": -0.32376909255981445,
+          "7": -0.8464892705281576,
+          "8": -1.4380784034729004,
+          "9": -1.149004618326823,
+          "10": -1.6515212059020996
+        },
+        "reverse": {
+          "1": -1.021807034810384,
+          "2": -0.9431428909301758,
+          "3": -1.3826804161071777,
+          "4": -1.7590913772583008,
+          "5": -1.3483943939208984,
+          "6": -0.37326574325561523,
+          "7": -0.7780329386393229,
+          "8": -1.6600046157836914,
+          "9": -0.8788118362426758,
+          "10": -1.2790770530700684
+        },
+        "repeat": {
+          "1": -1.0218509038289387,
+          "2": -1.0248572031656902,
+          "3": -1.804112434387207,
+          "4": -2.020268440246582,
+          "5": -1.4122931162516277,
+          "6": -0.6673569679260254,
+          "7": -0.7684688568115234,
+          "8": -1.4454402923583984,
+          "9": -1.0502681732177734,
+          "10": -1.4863944053649902
+        }
+      }
+    },
+    {
+      "id": "v_Archery_g21_c04",
+      "group": "Archery_g21",
+      "frame_indices": [
+        0,
+        68,
+        136,
+        204
+      ],
+      "class_number": 3,
+      "class_name": "Archery",
+      "raw": {
+        "single": "7",
+        "forward": "1",
+        "reverse": "1",
+        "repeat": "3"
+      },
+      "parsed": {
+        "single": 7,
+        "forward": 1,
+        "reverse": 1,
+        "repeat": 3
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -1.0177634557088215,
+          "2": -1.3510023752848308,
+          "3": -0.7493181228637695,
+          "4": -1.8908109664916992,
+          "5": -1.1127306620279949,
+          "6": -1.1192293167114258,
+          "7": -0.3453512191772461,
+          "8": -1.4401440620422363,
+          "9": -0.606013298034668,
+          "10": -1.2310924530029297
+        },
+        "forward": {
+          "1": -0.9669942855834961,
+          "2": -1.9264437357584636,
+          "3": -1.4963717460632324,
+          "4": -3.2411561012268066,
+          "5": -1.7621056238810222,
+          "6": -2.104158878326416,
+          "7": -1.3092460632324219,
+          "8": -2.7779064178466797,
+          "9": -1.815098762512207,
+          "10": -2.011070728302002
+        },
+        "reverse": {
+          "1": -0.9985739390055338,
+          "2": -2.082380930582682,
+          "3": -1.8307161331176758,
+          "4": -3.5470566749572754,
+          "5": -2.2037502924601235,
+          "6": -2.172934055328369,
+          "7": -1.543832778930664,
+          "8": -3.008378028869629,
+          "9": -2.072794278462728,
+          "10": -2.3442320823669434
+        },
+        "repeat": {
+          "1": -1.395424524943034,
+          "2": -2.3956400553385415,
+          "3": -1.222029685974121,
+          "4": -3.182089328765869,
+          "5": -2.0808496475219727,
+          "6": -2.173698902130127,
+          "7": -1.3600616455078125,
+          "8": -2.9744434356689453,
+          "9": -1.8566160202026367,
+          "10": -2.4089722633361816
+        }
+      }
+    },
+    {
+      "id": "v_ApplyEyeMakeup_g16_c03",
+      "group": "ApplyEyeMakeup_g16",
+      "frame_indices": [
+        0,
+        38,
+        75,
+        113
+      ],
+      "class_number": 1,
+      "class_name": "ApplyEyeMakeup",
+      "raw": {
+        "single": "5",
+        "forward": "1",
+        "reverse": "1",
+        "repeat": "5"
+      },
+      "parsed": {
+        "single": 5,
+        "forward": 1,
+        "reverse": 1,
+        "repeat": 5
+      },
+      "candidate_scores": {
+        "single": {
+          "1": -1.1582164764404297,
+          "2": -1.0334924062093098,
+          "3": -2.3552708625793457,
+          "4": -2.0192832946777344,
+          "5": -0.9804064432779948,
+          "6": -1.9505109786987305,
+          "7": -1.1222597757975261,
+          "8": -1.9427294731140137,
+          "9": -1.3801148732503254,
+          "10": -2.2637805938720703
+        },
+        "forward": {
+          "1": -1.0988823572794597,
+          "2": -1.7656898498535156,
+          "3": -2.2845592498779297,
+          "4": -2.858633518218994,
+          "5": -1.3476298650105794,
+          "6": -2.6130547523498535,
+          "7": -1.8604952494303386,
+          "8": -2.5496926307678223,
+          "9": -2.0219475428263345,
+          "10": -3.460418224334717
+        },
+        "reverse": {
+          "1": -1.2035903930664062,
+          "2": -1.6204172770182292,
+          "3": -1.9679222106933594,
+          "4": -2.4525809288024902,
+          "5": -1.2482738494873047,
+          "6": -2.5379605293273926,
+          "7": -1.7690359751383464,
+          "8": -2.6330628395080566,
+          "9": -1.970457394917806,
+          "10": -3.1646924018859863
+        },
+        "repeat": {
+          "1": -1.3024142583211262,
+          "2": -1.4694817860921223,
+          "3": -2.0357208251953125,
+          "4": -2.257493495941162,
+          "5": -1.0754798253377278,
+          "6": -2.4241509437561035,
+          "7": -1.5370044708251953,
+          "8": -2.5046472549438477,
+          "9": -1.8627843856811523,
+          "10": -2.520780086517334
+        }
+      }
+    }
+  ]
+}

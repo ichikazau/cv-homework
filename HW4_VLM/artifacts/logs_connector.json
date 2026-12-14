@@ -1,0 +1,1653 @@
+{
+  "base_model": "HuggingFaceTB/SmolVLM-256M-Instruct",
+  "base_revision": "d039ab0d4b9311b617e8ffec1d06c8464364aeb3",
+  "mode": "connector",
+  "trainable_parameter_groups": {
+    "connector": 7077888,
+    "lora": 0,
+    "frozen": 249407040
+  },
+  "trials": [
+    {
+      "lr": 0.0002,
+      "updates": [
+        {
+          "step": 1,
+          "loss": 5.80353730916977,
+          "gradient_norms": {
+            "connector": 29.09116554260254
+          }
+        },
+        {
+          "step": 2,
+          "loss": 2.7760421037673955,
+          "gradient_norms": {
+            "connector": 11.154139518737793
+          }
+        },
+        {
+          "step": 3,
+          "loss": 1.3701565481722355,
+          "gradient_norms": {
+            "connector": 7.615684986114502
+          }
+        },
+        {
+          "step": 4,
+          "loss": 1.485489534586668,
+          "gradient_norms": {
+            "connector": 6.100616931915283
+          }
+        },
+        {
+          "step": 5,
+          "loss": 0.7135144975036383,
+          "gradient_norms": {
+            "connector": 3.7464354038238525
+          }
+        },
+        {
+          "step": 6,
+          "loss": 0.8985773925669492,
+          "gradient_norms": {
+            "connector": 3.959270715713501
+          }
+        },
+        {
+          "step": 7,
+          "loss": 0.7851531028747558,
+          "gradient_norms": {
+            "connector": 3.2542688846588135
+          }
+        },
+        {
+          "step": 8,
+          "loss": 0.8151911009103059,
+          "gradient_norms": {
+            "connector": 4.009253025054932
+          }
+        },
+        {
+          "step": 9,
+          "loss": 0.7203339822590352,
+          "gradient_norms": {
+            "connector": 3.543753147125244
+          }
+        },
+        {
+          "step": 10,
+          "loss": 1.0695340337231753,
+          "gradient_norms": {
+            "connector": 2.9571151733398438
+          }
+        },
+        {
+          "step": 11,
+          "loss": 0.8174423810094594,
+          "gradient_norms": {
+            "connector": 3.9286391735076904
+          }
+        },
+        {
+          "step": 12,
+          "loss": 0.9794519506394862,
+          "gradient_norms": {
+            "connector": 2.5867698192596436
+          }
+        },
+        {
+          "step": 13,
+          "loss": 1.0235399984754618,
+          "gradient_norms": {
+            "connector": 2.81646990776062
+          }
+        },
+        {
+          "step": 14,
+          "loss": 0.6015128705650568,
+          "gradient_norms": {
+            "connector": 2.1069581508636475
+          }
+        },
+        {
+          "step": 15,
+          "loss": 0.740145292878151,
+          "gradient_norms": {
+            "connector": 3.0070602893829346
+          }
+        },
+        {
+          "step": 16,
+          "loss": 0.9931004201993346,
+          "gradient_norms": {
+            "connector": 2.39389705657959
+          }
+        },
+        {
+          "step": 17,
+          "loss": 0.6064901350066066,
+          "gradient_norms": {
+            "connector": 2.682748556137085
+          }
+        },
+        {
+          "step": 18,
+          "loss": 0.6027547184145078,
+          "gradient_norms": {
+            "connector": 2.1783242225646973
+          }
+        },
+        {
+          "step": 19,
+          "loss": 0.9058130596764385,
+          "gradient_norms": {
+            "connector": 2.168226718902588
+          }
+        },
+        {
+          "step": 20,
+          "loss": 0.8499123932793738,
+          "gradient_norms": {
+            "connector": 2.0234062671661377
+          }
+        },
+        {
+          "step": 21,
+          "loss": 0.5788628935115411,
+          "gradient_norms": {
+            "connector": 2.354771614074707
+          }
+        },
+        {
+          "step": 22,
+          "loss": 0.5988100331975147,
+          "gradient_norms": {
+            "connector": 2.6007139682769775
+          }
+        },
+        {
+          "step": 23,
+          "loss": 0.6729065825464203,
+          "gradient_norms": {
+            "connector": 2.1310014724731445
+          }
+        },
+        {
+          "step": 24,
+          "loss": 0.673671453539282,
+          "gradient_norms": {
+            "connector": 2.016056776046753
+          }
+        },
+        {
+          "step": 25,
+          "loss": 0.8192916464060545,
+          "gradient_norms": {
+            "connector": 2.7154641151428223
+          }
+        },
+        {
+          "step": 26,
+          "loss": 0.8460979251191021,
+          "gradient_norms": {
+            "connector": 2.155674457550049
+          }
+        },
+        {
+          "step": 27,
+          "loss": 0.5334111779928209,
+          "gradient_norms": {
+            "connector": 2.045914649963379
+          }
+        },
+        {
+          "step": 28,
+          "loss": 0.786187843605876,
+          "gradient_norms": {
+            "connector": 2.495495319366455
+          }
+        },
+        {
+          "step": 29,
+          "loss": 0.7848605897743255,
+          "gradient_norms": {
+            "connector": 2.26832914352417
+          }
+        },
+        {
+          "step": 30,
+          "loss": 0.48712178640998893,
+          "gradient_norms": {
+            "connector": 1.5244907140731812
+          }
+        },
+        {
+          "step": 31,
+          "loss": 0.7711581876035779,
+          "gradient_norms": {
+            "connector": 2.1570632457733154
+          }
+        },
+        {
+          "step": 32,
+          "loss": 0.6017464889213442,
+          "gradient_norms": {
+            "connector": 2.224123954772949
+          }
+        },
+        {
+          "step": 33,
+          "loss": 0.6910412127152085,
+          "gradient_norms": {
+            "connector": 2.6907055377960205
+          }
+        },
+        {
+          "step": 34,
+          "loss": 0.7929946630727499,
+          "gradient_norms": {
+            "connector": 3.022892475128174
+          }
+        },
+        {
+          "step": 35,
+          "loss": 0.5287049847654999,
+          "gradient_norms": {
+            "connector": 2.2182962894439697
+          }
+        },
+        {
+          "step": 36,
+          "loss": 0.8242135640233755,
+          "gradient_norms": {
+            "connector": 2.9590299129486084
+          }
+        },
+        {
+          "step": 37,
+          "loss": 0.6757970113772898,
+          "gradient_norms": {
+            "connector": 2.2702064514160156
+          }
+        },
+        {
+          "step": 38,
+          "loss": 0.921230975165963,
+          "gradient_norms": {
+            "connector": 3.557068347930908
+          }
+        },
+        {
+          "step": 39,
+          "loss": 0.7897099738242105,
+          "gradient_norms": {
+            "connector": 1.9403724670410156
+          }
+        },
+        {
+          "step": 40,
+          "loss": 0.966958617977798,
+          "gradient_norms": {
+            "connector": 2.3102970123291016
+          }
+        }
+      ],
+      "validation": [
+        {
+          "step": 20,
+          "metrics": {
+            "all": {
+              "n": 160,
+              "exact": 0.28125,
+              "relaxed": 0.40625
+            },
+            "human": {
+              "n": 80,
+              "exact": 0.3375,
+              "relaxed": 0.4125
+            },
+            "machine": {
+              "n": 80,
+              "exact": 0.225,
+              "relaxed": 0.4
+            }
+          }
+        },
+        {
+          "step": 40,
+          "metrics": {
+            "all": {
+              "n": 160,
+              "exact": 0.29375,
+              "relaxed": 0.40625
+            },
+            "human": {
+              "n": 80,
+              "exact": 0.3625,
+              "relaxed": 0.425
+            },
+            "machine": {
+              "n": 80,
+              "exact": 0.225,
+              "relaxed": 0.3875
+            }
+          }
+        }
+      ]
+    },
+    {
+      "lr": 0.0006,
+      "updates": [
+        {
+          "step": 1,
+          "loss": 5.80353730916977,
+          "gradient_norms": {
+            "connector": 29.09116554260254
+          }
+        },
+        {
+          "step": 2,
+          "loss": 2.589431488513947,
+          "gradient_norms": {
+            "connector": 10.495953559875488
+          }
+        },
+        {
+          "step": 3,
+          "loss": 1.1281118005514146,
+          "gradient_norms": {
+            "connector": 4.402468204498291
+          }
+        },
+        {
+          "step": 4,
+          "loss": 1.2223387168720365,
+          "gradient_norms": {
+            "connector": 2.8044726848602295
+          }
+        },
+        {
+          "step": 5,
+          "loss": 0.8366846285760401,
+          "gradient_norms": {
+            "connector": 2.671813488006592
+          }
+        },
+        {
+          "step": 6,
+          "loss": 0.8898855090141295,
+          "gradient_norms": {
+            "connector": 2.8658461570739746
+          }
+        },
+        {
+          "step": 7,
+          "loss": 0.8739356445148587,
+          "gradient_norms": {
+            "connector": 2.2706151008605957
+          }
+        },
+        {
+          "step": 8,
+          "loss": 0.8796295274049044,
+          "gradient_norms": {
+            "connector": 2.8239965438842773
+          }
+        },
+        {
+          "step": 9,
+          "loss": 0.8402551285922526,
+          "gradient_norms": {
+            "connector": 2.5052971839904785
+          }
+        },
+        {
+          "step": 10,
+          "loss": 1.0778125561773777,
+          "gradient_norms": {
+            "connector": 2.4071991443634033
+          }
+        },
+        {
+          "step": 11,
+          "loss": 0.8472313135862353,
+          "gradient_norms": {
+            "connector": 2.7721381187438965
+          }
+        },
+        {
+          "step": 12,
+          "loss": 1.0494341671466827,
+          "gradient_norms": {
+            "connector": 2.4761106967926025
+          }
+        },
+        {
+          "step": 13,
+          "loss": 1.188716272264719,
+          "gradient_norms": {
+            "connector": 2.5811212062835693
+          }
+        },
+        {
+          "step": 14,
+          "loss": 0.7432595321908592,
+          "gradient_norms": {
+            "connector": 2.1056885719299316
+          }
+        },
+        {
+          "step": 15,
+          "loss": 0.7939532129094005,
+          "gradient_norms": {
+            "connector": 2.0054283142089844
+          }
+        },
+        {
+          "step": 16,
+          "loss": 1.1202294178307057,
+          "gradient_norms": {
+            "connector": 2.0369880199432373
+          }
+        },
+        {
+          "step": 17,
+          "loss": 0.8321660697460174,
+          "gradient_norms": {
+            "connector": 2.147543430328369
+          }
+        },
+        {
+          "step": 18,
+          "loss": 0.7134534399956464,
+          "gradient_norms": {
+            "connector": 2.044670343399048
+          }
+        },
+        {
+          "step": 19,
+          "loss": 0.9748094487935306,
+          "gradient_norms": {
+            "connector": 1.7661713361740112
+          }
+        },
+        {
+          "step": 20,
+          "loss": 1.0500132251530885,
+          "gradient_norms": {
+            "connector": 1.8757431507110596
+          }
+        },
+        {
+          "step": 21,
+          "loss": 0.6985984673723578,
+          "gradient_norms": {
+            "connector": 1.6274470090866089
+          }
+        },
+        {
+          "step": 22,
+          "loss": 0.7159276515711099,
+          "gradient_norms": {
+            "connector": 1.8428354263305664
+          }
+        },
+        {
+          "step": 23,
+          "loss": 0.8289134729653597,
+          "gradient_norms": {
+            "connector": 1.6604185104370117
+          }
+        },
+        {
+          "step": 24,
+          "loss": 0.869618030078709,
+          "gradient_norms": {
+            "connector": 2.2427051067352295
+          }
+        },
+        {
+          "step": 25,
+          "loss": 1.0726247262209654,
+          "gradient_norms": {
+            "connector": 2.2872636318206787
+          }
+        },
+        {
+          "step": 26,
+          "loss": 0.87918733805418,
+          "gradient_norms": {
+            "connector": 1.5234732627868652
+          }
+        },
+        {
+          "step": 27,
+          "loss": 0.7453917980194092,
+          "gradient_norms": {
+            "connector": 2.164992570877075
+          }
+        },
+        {
+          "step": 28,
+          "loss": 0.9170058272778989,
+          "gradient_norms": {
+            "connector": 1.5542455911636353
+          }
+        },
+        {
+          "step": 29,
+          "loss": 0.9326537960208954,
+          "gradient_norms": {
+            "connector": 1.3273711204528809
+          }
+        },
+        {
+          "step": 30,
+          "loss": 0.6672651458531619,
+          "gradient_norms": {
+            "connector": 1.151847243309021
+          }
+        },
+        {
+          "step": 31,
+          "loss": 0.7789305850863458,
+          "gradient_norms": {
+            "connector": 1.411533236503601
+          }
+        },
+        {
+          "step": 32,
+          "loss": 0.7567677900195122,
+          "gradient_norms": {
+            "connector": 1.6497480869293213
+          }
+        },
+        {
+          "step": 33,
+          "loss": 0.7790958411991598,
+          "gradient_norms": {
+            "connector": 1.998057246208191
+          }
+        },
+        {
+          "step": 34,
+          "loss": 0.9763973718509078,
+          "gradient_norms": {
+            "connector": 2.0126092433929443
+          }
+        },
+        {
+          "step": 35,
+          "loss": 0.5692940603243188,
+          "gradient_norms": {
+            "connector": 1.3113172054290771
+          }
+        },
+        {
+          "step": 36,
+          "loss": 1.0806623980402945,
+          "gradient_norms": {
+            "connector": 1.8667595386505127
+          }
+        },
+        {
+          "step": 37,
+          "loss": 0.683892105333507,
+          "gradient_norms": {
+            "connector": 1.0471398830413818
+          }
+        },
+        {
+          "step": 38,
+          "loss": 1.0593268096446988,
+          "gradient_norms": {
+            "connector": 1.4901678562164307
+          }
+        },
+        {
+          "step": 39,
+          "loss": 0.9472723759710789,
+          "gradient_norms": {
+            "connector": 1.1603652238845825
+          }
+        },
+        {
+          "step": 40,
+          "loss": 1.0865525450557472,
+          "gradient_norms": {
+            "connector": 1.3379982709884644
+          }
+        }
+      ],
+      "validation": [
+        {
+          "step": 20,
+          "metrics": {
+            "all": {
+              "n": 160,
+              "exact": 0.2375,
+              "relaxed": 0.36875
+            },
+            "human": {
+              "n": 80,
+              "exact": 0.2875,
+              "relaxed": 0.3875
+            },
+            "machine": {
+              "n": 80,
+              "exact": 0.1875,
+              "relaxed": 0.35
+            }
+          }
+        },
+        {
+          "step": 40,
+          "metrics": {
+            "all": {
+              "n": 160,
+              "exact": 0.175,
+              "relaxed": 0.3125
+            },
+            "human": {
+              "n": 80,
+              "exact": 0.225,
+              "relaxed": 0.3375
+            },
+            "machine": {
+              "n": 80,
+              "exact": 0.125,
+              "relaxed": 0.2875
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "chosen": {
+    "lr": 0.0002,
+    "step": 40,
+    "metrics": {
+      "all": {
+        "n": 160,
+        "exact": 0.29375,
+        "relaxed": 0.40625
+      },
+      "human": {
+        "n": 80,
+        "exact": 0.3625,
+        "relaxed": 0.425
+      },
+      "machine": {
+        "n": 80,
+        "exact": 0.225,
+        "relaxed": 0.3875
+      }
+    }
+  },
+  "weights": "weights/connector.safetensors",
+  "gradient_accumulation": 20,
+  "train_ids": [
+    "train-134-2cf0e0fcd8c5",
+    "train-14-9c0a356ea5ed",
+    "train-41-3f80ad92658e",
+    "train-45-7331df7d2a77",
+    "train-7546-e99c0f93018c",
+    "train-7683-efe28be1e7b4",
+    "train-324-a867802c7f6b",
+    "train-64-b7ecee793313",
+    "train-300-1edac5c13140",
+    "train-114-89cd6ff57307",
+    "train-130-e1a559cf0a85",
+    "train-121-4ee6a46d63f9",
+    "train-384-ba51a898ef48",
+    "train-7390-a09ed95aeee0",
+    "train-225-accae560e603",
+    "train-28-7c57132af521",
+    "train-7558-7a2107094534",
+    "train-260-cdf96e902ba8",
+    "train-7381-732618e6efbe",
+    "train-176-accae560e603",
+    "train-173-e5a82079aaec",
+    "train-7600-6fca055bbf87",
+    "train-7659-9835573246bf",
+    "train-7178-158076051cff",
+    "train-7300-0d33d8a3a841",
+    "train-7640-775ae1d30f36",
+    "train-292-cc62a87a03c8",
+    "train-7544-3375cdb8c9b4",
+    "train-26-fd0cbf02e01d",
+    "train-319-9f35ba9a00f4",
+    "train-198-acecfe002b3e",
+    "train-195-3e2695b7559d",
+    "train-7580-72ce0e217739",
+    "train-7744-cca7a47a9c99",
+    "train-380-8af5b3215498",
+    "train-339-cd3401be9c3f",
+    "train-243-737f08595f7c",
+    "train-86-86bed181ccc0",
+    "train-7478-1fb876ddd5be",
+    "train-131-9476d95d27d0",
+    "train-7495-618c47b933c6",
+    "train-69-460212a0033c",
+    "train-352-98e553955e26",
+    "train-7262-e9b71a6f2b68",
+    "train-163-4ed9ef710927",
+    "train-201-a99f416c3f18",
+    "train-32-5bc16f8a1fe1",
+    "train-99-f2d4e8bc6245",
+    "train-214-038b15c278a2",
+    "train-338-98e553955e26",
+    "train-7471-3ea71541eebe",
+    "train-7671-d8448b8340ad",
+    "train-353-58be42fd9b2c",
+    "train-272-d283991bce0e",
+    "train-314-5ff9a7a2572d",
+    "train-181-d5cadf88a5b1",
+    "train-139-aa1cc2031bbe",
+    "train-7235-e0ad17fed766",
+    "train-7759-a15673a99c50",
+    "train-248-32b257ccd83c",
+    "train-7713-a5339c8a4418",
+    "train-140-244af5ea32b4",
+    "train-174-9d640c6fba9b",
+    "train-391-1174693366b1",
+    "train-96-9d640c6fba9b",
+    "train-7348-3c707aa3a8ec",
+    "train-7584-7a02548d960f",
+    "train-7594-008d1046439b",
+    "train-250-d5b3ae559597",
+    "train-43-13b4d57598d7",
+    "train-7644-0d2dce6de95b",
+    "train-7657-982914a224a7",
+    "train-7555-fecdf80ab72b",
+    "train-7606-f6483e41900b",
+    "train-7486-095d334c9751",
+    "train-7703-2401f1293ba9",
+    "train-7395-d7b331aa84c1",
+    "train-7712-bb8af5148107",
+    "train-7454-27891351c2cb",
+    "train-7736-c9a6397a6e36",
+    "train-287-4040be5e4e89",
+    "train-220-4013c87321dc",
+    "train-7246-d500853ca343",
+    "train-359-d2cf3a237109",
+    "train-343-d271aaebcab7",
+    "train-335-0b7d84cabb12",
+    "train-187-2c1cac4838f5",
+    "train-144-ab9e9d3c6e6b",
+    "train-152-5dedadd128c1",
+    "train-38-fd0cbf02e01d",
+    "train-7658-538f0bc82288",
+    "train-7582-c757427fae5b",
+    "train-7746-bedd1cea7ddb",
+    "train-7163-33cca1d0001c",
+    "train-374-ae94ea3eb2f6",
+    "train-158-ae1dfcb4ceca",
+    "train-199-489f1cfd9c83",
+    "train-351-48fc09e2e246",
+    "train-91-7f60ac6252ec",
+    "train-7638-eeca77a08cd5",
+    "train-191-9c55cf931bec",
+    "train-346-cc81c4148f7f",
+    "train-7741-42eca20d6e50",
+    "train-7592-a7db5fbc1d44",
+    "train-7385-eaf20508879b",
+    "train-211-acecfe002b3e",
+    "train-53-9cf96299153f",
+    "train-315-1eaa9e237503",
+    "train-7380-4e7515c94bfa",
+    "train-7382-7b67a6a1d311",
+    "train-398-f4c8c2c781b5",
+    "train-5-89f8d7835f9b",
+    "train-7710-9f4eb13e16b9",
+    "train-7726-7428069cc73f",
+    "train-298-5526eb0c6a9a",
+    "train-110-93c0fca013a5",
+    "train-230-75eade5b1810",
+    "train-111-86bed181ccc0",
+    "train-16-ff91984f6525",
+    "train-392-66264151f501",
+    "train-7420-02dbb00ca417",
+    "train-7739-2488bc32b6ac",
+    "train-7585-ad37c1bb6e17",
+    "train-70-05cf289b5d17",
+    "train-224-f61dc160465d",
+    "train-172-027628117706",
+    "train-7686-79e15474a5a0",
+    "train-7593-0d2dce6de95b",
+    "train-7571-676ce31326eb",
+    "train-7677-78b0abc0c565",
+    "train-82-cf95e128cb06",
+    "train-7725-53e24348415e",
+    "train-160-c5c3384080ee",
+    "train-7598-6cbdba7d90c6",
+    "train-386-9c0a356ea5ed",
+    "train-327-e9690067ea6a",
+    "train-7776-9c5a9db13068",
+    "train-120-1c6e015bfbc3",
+    "train-7771-434945eaf5cc",
+    "train-7549-152d951dc718",
+    "train-7632-bb6a6d42f2fd",
+    "train-7708-4e228f02042d",
+    "train-323-8f28dd543cc3",
+    "train-190-0aae5814f2dd",
+    "train-7689-fb6caef6a9c2",
+    "train-7603-025206d5d153",
+    "train-7633-4b6cf23eef7c",
+    "train-332-0eb5f682d2b5",
+    "train-98-9a63b7b90ce0",
+    "train-189-83680f994d98",
+    "train-7692-4a95d021dbae",
+    "train-363-e758cf73bfc7",
+    "train-7393-b70c8f69031a",
+    "train-7357-d28342827fb8",
+    "train-7387-05c281fc69ee",
+    "train-322-d3a88b33d5f7",
+    "train-7653-dd1926a8e5b3",
+    "train-306-8af5b3215498",
+    "train-238-6c7b90b47c97",
+    "train-42-e9690067ea6a",
+    "train-7425-8c69ae8d1fed",
+    "train-200-33f0adbe2e5d",
+    "train-7550-841e72792a95",
+    "train-7610-2b9a27de4760",
+    "train-7432-11105c5099ba",
+    "train-7448-d77e45b319d1",
+    "train-49-7b96ba5d0e6a",
+    "train-79-3aefc8e4f871",
+    "train-394-5d678fd1fae5",
+    "train-7272-e9b71a6f2b68",
+    "train-7564-71dfa554a3f2",
+    "train-7696-3aa229d91363",
+    "train-97-9dab068948b7",
+    "train-135-0d45734b6598",
+    "train-7461-c64b30c7a3e2",
+    "train-7363-b3eb3be70903",
+    "train-328-98e553955e26",
+    "train-280-1e8d98590204",
+    "train-7680-eec6714244d1",
+    "train-313-5c80ab60345b",
+    "train-7238-6d065d40e6c6",
+    "train-329-773307f81e44",
+    "train-7350-dd263447128d",
+    "train-286-c084db763381",
+    "train-7676-d7e3a50a1e09",
+    "train-7511-80f3d49327e8",
+    "train-244-85f5039b159c",
+    "train-7728-676ce31326eb",
+    "train-399-40c5947d0395",
+    "train-7504-c95319abd0f9",
+    "train-7534-ca1ca0dc6a77",
+    "train-63-c9b11a64b00d",
+    "train-7681-51f29bc014cf",
+    "train-7619-a2519ab9ef78",
+    "train-357-ca6427b7561d",
+    "train-146-0d45734b6598",
+    "train-7734-4a4c3e0ec31b",
+    "train-7749-37252c9df6d1",
+    "train-7668-d073d9df6c4f",
+    "train-7617-546a3d28f68f",
+    "train-7629-64cd476875dc",
+    "train-7563-9cc67dd03610",
+    "train-7510-e0afdc91e61e",
+    "train-239-cc62a87a03c8",
+    "train-364-581b48193a82",
+    "train-52-69c73e932893",
+    "train-95-e52b74fcf09d",
+    "train-7428-527ebea9deea",
+    "train-7612-ff73039bf0e3",
+    "train-7305-576244cda651",
+    "train-7698-2f9429edad84",
+    "train-7589-71dfa554a3f2",
+    "train-122-7cbc2150f3af",
+    "train-57-bba0e57922a1",
+    "train-7588-1841db5fbd68",
+    "train-376-0215b27b166b",
+    "train-7637-e1b20ddee95c",
+    "train-142-b7ecee793313",
+    "train-7416-a7db5fbc1d44",
+    "train-242-a9fe5d8c5947",
+    "train-7259-e9b71a6f2b68",
+    "train-7754-3b59c834e7e6",
+    "train-207-c8fb6a081f4b",
+    "train-7243-5dbfa7708cdc",
+    "train-7616-07cc9fe67b77",
+    "train-155-ad441fa20216",
+    "train-7501-f478af252c93",
+    "train-51-0ddf2ce2e2bd",
+    "train-24-257cd331f970",
+    "train-76-89f8d7835f9b",
+    "train-7325-839c5099503b",
+    "train-262-40398910e4f8",
+    "train-7311-8b3820bb2ddd",
+    "train-7755-0c2870377a8f",
+    "train-186-58f7ed191a3e",
+    "train-7721-5ff62baa2adb",
+    "train-7707-0b62012dc53f",
+    "train-295-778edb8ef9e4",
+    "train-7702-f17cde978166",
+    "train-7331-017dc227ec50",
+    "train-7443-2da7675442c5",
+    "train-161-489f1cfd9c83",
+    "train-168-cf95e128cb06",
+    "train-7402-d835217fc496",
+    "train-126-59938c9db12a",
+    "train-7439-8b3820bb2ddd",
+    "train-7287-51105df7875a",
+    "train-7599-8b3820bb2ddd",
+    "train-7669-538f0bc82288",
+    "train-202-bba0e57922a1",
+    "train-7716-b8eb194afcd4",
+    "train-7569-65407550a2c6",
+    "train-141-aba48d55ccc9",
+    "train-7474-162345051354",
+    "train-235-a99b03fb9bc7",
+    "train-7690-d0d4ea1c958f",
+    "train-337-317b4d2f91cd",
+    "train-297-7331df7d2a77",
+    "train-34-9418757c56ff",
+    "train-233-e1fa2dd50bed",
+    "train-7773-b29b36887ab9",
+    "train-7447-195efea4031b",
+    "train-22-63120ed0f767",
+    "train-7745-538f0bc82288",
+    "train-118-59938c9db12a",
+    "train-7665-3838d2581aec",
+    "train-7503-45da48517865",
+    "train-7523-3aa229d91363",
+    "train-377-8f442162f578",
+    "train-7581-bedc63cab935",
+    "train-7614-5ff62baa2adb",
+    "train-209-d41414b31113",
+    "train-296-f8cc0ddf8f73",
+    "train-132-baacb64db995",
+    "train-362-ebebc4c7559b",
+    "train-7618-a1202f76e6c7",
+    "train-7608-c900ab4ca3f1",
+    "train-349-eaf41ddd618b",
+    "train-278-d448e9fbbae5",
+    "train-108-90945d4ad9d2",
+    "train-7562-1c1736f302cf",
+    "train-7590-7b67a6a1d311",
+    "train-7302-605d79442441",
+    "train-356-58be42fd9b2c",
+    "train-7679-f94eb78b8955",
+    "train-7431-4ec94f69b603",
+    "train-7743-10fd84ffe4d0",
+    "train-7426-2be631cc14ed",
+    "train-213-6d0aa5abeca1",
+    "train-7545-64d2e97f4359",
+    "train-316-67cab5c31f3e",
+    "train-348-b96a2344ed19",
+    "train-263-33f0adbe2e5d",
+    "train-194-2c1cac4838f5",
+    "train-7620-64d2e97f4359",
+    "train-293-589541ea1bdf",
+    "train-7400-8c69ae8d1fed",
+    "train-7666-60c96fd22ecf",
+    "train-7655-87e1ba320e38",
+    "train-7737-654dfc06d531",
+    "train-7414-e39bb908a73a",
+    "train-279-be6e4da362e1",
+    "train-7340-6c0b659e4a0c",
+    "train-83-83680f994d98",
+    "train-7568-67e92dbd5bd7",
+    "train-50-d448e9fbbae5",
+    "train-255-e1e8b75acd90",
+    "train-7767-0099bf01d94a",
+    "train-89-9640e70d4198",
+    "train-7481-b1788497f112",
+    "train-39-efb3bfc55ef8",
+    "train-291-1fc221f0375b",
+    "train-7646-2da7675442c5",
+    "train-7604-d835217fc496",
+    "train-7359-eee48cdf2123",
+    "train-102-da4cae72b13d",
+    "train-106-f3b9e00d1ecf",
+    "train-7720-50f0274dd6c0",
+    "train-77-72ba03a6877d",
+    "train-7663-3ea71541eebe",
+    "train-325-e5a82079aaec",
+    "train-7268-51105df7875a",
+    "train-7223-6cbdba7d90c6",
+    "train-222-723bad597720",
+    "train-7611-2c3559b0e77b",
+    "train-259-13b4d57598d7",
+    "train-7484-a827f1d570c6",
+    "train-103-f3ad7a45b2bb",
+    "train-7349-8b267d03e4b4",
+    "train-92-ee33fef62056",
+    "train-7377-2cf123401096",
+    "train-7742-bf513e2550ba",
+    "train-7747-b7c7bc82654d",
+    "train-7265-12ed2bef57fd",
+    "train-285-28b331ccd621",
+    "train-127-d5cadf88a5b1",
+    "train-66-f050ff0fd8bb",
+    "train-7711-0314d9590859",
+    "train-7757-bb8af5148107",
+    "train-7694-11b9d0886153",
+    "train-241-beb450e51108",
+    "train-7730-3cc91dae15d1",
+    "train-7353-1c1736f302cf",
+    "train-62-e1a559cf0a85",
+    "train-7496-33cca1d0001c",
+    "train-390-c9b11a64b00d",
+    "train-378-b2822ff7fbe3",
+    "train-7364-325d8e9c436b",
+    "train-253-efb3bfc55ef8",
+    "train-7531-58c909c81607",
+    "train-138-bdf67e3d152c",
+    "train-7648-658a833918c0",
+    "train-153-4ed9ef710927",
+    "train-208-baacb64db995",
+    "train-7768-2f174ab21868",
+    "train-7748-44bbe0c7e1a6",
+    "train-7174-9136d73253e4",
+    "train-7266-cdeb1b2442c8",
+    "train-387-82aa646e8c47",
+    "train-245-edaa5b8413a6",
+    "train-7520-47b06023f192",
+    "train-13-da2697e2d366",
+    "train-308-8004c52123a4",
+    "train-7233-e98f20d8c18b",
+    "train-7338-9f74fe5cfd1d",
+    "train-7487-48a47f2b2388",
+    "train-7722-4e0b9ee35c19",
+    "train-7421-4de546c683fc",
+    "train-7595-9e79f485ef1c",
+    "train-59-c7ba9f0189d2",
+    "train-256-82aa646e8c47",
+    "train-7586-ad0a2aea4092",
+    "train-7412-0282776e7931",
+    "train-7282-4faa58de733a",
+    "train-249-8be5938e7c54",
+    "train-74-0ddf2ce2e2bd",
+    "train-88-da2697e2d366",
+    "train-8-f3dc90b39efd",
+    "train-331-2a9843dc0593",
+    "train-31-e49dcd94f58f",
+    "train-7247-5a50f6c5f149",
+    "train-148-f61dc160465d",
+    "train-7310-ed805800e445",
+    "train-388-1e67112df324",
+    "train-294-0daca7ddc3fa",
+    "train-7650-ef69a40d425e",
+    "train-105-e383893b9121",
+    "train-7457-b47b0d6e250d",
+    "train-237-bba0e57922a1",
+    "train-385-6185790eecbd",
+    "train-7656-475746e412ba",
+    "train-7424-073212165428",
+    "train-15-59c3051c08be",
+    "train-395-c6147b762b96",
+    "train-137-a99f416c3f18",
+    "train-7735-148ea2d6d662",
+    "train-107-0a2912692deb",
+    "train-7465-91cefe742a5e",
+    "train-7609-073212165428",
+    "train-216-24bd34bb51fe",
+    "train-7493-f8a122659d96",
+    "train-7410-d500853ca343",
+    "train-7257-17aa3692807d",
+    "train-3-257cd331f970",
+    "train-7452-195efea4031b",
+    "train-7693-0bf67a447621",
+    "train-7283-47b06023f192",
+    "train-7634-6fca055bbf87",
+    "train-178-078d0799749a",
+    "train-7373-d0d6ccb5a085",
+    "train-7621-1fd2bc67fdd9",
+    "train-7700-b0170808e4ad",
+    "train-197-660a7a28da85",
+    "train-7327-530beaf86120",
+    "train-7567-8ee70cbb1842",
+    "train-7753-5e072a69c55a",
+    "train-7756-207e6c47034a",
+    "train-7298-98ce5744b5aa",
+    "train-101-49e59b694a1c",
+    "train-7687-a3dfa8bcfe9d",
+    "train-7661-800c359584a8",
+    "train-7250-539a18fd6d82",
+    "train-7750-0bf67a447621",
+    "train-7483-1cdd038535ac",
+    "train-7289-576244cda651",
+    "train-283-3f4a5c586d02",
+    "train-228-63120ed0f767",
+    "train-7415-1492f011cfa4",
+    "train-75-deb44217b69d",
+    "train-162-9228ff2823bf",
+    "train-7169-97dd876d942a",
+    "train-7467-cf258eeb46e0",
+    "train-7411-11105c5099ba",
+    "train-382-46b6f8a16b6b",
+    "train-7673-51b375c33f11",
+    "train-303-723bad597720",
+    "train-7244-4a5962f658c9",
+    "train-7476-1588b56a2177",
+    "train-7587-5955c52a6c80",
+    "train-7473-10bf1534f44b",
+    "train-7512-c9a6397a6e36",
+    "train-396-a9fe5d8c5947",
+    "train-7578-3e710656e420",
+    "train-281-cc2f0c68269f",
+    "train-307-ae1dfcb4ceca",
+    "train-246-63120ed0f767",
+    "train-7763-69258f60aa4a",
+    "train-360-ff7c6513b8aa",
+    "train-7631-2d1bf2b5a9ed",
+    "train-7649-527906662c27",
+    "train-143-1e8d92ac5453",
+    "train-7751-b966417db635",
+    "train-159-758f1ff4b74f",
+    "train-113-9640e70d4198",
+    "train-7642-0238a62f2657",
+    "train-85-4013c87321dc",
+    "train-123-eaf41ddd618b",
+    "train-7514-4a14a91a29da",
+    "train-7356-25d51eae2475",
+    "train-231-f046ea0c7c10",
+    "train-7417-158076051cff",
+    "train-7729-9bb1ee9ddd90",
+    "train-7285-11b9d0886153",
+    "train-27-b96a2344ed19",
+    "train-273-e683d9c9c3bc",
+    "train-1-44086e2041ee",
+    "train-7375-3c707aa3a8ec",
+    "train-183-75eade5b1810",
+    "train-7654-15dab3ed58f8",
+    "train-7769-b0ad39ff9813",
+    "train-18-171d78a0e664",
+    "train-258-1c6e015bfbc3",
+    "train-48-5dedadd128c1",
+    "train-375-2006c22a829c",
+    "train-7775-a1421d4b48c0",
+    "train-7464-cc31e2d0a3ca",
+    "train-340-48fc09e2e246",
+    "train-117-3c82a2f97968",
+    "train-381-8ca118da8754",
+    "train-310-c5c3384080ee",
+    "train-7459-6031f266c3d1",
+    "train-203-1fb0dd3af5da",
+    "train-7705-dd1926a8e5b3",
+    "train-7766-475988547ac3",
+    "train-7379-96a8603fba52",
+    "train-7507-bb8af5148107",
+    "train-7602-d073d9df6c4f",
+    "train-7740-c1bd2f71536d",
+    "train-7635-84a908e54ac7",
+    "train-154-deb44217b69d",
+    "train-7628-7fbf525bc1a0",
+    "train-367-ebebc4c7559b",
+    "train-309-9f727898d6e4",
+    "train-7429-74acb08060a0",
+    "train-277-46177ac0624e",
+    "train-7214-9e634690244d",
+    "train-7624-92412092551a",
+    "train-33-e9690067ea6a",
+    "train-269-219272f63e9a",
+    "train-368-6908185b6f29",
+    "train-7623-20ccef82d722",
+    "train-261-4bffd643b55a",
+    "train-234-349f108ed599",
+    "train-354-8389a8442529",
+    "train-192-1288ee408919",
+    "train-35-260c48c61d45",
+    "train-7758-eaf20508879b",
+    "train-182-9a63b7b90ce0",
+    "train-149-4eb14c1178fd",
+    "train-133-bdf67e3d152c",
+    "train-7752-cddc9d512bfb",
+    "train-4-bec2fe87ce73",
+    "train-7539-edb4402e864c",
+    "train-7230-c64b30c7a3e2",
+    "train-302-332fb8587089",
+    "train-7323-4b4b0b5c1a9a",
+    "train-78-6d0aa5abeca1",
+    "train-7525-7a02548d960f",
+    "train-257-8a0787a89056",
+    "train-171-ff91984f6525",
+    "train-7647-eb46ab68f7b9",
+    "train-7675-53e24348415e",
+    "train-46-06d7a226f637",
+    "train-23-260c48c61d45",
+    "train-7724-1b377a00d230",
+    "train-21-40398910e4f8",
+    "train-184-f3dc90b39efd",
+    "train-7701-9228ea280008",
+    "train-345-0760385e1214",
+    "train-334-3f6bdb09d1d3",
+    "train-7706-1b223285a182",
+    "train-7577-9cb03e57fbcb",
+    "train-7470-f2d35f8a6a32",
+    "train-361-4db4e0d74e52",
+    "train-7678-703964baf59e",
+    "train-369-9f727898d6e4",
+    "train-7389-6c0b659e4a0c",
+    "train-119-7cbc2150f3af",
+    "train-169-ba1d8db89b00",
+    "train-156-0215b27b166b",
+    "train-7528-25210a941902",
+    "train-333-63873d9da8d7",
+    "train-341-3e2695b7559d",
+    "train-93-3f80ad92658e",
+    "train-212-e758cf73bfc7",
+    "train-7334-a7db5fbc1d44",
+    "train-128-c521b5f19b07",
+    "train-129-413dfba452d0",
+    "train-188-1eaa9e237503",
+    "train-7406-8b3820bb2ddd",
+    "train-7560-eec6714244d1",
+    "train-7506-8deedc23b838",
+    "train-330-b65fbc7b898f",
+    "train-7553-63b486aeb786",
+    "train-7530-bf8d4ac50362",
+    "train-7370-a9955066eea1",
+    "train-151-97ece3cfeefd",
+    "train-7444-85ecf562594f",
+    "train-373-8b07b9ec115e",
+    "train-58-28b331ccd621",
+    "train-2-da4cae72b13d",
+    "train-7583-63b94d42bafe",
+    "train-145-c30be1128aae",
+    "train-7662-2e9c4552c01a",
+    "train-217-89eeb7aaece9",
+    "train-7-9028dbfeb0e7",
+    "train-7245-edfd1acd91f9",
+    "train-7466-5369e064b58a",
+    "train-7660-3885e110f32e",
+    "train-326-94051ef5cf2f",
+    "train-7547-197ea6434e3d",
+    "train-7442-1a7f8e2bfc84",
+    "train-266-857d3d0653eb",
+    "train-7532-f0bafc1dd061",
+    "train-180-413dfba452d0",
+    "train-177-ad441fa20216",
+    "train-11-3f6bdb09d1d3",
+    "train-7535-4de546c683fc",
+    "train-7479-732618e6efbe",
+    "train-170-773307f81e44",
+    "train-7630-c44af15b9522",
+    "train-7502-d5a65dae1690",
+    "train-223-ef21da563245",
+    "train-240-332fb8587089",
+    "train-336-82166ec897ee",
+    "train-7509-dcbf994bf8bd",
+    "train-72-a99f416c3f18",
+    "train-7320-4e7515c94bfa",
+    "train-7329-99bfe252a626",
+    "train-284-f046ea0c7c10",
+    "train-47-e1fa2dd50bed",
+    "train-60-bba0e57922a1",
+    "train-7518-d32281cbdc10",
+    "train-7488-5cf10f1b5f26",
+    "train-7538-d69e5e3154a5",
+    "train-312-895d54cbed60",
+    "train-7317-e3b1a1382654",
+    "train-7515-3603e1aba9d0",
+    "train-342-9f1c1286ba41",
+    "train-365-4a2853bc80c5",
+    "train-383-90572eefb349",
+    "train-7215-99bfe252a626",
+    "train-20-46b6f8a16b6b",
+    "train-167-078d0799749a",
+    "train-7636-1a6f5223d359",
+    "train-7248-fd535bd3d803",
+    "train-7371-576244cda651",
+    "train-232-85f5039b159c",
+    "train-7345-f894f3723ffd",
+    "train-7446-5cf10f1b5f26",
+    "train-7498-1c1736f302cf",
+    "train-7761-4be343db6256",
+    "train-7242-e082a88586fd",
+    "train-30-660a7a28da85",
+    "train-372-ee33fef62056",
+    "train-7626-6dffd355f30d",
+    "train-7475-306203afdc29",
+    "train-210-a03c15048f16",
+    "train-6-beb450e51108",
+    "train-370-ba51a898ef48",
+    "train-7508-0ecd36e18ba9",
+    "train-206-e8d74d9bae89",
+    "train-29-82166ec897ee",
+    "train-7386-b8eb194afcd4",
+    "train-65-e9690067ea6a",
+    "train-7551-7fbf525bc1a0",
+    "train-37-f3b9e00d1ecf",
+    "train-179-4a2853bc80c5",
+    "train-7672-0e1f63ce7ee2",
+    "train-147-ba99b8065f00",
+    "train-7682-c0fdf68d89fc",
+    "train-7557-37252c9df6d1",
+    "train-350-be03050a740c",
+    "train-318-dcc5932a0d52",
+    "train-7738-8eb017c786d1",
+    "train-7294-903370f3e4d9",
+    "train-215-092d343098e6",
+    "train-7542-9ce03abcd71e",
+    "train-7438-9ce03abcd71e",
+    "train-7667-9f1ba289a4d0",
+    "train-17-1e6b9910fbc7",
+    "train-7388-4258f4d00ad4",
+    "train-10-bec2fe87ce73",
+    "train-389-b74096a75d80",
+    "train-7652-07cc9fe67b77",
+    "train-7718-acfb5365cba7",
+    "train-317-c0994feb4546",
+    "train-7344-839c5099503b",
+    "train-90-038b15c278a2",
+    "train-271-a99f416c3f18",
+    "train-84-444d14fcf43a",
+    "train-275-349f108ed599",
+    "train-81-5bc16f8a1fe1",
+    "train-229-46e7ae19bc7e",
+    "train-204-219272f63e9a",
+    "train-265-d41414b31113",
+    "train-115-8cb516a05754",
+    "train-7684-4e228f02042d",
+    "train-7733-6f333bb288aa",
+    "train-321-9f6c86df59a4",
+    "train-7764-58506897ea3d",
+    "train-379-c30be1128aae",
+    "train-61-6be8cc9ea5ae",
+    "train-40-6c7b90b47c97",
+    "train-267-63873d9da8d7",
+    "train-366-0aae5814f2dd",
+    "train-7574-a16ddde5efb5",
+    "train-7403-7a699456fe48",
+    "train-226-df7021a91ea3",
+    "train-7664-768ab0eeb305",
+    "train-185-72ba03a6877d",
+    "train-7770-257314ad3a6c",
+    "train-112-8be5938e7c54",
+    "train-301-23243ce2f213",
+    "train-7451-23903f4149a9",
+    "train-7670-9f1ba289a4d0",
+    "train-36-f3ad7a45b2bb",
+    "train-304-a5591f06a896",
+    "train-7597-d0283915c2f0",
+    "train-7485-3c707aa3a8ec",
+    "train-344-3f4a5c586d02",
+    "train-7209-5486312b89a2",
+    "train-124-c7ba9f0189d2",
+    "train-55-23243ce2f213",
+    "train-157-8cb516a05754",
+    "train-7192-9c7e9f7cd3e1",
+    "train-7613-d25f9218c34b",
+    "train-164-60f9531e2de2",
+    "train-7280-41af76310cdf",
+    "train-7732-ded2b5d727f3",
+    "train-7374-1c1736f302cf",
+    "train-7601-ef69a40d425e",
+    "train-7477-25d51eae2475",
+    "train-7449-477fa8440535",
+    "train-393-80b3a60737ff",
+    "train-268-54863db3f047",
+    "train-7522-1189bb7449e0",
+    "train-7407-aa4835e7ec9b",
+    "train-87-c9a2e7dfd0e0",
+    "train-94-895d54cbed60",
+    "train-7691-6d3b545ccfc0",
+    "train-7384-5aa8f84d672c",
+    "train-7236-5b9cdfff7101",
+    "train-236-8ca118da8754",
+    "train-219-0daca7ddc3fa",
+    "train-7554-edb4402e864c",
+    "train-166-c9332d50fbd6",
+    "train-7499-012c71022537",
+    "train-7596-048adc9a8d4f",
+    "train-0-1e6b9910fbc7",
+    "train-355-ba1d8db89b00",
+    "train-7347-f1343f5772d6",
+    "train-7256-4d23c30220e5",
+    "train-7396-05b9e83887c1",
+    "train-68-3c82a2f97968",
+    "train-44-90945d4ad9d2",
+    "train-7625-a0d649283836",
+    "train-165-1832702e400b",
+    "train-371-b96a2344ed19",
+    "train-7521-19e2ee79c27e",
+    "train-264-78a7c72175b6",
+    "train-116-0760385e1214",
+    "train-7255-8ed52a9be39a",
+    "train-104-01186480ef8e",
+    "train-9-60f9531e2de2",
+    "train-7697-695a80e049f7",
+    "train-221-33936c3f2774",
+    "train-311-8b07b9ec115e",
+    "train-274-cc2f0c68269f",
+    "train-7435-7731dfa2e1c2",
+    "train-7762-5e66954ab5bb",
+    "train-7651-d68bc17492f8",
+    "train-73-ca0c0c781402",
+    "train-54-f050ff0fd8bb",
+    "train-7517-f35bbdda9bda",
+    "train-7559-2d34c9520d74",
+    "train-25-ff7c6513b8aa",
+    "train-7346-f894f3723ffd",
+    "train-251-9cf96299153f",
+    "train-7714-ff73039bf0e3",
+    "train-109-f2d4e8bc6245",
+    "train-196-fefb4f8fa6e6",
+    "train-7453-28b9312e7065",
+    "train-125-9028dbfeb0e7",
+    "train-7541-017dc227ec50",
+    "train-19-758f1ff4b74f",
+    "train-7306-b029f91ec79d",
+    "train-282-80b3a60737ff",
+    "train-7641-475746e412ba",
+    "train-288-e1e8b75acd90",
+    "train-7639-618c47b933c6",
+    "train-7717-acfb5365cba7",
+    "train-100-9dab068948b7",
+    "train-290-1288ee408919",
+    "train-276-569892d0a4dc",
+    "train-136-edaa5b8413a6",
+    "train-7674-d6d1cece056d",
+    "train-299-b74096a75d80",
+    "train-205-93c0fca013a5",
+    "train-80-8f4057aed1cd",
+    "train-7704-bb9bdfee589e",
+    "train-289-1e8d92ac5453",
+    "train-7304-d7b331aa84c1",
+    "train-7492-2022fcfad522",
+    "train-7540-cb82d24bd49c",
+    "train-7772-70dc4b5d033f",
+    "train-7208-d7752c2c671a",
+    "train-7463-d500853ca343",
+    "train-7765-53e24348415e",
+    "train-7337-69fc743a3bc3",
+    "train-56-05cf289b5d17",
+    "train-252-8389a8442529",
+    "train-71-460212a0033c",
+    "train-175-a03c15048f16",
+    "train-305-237587292c62",
+    "train-67-b51ae0ea5c48",
+    "train-150-f8cc0ddf8f73",
+    "train-12-7b96ba5d0e6a",
+    "train-7715-9d329df12600",
+    "train-227-32b257ccd83c",
+    "train-254-2e32075d44e6",
+    "train-7513-ce9307fe6c7c",
+    "train-7526-b446da6db79a",
+    "train-270-39ebffe7f7eb",
+    "train-347-1fb0dd3af5da",
+    "train-7494-cbdbd922f2f8",
+    "train-193-49e59b694a1c",
+    "train-7378-cdeb1b2442c8",
+    "train-7536-5cf092cf7533",
+    "train-7760-9b9ae9d1f1b3",
+    "train-358-01ef0fe3ff32",
+    "train-320-0b7d84cabb12",
+    "train-7369-abb2c8c5669a",
+    "train-7643-f8ceca12c02e",
+    "train-7468-31fe16281fee",
+    "train-7365-12ed2bef57fd",
+    "train-397-237587292c62",
+    "train-218-32b257ccd83c",
+    "train-247-634a61c0821d",
+    "train-7433-0f98ccfaafb4"
+  ],
+  "selection_ids": [
+    "val-912-a0d0927d233b",
+    "val-924-004107738ab6",
+    "val-928-91d8bc5243dc",
+    "val-64-f1b4a1e01d71",
+    "val-0-ac9e712212dd",
+    "val-867-93d0d6ec80f6",
+    "val-807-53e151ca1ec7",
+    "val-755-34e37edb445d",
+    "val-886-9a9d5e971e44",
+    "val-11-2c5041dc8e1e",
+    "val-940-8754ba9d4416",
+    "val-10-4dba8172cb56",
+    "val-5-d2269371d55e",
+    "val-751-cd5a9a0ea092",
+    "val-57-bfb61f5baf5d",
+    "val-934-9f38f4871ded",
+    "val-901-a98fcdadb216",
+    "val-72-924c298d6f8e",
+    "val-54-8831d8847ae4",
+    "val-55-8183f961b6f8",
+    "val-38-3583dc26c2e3",
+    "val-752-ae7c955aa552",
+    "val-876-e270996c56c8",
+    "val-45-cef425ccdd31",
+    "val-828-686a21eba8ad",
+    "val-2-be05e9759eb9",
+    "val-922-8fbea1dc930f",
+    "val-792-18ce5905f6df",
+    "val-68-473c471ac752",
+    "val-8-8de519296ece",
+    "val-855-8fbea1dc930f",
+    "val-21-4f74a762642b",
+    "val-14-7ef7d4fc11ac",
+    "val-7-0e0279dd0855",
+    "val-33-5ed5db3771a3",
+    "val-880-5207e6b304f5",
+    "val-791-fd24b7abaf6f",
+    "val-53-7db2f00b80a3",
+    "val-866-5768c78fd32e",
+    "val-50-0831489571e1",
+    "val-750-4d428d927247",
+    "val-904-790a7c7d5db5",
+    "val-930-9f9744c7ff13",
+    "val-60-8e6b6b6ee17a",
+    "val-6-25cb46fa1596",
+    "val-77-c7181a6eaf25",
+    "val-4-4dba8172cb56",
+    "val-71-876833602203",
+    "val-799-f64f8e233d7d",
+    "val-848-53539e996ce6",
+    "val-933-c2031d0490f6",
+    "val-67-3f5652bc7898",
+    "val-763-5521f6fdaa94",
+    "val-46-aacbeff0e02c",
+    "val-760-93d0d6ec80f6",
+    "val-770-53e151ca1ec7",
+    "val-78-f3faf0680af9",
+    "val-35-ffd56c120959",
+    "val-41-1cd4c4d2c6f4",
+    "val-846-dfece84a9fed",
+    "val-62-55aa199482cc",
+    "val-885-8fe4bd577890",
+    "val-73-c27bc5d7d39a",
+    "val-903-292cded672e6",
+    "val-893-38290842a07d",
+    "val-29-1c711870e80f",
+    "val-70-5cfe4edf499b",
+    "val-52-98f9569ee30d",
+    "val-75-f563bbd8fa68",
+    "val-790-0da288bb43ae",
+    "val-76-d2269371d55e",
+    "val-34-fbf2bf4eac01",
+    "val-778-1b138862dcf3",
+    "val-834-0955681ff8b4",
+    "val-852-69f5cfdb6aa6",
+    "val-18-d98c6b1d7565",
+    "val-63-e57247030ea3",
+    "val-58-29fdec48277f",
+    "val-808-a0d0927d233b",
+    "val-784-1e3ba553bd9f",
+    "val-17-ac9e712212dd",
+    "val-871-6f4c140b6918",
+    "val-3-11eaab81ff78",
+    "val-25-d5c5f72ab1c4",
+    "val-832-60b27fb96b05",
+    "val-24-11eaab81ff78",
+    "val-15-e3fe0d322297",
+    "val-44-d888075dc271",
+    "val-59-4a15f9e2cceb",
+    "val-69-876833602203",
+    "val-1-2716c610c474",
+    "val-61-c202526d6293",
+    "val-937-cdbf644cd688",
+    "val-16-ca9c061a13d1",
+    "val-37-745e3ed8caf9",
+    "val-721-1b138862dcf3",
+    "val-919-50d132928dc8",
+    "val-856-80b1080998d6",
+    "val-32-82694ca5b5e9",
+    "val-907-6e3c6e5d502f",
+    "val-844-18ce5905f6df",
+    "val-845-dfece84a9fed",
+    "val-815-920b34de20f2",
+    "val-929-c2031d0490f6",
+    "val-806-87801cc50ad8",
+    "val-935-656a6ec0164b",
+    "val-47-5973795067ff",
+    "val-30-92c51c281ae6",
+    "val-857-8ce5f4278935",
+    "val-797-4ea915b5a6b7",
+    "val-28-c3ebb3de95c2",
+    "val-31-c4269a51fc69",
+    "val-39-c68ad8ba7211",
+    "val-13-88d16b76bc22",
+    "val-872-a276643ead9e",
+    "val-786-89eb9568bb9d",
+    "val-74-195e412de0c1",
+    "val-43-88085325737d",
+    "val-892-9c4439499b90",
+    "val-65-5ed5db3771a3",
+    "val-26-3583dc26c2e3",
+    "val-48-882c7f3d23b8",
+    "val-40-deeafa81472b",
+    "val-789-287b238e567f",
+    "val-884-5521f6fdaa94",
+    "val-858-1f12af3b74b8",
+    "val-878-ea4b508060dc",
+    "val-925-2111cd63b859",
+    "val-874-7708dbab11eb",
+    "val-926-c84eb46e671e",
+    "val-22-1dc6340956a4",
+    "val-36-90ca2dec4a4b",
+    "val-19-26c016501033",
+    "val-51-195e412de0c1",
+    "val-746-ae7c955aa552",
+    "val-906-dff48a213832",
+    "val-859-8c951cd67e02",
+    "val-836-62bb5f691743",
+    "val-895-883004a61979",
+    "val-918-5768c78fd32e",
+    "val-813-9ae51220efee",
+    "val-891-6e3c6e5d502f",
+    "val-66-8831d8847ae4",
+    "val-860-7a9994ec868e",
+    "val-838-f64f8e233d7d",
+    "val-49-0b85dd949672",
+    "val-23-ffd56c120959",
+    "val-27-68b395b7defa",
+    "val-56-5cfe4edf499b",
+    "val-9-63c096469276",
+    "val-79-8afe3bf38c82",
+    "val-12-0b85dd949672",
+    "val-913-97348489a8f6",
+    "val-822-7f07923beba0",
+    "val-720-a0d0927d233b",
+    "val-923-5d09fa6b246f",
+    "val-20-138e904c504a",
+    "val-42-501f2d1f96b1",
+    "val-839-478326e00a43",
+    "val-850-4ddfd59efb39"
+  ]
+}

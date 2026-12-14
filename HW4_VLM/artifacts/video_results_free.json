@@ -1,0 +1,315 @@
+{
+  "metrics": {
+    "single": {
+      "n": 12,
+      "accuracy": 0.0,
+      "out_of_list": 12
+    },
+    "forward": {
+      "n": 12,
+      "accuracy": 0.0,
+      "out_of_list": 12
+    },
+    "reverse": {
+      "n": 12,
+      "accuracy": 0.0,
+      "out_of_list": 12
+    },
+    "repeat": {
+      "n": 12,
+      "accuracy": 0.0,
+      "out_of_list": 12
+    }
+  },
+  "rows": [
+    {
+      "id": "v_BasketballDunk_g11_c04",
+      "frame_indices": [
+        0,
+        28,
+        57,
+        85
+      ],
+      "class_number": 9,
+      "class_name": "BasketballDunk",
+      "raw": {
+        "single": "6:20\nAnswer: 10:20\n\nThe image is a basketball game scene from a basketball game, specifically a basketball game",
+        "forward": "1: Apply Eye Makeup\n2: Apply Lipstick\n3: Archery\n4: Baby Crawling\n5: Balance Beam\n6:",
+        "reverse": "1: Apply Eye Makeup\n2: Apply Lipstick\n3: Archery\n4: Baby Crawling\n5: Balance Beam\n6:",
+        "repeat": "6:\nAnswer: 10."
+      },
+      "parsed": {
+        "single": null,
+        "forward": null,
+        "reverse": null,
+        "repeat": null
+      }
+    },
+    {
+      "id": "v_BandMarching_g06_c01",
+      "frame_indices": [
+        0,
+        22,
+        45,
+        67
+      ],
+      "class_number": 6,
+      "class_name": "BandMarching",
+      "raw": {
+        "single": "1: Apply Eye Makeup\n2: Apply Lipstick\n3: Archery\n4: Baby Crawling\n5: Balance Beam\n6:",
+        "forward": "5: Balance Beam",
+        "reverse": "1: Apply Eye Makeup\n2: Apply Lipstick\n3: Archery\n4: Baby Crawling\n5: Balance Beam\n6:",
+        "repeat": "1: Apply Eye Makeup\n2: Apply Lipstick\n3: Archery\n4: Baby Crawling\n5: Balance Beam\n6:"
+      },
+      "parsed": {
+        "single": null,
+        "forward": null,
+        "reverse": null,
+        "repeat": null
+      }
+    },
+    {
+      "id": "v_Basketball_g09_c02",
+      "frame_indices": [
+        0,
+        34,
+        69,
+        103
+      ],
+      "class_number": 8,
+      "class_name": "Basketball",
+      "raw": {
+        "single": "4: Balance Beam",
+        "forward": "1: Apply Eye Makeup\n2: Apply Lipstick\n3: Archery\n4: Baby Crawling\n5: Balance Beam\n6:",
+        "reverse": "1: Apply Eye Makeup\n2: Apply Lipstick\n3: Archery\n4: Baby Crawling\n5: Balance Beam\n6:",
+        "repeat": "1: Apply Eye Makeup\n2: Apply Lipstick\n3: Archery\n4: Baby Crawling\n5: Balance Beam\n6:"
+      },
+      "parsed": {
+        "single": null,
+        "forward": null,
+        "reverse": null,
+        "repeat": null
+      }
+    },
+    {
+      "id": "v_BandMarching_g16_c06",
+      "frame_indices": [
+        0,
+        46,
+        93,
+        139
+      ],
+      "class_number": 6,
+      "class_name": "BandMarching",
+      "raw": {
+        "single": "5: Balance Beam",
+        "forward": "1: Apply Eye Makeup\n2: Apply Lipstick\n3: Archery\n4: Baby Crawling\n5: Balance Beam\n6:",
+        "reverse": "1: Apply Eye Makeup\n2: Apply Lipstick\n3: Archery\n4: Baby Crawling\n5: Balance Beam\n6:",
+        "repeat": "10: Balance Beam"
+      },
+      "parsed": {
+        "single": null,
+        "forward": null,
+        "reverse": null,
+        "repeat": null
+      }
+    },
+    {
+      "id": "v_BaseballPitch_g12_c01",
+      "frame_indices": [
+        0,
+        42,
+        83,
+        125
+      ],
+      "class_number": 7,
+      "class_name": "BaseballPitch",
+      "raw": {
+        "single": "1: Apply Eye Makeup\n2: Apply Lipstick\n3: Archery\n4: Baby Crawling\n5: Balance Beam\n6:",
+        "forward": "125",
+        "reverse": "1: Apply Eye Makeup\n2: Apply Lipstick\n3: Archery\n4: Baby Crawling\n5: Balance Beam\n6:",
+        "repeat": "1: Apply Eye Makeup\n2: Apply Lipstick\n3: Archery\n4: Baby Crawling\n5: Balance Beam\n6:"
+      },
+      "parsed": {
+        "single": null,
+        "forward": null,
+        "reverse": null,
+        "repeat": null
+      }
+    },
+    {
+      "id": "v_BabyCrawling_g19_c02",
+      "frame_indices": [
+        0,
+        56,
+        113,
+        169
+      ],
+      "class_number": 4,
+      "class_name": "BabyCrawling",
+      "raw": {
+        "single": "4: Balance Beam",
+        "forward": "1: Apply Eye Makeup\n2: Apply Lipstick\n3: Archery\n4: Balance Beam\n5: Band Marching\n6:",
+        "reverse": "1: Apply Eye Makeup\n2: Apply Lipstick\n3: Archery\n4: Balance Beam\n5: Band Marching\n6:",
+        "repeat": "1: Apply Eye Makeup\n2: Apply Lipstick\n3: Archery\n4: Balance Beam\n5: Baseball Pitch\n6:"
+      },
+      "parsed": {
+        "single": null,
+        "forward": null,
+        "reverse": null,
+        "repeat": null
+      }
+    },
+    {
+      "id": "v_ApplyLipstick_g04_c01",
+      "frame_indices": [
+        0,
+        32,
+        65,
+        97
+      ],
+      "class_number": 2,
+      "class_name": "ApplyLipstick",
+      "raw": {
+        "single": "1: Apply Eye Makeup\n2: Apply Lipstick\n3: Archery\n4: Baby Crawling\n5: Balance Beam\n6:",
+        "forward": "1: Apply Eye Makeup\n2: Apply Lipstick\n3: Archery\n4: Baby Crawling\n5: Balance Beam\n6:",
+        "reverse": "1: Apply Eye Makeup\n2: Apply Lipstick\n3: Archery\n4: Baby Crawling\n5: Balance Beam\n6:",
+        "repeat": "1: Apply Eye Makeup\n2: Apply Lipstick\n3: Archery\n4: Baby Crawling\n5: Balance Beam\n6:"
+      },
+      "parsed": {
+        "single": null,
+        "forward": null,
+        "reverse": null,
+        "repeat": null
+      }
+    },
+    {
+      "id": "v_BaseballPitch_g23_c01",
+      "frame_indices": [
+        0,
+        37,
+        75,
+        112
+      ],
+      "class_number": 7,
+      "class_name": "BaseballPitch",
+      "raw": {
+        "single": "4: Balance Beam",
+        "forward": "5: Balance Beam",
+        "reverse": "1: Apply Eye Makeup\n2: Apply Lipstick\n3: Archery\n4: Baby Crawling\n5: Balance Beam\n6:",
+        "repeat": "5: Balance Beam"
+      },
+      "parsed": {
+        "single": null,
+        "forward": null,
+        "reverse": null,
+        "repeat": null
+      }
+    },
+    {
+      "id": "v_BabyCrawling_g19_c04",
+      "frame_indices": [
+        0,
+        48,
+        95,
+        143
+      ],
+      "class_number": 4,
+      "class_name": "BabyCrawling",
+      "raw": {
+        "single": "4: Baby Crawling\n\nAnswer: 4.",
+        "forward": "5: Balance Beam",
+        "reverse": "1: Apply Eye Makeup\n2: Apply Lipstick\n3: Archery\n4: Baby Crawling\n5: Balance Beam\n6:",
+        "repeat": "5: Balance Beam"
+      },
+      "parsed": {
+        "single": null,
+        "forward": null,
+        "reverse": null,
+        "repeat": null
+      }
+    },
+    {
+      "id": "v_BasketballDunk_g16_c06",
+      "frame_indices": [
+        0,
+        25,
+        50,
+        75
+      ],
+      "class_number": 9,
+      "class_name": "BasketballDunk",
+      "raw": {
+        "single": "55\nAnswer: 10.",
+        "forward": "10:00",
+        "reverse": "1: Apply Eye Makeup\n2: Apply Lipstick\n3: Archery\n4: Baby Crawling\n5: Balance Beam\n6:",
+        "repeat": "10: Basketball Dunk"
+      },
+      "parsed": {
+        "single": null,
+        "forward": null,
+        "reverse": null,
+        "repeat": null
+      }
+    },
+    {
+      "id": "v_Archery_g18_c02",
+      "frame_indices": [
+        0,
+        97,
+        193,
+        290
+      ],
+      "class_number": 3,
+      "class_name": "Archery",
+      "raw": {
+        "single": "4: Balance Beam",
+        "forward": "1: Apply Eye Makeup\n2: Apply Lipstick\n3: Archery\n4: Baby Crawling\n5: Balance Beam\n6:",
+        "reverse": "1: Apply Eye Makeup\n2: Apply Lipstick\n3: Archery\n4: Baby Crawling\n5: Balance Beam\n6:",
+        "repeat": "1: Apply Eye Makeup\n2: Apply Lipstick\n3: Archery\n4: Balance Beam\n5: Band Marching\n6:"
+      },
+      "parsed": {
+        "single": null,
+        "forward": null,
+        "reverse": null,
+        "repeat": null
+      }
+    },
+    {
+      "id": "v_Basketball_g13_c02",
+      "frame_indices": [
+        0,
+        108,
+        215,
+        323
+      ],
+      "class_number": 8,
+      "class_name": "Basketball",
+      "raw": {
+        "single": "1: Apply Eye Makeup\n2: Apply Lipstick\n3: Archery\n4: Baby Crawling\n5: Balance Beam\n6:",
+        "forward": "1: Apply Eye Makeup\n2: Apply Lipstick\n3: Archery\n4: Baby Crawling\n5: Balance Beam\n6:",
+        "reverse": "1: Apply Eye Makeup\n2: Apply Lipstick\n3: Archery\n4: Baby Crawling\n5: Balance Beam\n6:",
+        "repeat": "1: Apply Eye Makeup\n2: Apply Lipstick\n3: Archery\n4: Baby Crawling\n5: Balance Beam\n6:"
+      },
+      "parsed": {
+        "single": null,
+        "forward": null,
+        "reverse": null,
+        "repeat": null
+      }
+    }
+  ],
+  "classes": [
+    "ApplyEyeMakeup",
+    "ApplyLipstick",
+    "Archery",
+    "BabyCrawling",
+    "BalanceBeam",
+    "BandMarching",
+    "BaseballPitch",
+    "Basketball",
+    "BasketballDunk",
+    "BenchPress"
+  ],
+  "question": "What action is shown in the image sequence? Answer with the class number only. 1: Apply Eye Makeup | 2: Apply Lipstick | 3: Archery | 4: Baby Crawling | 5: Balance Beam | 6: Band Marching | 7: Baseball Pitch | 8: Basketball | 9: Basketball Dunk | 10: Bench Press"
+}

@@ -1,0 +1,769 @@
+{
+  "samples": [
+    {
+      "id": "train-7208-d7752c2c671a",
+      "input_size": [
+        800,
+        557
+      ],
+      "bounded_size": [
+        512,
+        356
+      ],
+      "pixel_values": [
+        1,
+        1,
+        3,
+        512,
+        512
+      ],
+      "visual_tokens": 64,
+      "nonvisual_tokens": 48,
+      "target_tokens": 7
+    },
+    {
+      "id": "train-184-f3dc90b39efd",
+      "input_size": [
+        310,
+        373
+      ],
+      "bounded_size": [
+        310,
+        373
+      ],
+      "pixel_values": [
+        1,
+        1,
+        3,
+        512,
+        512
+      ],
+      "visual_tokens": 64,
+      "nonvisual_tokens": 36,
+      "target_tokens": 5
+    },
+    {
+      "id": "train-7772-70dc4b5d033f",
+      "input_size": [
+        800,
+        986
+      ],
+      "bounded_size": [
+        415,
+        512
+      ],
+      "pixel_values": [
+        1,
+        1,
+        3,
+        512,
+        512
+      ],
+      "visual_tokens": 64,
+      "nonvisual_tokens": 51,
+      "target_tokens": 9
+    }
+  ],
+  "phase_shapes": {
+    "vision_out": [
+      1,
+      1024,
+      768
+    ],
+    "connector_out": [
+      1,
+      64,
+      576
+    ],
+    "language_in": [
+      1,
+      112,
+      576
+    ],
+    "language_logits": [
+      1,
+      112,
+      49280
+    ],
+    "vision_requires_grad": false,
+    "connector_requires_grad": true,
+    "gradient_norms": {
+      "connector": 30.752649307250977
+    },
+    "language_parameter_gradients": 0
+  },
+  "tokens": [
+    {
+      "position": 0,
+      "token": "<|im_start|>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 1,
+      "token": "User",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 2,
+      "token": ":",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 3,
+      "token": "<fake_token_around_image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 4,
+      "token": "<global-img>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 5,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 6,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 7,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 8,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 9,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 10,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 11,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 12,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 13,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 14,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 15,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 16,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 17,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 18,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 19,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 20,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 21,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 22,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 23,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 24,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 25,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 26,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 27,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 28,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 29,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 30,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 31,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 32,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 33,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 34,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 35,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 36,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 37,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 38,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 39,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 40,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 41,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 42,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 43,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 44,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 45,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 46,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 47,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 48,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 49,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 50,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 51,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 52,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 53,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 54,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 55,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 56,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 57,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 58,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 59,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 60,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 61,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 62,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 63,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 64,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 65,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 66,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 67,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 68,
+      "token": "<image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 69,
+      "token": "<fake_token_around_image>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 70,
+      "token": "Answer",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 71,
+      "token": "Ġwith",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 72,
+      "token": "Ġonly",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 73,
+      "token": "Ġthe",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 74,
+      "token": "Ġresult",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 75,
+      "token": ",",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 76,
+      "token": "Ġwithout",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 77,
+      "token": "Ġexplanation",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 78,
+      "token": ".",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 79,
+      "token": "ĠQuestion",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 80,
+      "token": ":",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 81,
+      "token": "ĠWhat",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 82,
+      "token": "Ġis",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 83,
+      "token": "Ġthe",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 84,
+      "token": "Ġglobal",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 85,
+      "token": "Ġdemand",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 86,
+      "token": "Ġfor",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 87,
+      "token": "Ġpot",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 88,
+      "token": "ash",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 89,
+      "token": "Ġfertilizers",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 90,
+      "token": "Ġexpected",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 91,
+      "token": "Ġto",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 92,
+      "token": "Ġreach",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 93,
+      "token": "Ġin",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 94,
+      "token": "Ġ",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 95,
+      "token": "2",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 96,
+      "token": "0",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 97,
+      "token": "2",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 98,
+      "token": "4",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 99,
+      "token": "?",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 100,
+      "token": "<end_of_utterance>",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 101,
+      "token": "Ċ",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 102,
+      "token": "Ass",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 103,
+      "token": "istant",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 104,
+      "token": ":",
+      "label": -100,
+      "target": false
+    },
+    {
+      "position": 105,
+      "token": "Ġ",
+      "label": 216,
+      "target": true
+    },
+    {
+      "position": 106,
+      "token": "4",
+      "label": 36,
+      "target": true
+    },
+    {
+      "position": 107,
+      "token": "4",
+      "label": 36,
+      "target": true
+    },
+    {
+      "position": 108,
+      "token": ".",
+      "label": 30,
+      "target": true
+    },
+    {
+      "position": 109,
+      "token": "2",
+      "label": 34,
+      "target": true
+    },
+    {
+      "position": 110,
+      "token": "<end_of_utterance>",
+      "label": 49279,
+      "target": true
+    },
+    {
+      "position": 111,
+      "token": "Ċ",
+      "label": 198,
+      "target": true
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "head_lr": 0.003,
+  "encoder_lr": 2e-05,
+  "metrics": {
+    "DINOv2_head": {
+      "accuracy": 0.9162162162162162,
+      "macro_recall": 0.9162162099335645
+    },
+    "DINOv2_last2": {
+      "accuracy": 0.8729729729729729,
+      "macro_recall": 0.872972967656883
+    }
+  },
+  "selection": {
+    "DINOv2_head": {
+      "step": 24,
+      "batch_loss": 0.041332684457302094,
+      "head_grad_norm": 0.8116800785064697,
+      "encoder_grad_norm": 0.0,
+      "val_loss": 0.3233407437801361,
+      "val_accuracy": 0.8945946097373962,
+      "parameters": 14245,
+      "mean_head_grad": 1.0420837229078945,
+      "mean_encoder_grad": 0.0,
+      "first_block_max_abs_delta": 0.0
+    },
+    "DINOv2_last2": {
+      "step": 72,
+      "batch_loss": 0.24983280897140503,
+      "head_grad_norm": 3.1275172233581543,
+      "encoder_grad_norm": 25.531095504760742,
+      "val_loss": 0.4034018814563751,
+      "val_accuracy": 0.8810811042785645,
+      "parameters": 3565477,
+      "mean_head_grad": 1.7440932939449947,
+      "mean_encoder_grad": 18.169605391720932,
+      "first_block_max_abs_delta": 0.0
+    }
+  },
+  "bootstrap": {
+    "delta_accuracy": -0.043243243243243246,
+    "lower": -0.07567567567567568,
+    "upper": -0.013513513513513514,
+    "n_resamples": 2000,
+    "last2_corrects": 11,
+    "last2_breaks": 27
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "seed": 17,
+  "base_model": "HuggingFaceTB/SmolVLM-256M-Instruct",
+  "base_revision": "d039ab0d4b9311b617e8ffec1d06c8464364aeb3",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4060 Ti",
+  "dtype": "torch.bfloat16",
+  "data": {
+    "dataset": "HuggingFaceM4/ChartQA",
+    "revision": "b605b6e08b57faf4359aeb2fe6a3ca595f99b6c5",
+    "shuffle_seed": 17,
+    "buffer_size": 256,
+    "question_type_sampling": "equal quotas, deterministic stream order"
+  },
+  "splits": {
+    "train": {
+      "machine": 400,
+      "human": 400
+    },
+    "val": {
+      "machine": 80,
+      "human": 80
+    },
+    "test": {
+      "human": 80,
+      "machine": 80
+    }
+  },
+  "image_splitting": false,
+  "longest_side": 512,
+  "max_new_tokens": 32,
+  "do_sample": false,
+  "micro_batch": 1,
+  "updates_per_trial": 40,
+  "learning_rates": [
+    0.0002,
+    0.0006
+  ],
+  "gradient_accumulation": 20,
+  "validation_for_selection": 160,
+  "inference_batch": 8,
+  "lora": {
+    "r": 8,
+    "alpha": 16,
+    "projections": [
+      "q_proj",
+      "v_proj"
+    ]
+  },
+  "question_template": "Answer with only the result, without explanation. Question: "
+}

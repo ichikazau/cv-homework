@@ -1,0 +1,219 @@
+{
+  "detr": {
+    "image": "PennPed00043",
+    "target": 2,
+    "query": 98,
+    "score": 0.9990963935852051,
+    "box_iou": 0.9655056595802307,
+    "query_embedding_shape": [
+      100,
+      256
+    ]
+  },
+  "sam": {
+    "image": "PennPed00043",
+    "original_box": [
+      188.0,
+      46.0,
+      297.0,
+      334.0
+    ],
+    "scaled_box": [
+      401.0666809082031,
+      98.07303619384766,
+      633.5999755859375,
+      712.0955200195312
+    ],
+    "embedding_shape": [
+      1,
+      256,
+      64,
+      64
+    ],
+    "input_boxes_shape": [
+      1,
+      5,
+      4
+    ],
+    "prompt_shape": [
+      1,
+      5,
+      2,
+      256
+    ],
+    "low_resolution_shape": [
+      1,
+      5,
+      1,
+      256,
+      256
+    ]
+  },
+  "sam_shift_example": {
+    "image": "FudanPed00070",
+    "instance": 1,
+    "iou_exact": 0.8916276693344116,
+    "iou_shifted": 0.0034139270428568125
+  },
+  "grounding_dino": {
+    "a person.": {
+      "image": "PennPed00043",
+      "tokens": [
+        "[CLS]",
+        "a",
+        "person",
+        ".",
+        "[SEP]"
+      ],
+      "logits_shape": [
+        1,
+        900,
+        256
+      ],
+      "contrastive_head": "GroundingDinoContrastiveEmbedding"
+    },
+    "a pedestrian.": {
+      "image": "PennPed00043",
+      "tokens": [
+        "[CLS]",
+        "a",
+        "pedestrian",
+        ".",
+        "[SEP]"
+      ],
+      "logits_shape": [
+        1,
+        900,
+        256
+      ],
+      "contrastive_head": "GroundingDinoContrastiveEmbedding"
+    }
+  },
+  "mask2former": {
+    "image": "PennPed00043",
+    "query_embeddings": [
+      100,
+      256
+    ],
+    "class_queries_logits": [
+      1,
+      100,
+      81
+    ],
+    "masks_queries_logits": [
+      1,
+      100,
+      96,
+      96
+    ],
+    "person_segments": [
+      0.969562,
+      0.972864,
+      0.962642,
+      0.948727,
+      0.961759,
+      0.937755,
+      0.952222,
+      0.890044,
+      0.777613
+    ]
+  },
+  "test_detection_omissions": [
+    {
+      "id": "FudanPed00058",
+      "instance": 6,
+      "cause": "подходящая рамка ниже порога",
+      "max_iou_all": 0.5055138468742371,
+      "max_iou_above_threshold": 0.3733173906803131,
+      "score_of_best_iou": 0.664861261844635
+    },
+    {
+      "id": "FudanPed00058",
+      "instance": 7,
+      "cause": "подходящая рамка ниже порога",
+      "max_iou_all": 0.5657505989074707,
+      "max_iou_above_threshold": 0.4568137228488922,
+      "score_of_best_iou": 0.1171695813536644
+    }
+  ],
+  "error_examples": {
+    "Пропуск детектора": [],
+    "Локализация или конкуренция": [],
+    "Ошибка маски при верной рамке": [
+      {
+        "image": "PennPed00002",
+        "description": "объект 6, IoU рамки 0.874, IoU маски 0.191"
+      }
+    ],
+    "Лишняя маска": [
+      {
+        "image": "PennPed00043",
+        "description": "предложение 1, score 0.950, max IoU маски 0.000"
+      },
+      {
+        "image": "PennPed00043",
+        "description": "предложение 2, score 0.915, max IoU маски 0.000"
+      },
+      {
+        "image": "PennPed00043",
+        "description": "предложение 3, score 0.704, max IoU маски 0.000"
+      },
+      {
+        "image": "PennPed00043",
+        "description": "предложение 6, score 0.760, max IoU маски 0.000"
+      },
+      {
+        "image": "PennPed00031",
+        "description": "предложение 1, score 0.779, max IoU маски 0.000"
+      },
+      {
+        "image": "PennPed00031",
+        "description": "предложение 2, score 0.900, max IoU маски 0.744"
+      },
+      {
+        "image": "FudanPed00025",
+        "description": "предложение 3, score 0.972, max IoU маски 0.000"
+      },
+      {
+        "image": "PennPed00005",
+        "description": "предложение 2, score 0.802, max IoU маски 0.266"
+      },
+      {
+        "image": "PennPed00005",
+        "description": "предложение 6, score 0.716, max IoU маски 0.895"
+      },
+      {
+        "image": "PennPed00002",
+        "description": "предложение 9, score 0.945, max IoU маски 0.004"
+      },
+      {
+        "image": "PennPed00002",
+        "description": "предложение 2, score 0.976, max IoU маски 0.002"
+      },
+      {
+        "image": "PennPed00002",
+        "description": "предложение 5, score 0.873, max IoU маски 0.000"
+      },
+      {
+        "image": "PennPed00002",
+        "description": "предложение 8, score 0.970, max IoU маски 0.191"
+      },
+      {
+        "image": "PennPed00033",
+        "description": "предложение 1, score 0.907, max IoU маски 0.015"
+      },
+      {
+        "image": "PennPed00033",
+        "description": "предложение 2, score 0.921, max IoU маски 0.000"
+      },
+      {
+        "image": "PennPed00033",
+        "description": "предложение 4, score 0.956, max IoU маски 0.000"
+      },
+      {
+        "image": "PennPed00033",
+        "description": "предложение 6, score 0.971, max IoU маски 0.000"
+      }
+    ]
+  }
+}

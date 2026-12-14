@@ -1,0 +1,318 @@
+{
+  "probes": {
+    "DINOv2_5": {
+      "accuracy": 0.845945945945946,
+      "macro_recall": 0.8459459422407923
+    },
+    "DINOv2_20": {
+      "accuracy": 0.9297297297297298,
+      "macro_recall": 0.9297297210306734
+    },
+    "CLIP_5": {
+      "accuracy": 0.6864864864864865,
+      "macro_recall": 0.6864864864462131
+    },
+    "CLIP_20": {
+      "accuracy": 0.8351351351351352,
+      "macro_recall": 0.8351351304634197
+    }
+  },
+  "probe_selection": {
+    "DINOv2_5": {
+      "lr": 0.003,
+      "parameters": 14245,
+      "step": 150,
+      "train_loss": 0.005459456704556942,
+      "train_accuracy": 1.0,
+      "val_loss": 0.41408807039260864,
+      "val_accuracy": 0.870270311832428
+    },
+    "DINOv2_20": {
+      "lr": 0.003,
+      "parameters": 14245,
+      "step": 120,
+      "train_loss": 0.030225500464439392,
+      "train_accuracy": 1.0,
+      "val_loss": 0.2618144750595093,
+      "val_accuracy": 0.9270270466804504
+    },
+    "CLIP_5": {
+      "lr": 0.01,
+      "parameters": 18981,
+      "step": 120,
+      "train_loss": 0.0030427686870098114,
+      "train_accuracy": 1.0,
+      "val_loss": 0.8157954216003418,
+      "val_accuracy": 0.7297297716140747
+    },
+    "CLIP_20": {
+      "lr": 0.01,
+      "parameters": 18981,
+      "step": 180,
+      "train_loss": 0.012991405092179775,
+      "train_accuracy": 1.0,
+      "val_loss": 0.3777288496494293,
+      "val_accuracy": 0.8945946097373962
+    }
+  },
+  "continuation": {
+    "DINOv2_head": {
+      "accuracy": 0.927027027027027,
+      "macro_recall": 0.9270270192945326
+    },
+    "DINOv2_last2": {
+      "accuracy": 0.9351351351351351,
+      "macro_recall": 0.9351351293357643
+    }
+  },
+  "continuation_selection": {
+    "DINOv2_head": {
+      "step": 72,
+      "batch_loss": 0.042289480566978455,
+      "head_grad_norm": 0.7908031344413757,
+      "encoder_grad_norm": 0.0,
+      "val_loss": 0.25835588574409485,
+      "val_accuracy": 0.9216216206550598,
+      "parameters": 14245,
+      "mean_head_grad": 0.45969801396131516,
+      "mean_encoder_grad": 0.0,
+      "first_block_max_abs_delta": 0.0
+    },
+    "DINOv2_last2": {
+      "step": 48,
+      "batch_loss": 0.016472073271870613,
+      "head_grad_norm": 0.3097460865974426,
+      "encoder_grad_norm": 3.134004831314087,
+      "val_loss": 0.2584758996963501,
+      "val_accuracy": 0.916216254234314,
+      "parameters": 3565477,
+      "mean_head_grad": 0.47662991114581627,
+      "mean_encoder_grad": 4.506079404304425,
+      "first_block_max_abs_delta": 0.0
+    }
+  },
+  "masking": {
+    "DINOv2_5": {
+      "original": {
+        "accuracy": 0.845945945945946,
+        "macro_recall": 0.8459459422407923,
+        "changed_fraction": 0.0
+      },
+      "object_only": {
+        "accuracy": 0.8432432432432433,
+        "macro_recall": 0.843243238088247,
+        "changed_fraction": 0.05405405405405406
+      },
+      "background_only": {
+        "accuracy": 0.08648648648648649,
+        "macro_recall": 0.08648648817796965,
+        "changed_fraction": 0.918918918918919
+      }
+    },
+    "DINOv2_20": {
+      "original": {
+        "accuracy": 0.9297297297297298,
+        "macro_recall": 0.9297297210306734,
+        "changed_fraction": 0.0
+      },
+      "object_only": {
+        "accuracy": 0.9324324324324325,
+        "macro_recall": 0.932432425988687,
+        "changed_fraction": 0.024324324324324326
+      },
+      "background_only": {
+        "accuracy": 0.07027027027027027,
+        "macro_recall": 0.07027027151874594,
+        "changed_fraction": 0.9324324324324325
+      }
+    },
+    "CLIP_5": {
+      "original": {
+        "accuracy": 0.6864864864864865,
+        "macro_recall": 0.6864864864462131,
+        "changed_fraction": 0.0
+      },
+      "object_only": {
+        "accuracy": 0.6189189189189189,
+        "macro_recall": 0.6189189204895819,
+        "changed_fraction": 0.32432432432432434
+      },
+      "background_only": {
+        "accuracy": 0.062162162162162166,
+        "macro_recall": 0.06216216268571648,
+        "changed_fraction": 0.918918918918919
+      }
+    },
+    "CLIP_20": {
+      "original": {
+        "accuracy": 0.8351351351351352,
+        "macro_recall": 0.8351351304634197,
+        "changed_fraction": 0.0
+      },
+      "object_only": {
+        "accuracy": 0.7810810810810811,
+        "macro_recall": 0.7810810796312384,
+        "changed_fraction": 0.1945945945945946
+      },
+      "background_only": {
+        "accuracy": 0.06756756756756757,
+        "macro_recall": 0.06756756857440278,
+        "changed_fraction": 0.9108108108108108
+      }
+    },
+    "DINOv2_head": {
+      "original": {
+        "accuracy": 0.927027027027027,
+        "macro_recall": 0.9270270192945326,
+        "changed_fraction": 0.0
+      },
+      "object_only": {
+        "accuracy": 0.9243243243243243,
+        "macro_recall": 0.924324319169328,
+        "changed_fraction": 0.024324324324324326
+      },
+      "background_only": {
+        "accuracy": 0.06486486486486487,
+        "macro_recall": 0.06486486623416075,
+        "changed_fraction": 0.9378378378378378
+      }
+    },
+    "DINOv2_last2": {
+      "original": {
+        "accuracy": 0.9351351351351351,
+        "macro_recall": 0.9351351293357643,
+        "changed_fraction": 0.0
+      },
+      "object_only": {
+        "accuracy": 0.9297297297297298,
+        "macro_recall": 0.9297297226416098,
+        "changed_fraction": 0.021621621621621623
+      },
+      "background_only": {
+        "accuracy": 0.07567567567567568,
+        "macro_recall": 0.07567567740743225,
+        "changed_fraction": 0.927027027027027
+      }
+    }
+  },
+  "bootstrap": {
+    "delta_accuracy": 0.008108108108108109,
+    "lower": -0.002702702702702703,
+    "upper": 0.021621621621621623,
+    "n_resamples": 2000,
+    "last2_corrects": 4,
+    "last2_breaks": 1
+  },
+  "mask_examples": [
+    {
+      "id": "Sphynx_213",
+      "truth": "Sphynx",
+      "background_fraction": 0.8724,
+      "original": "chihuahua",
+      "object_only": "Sphynx",
+      "background_only": "Russian_Blue"
+    },
+    {
+      "id": "Persian_5",
+      "truth": "Persian",
+      "background_fraction": 0.5044003115264798,
+      "original": "Persian",
+      "object_only": "Maine_Coon",
+      "background_only": "staffordshire_bull_terrier"
+    },
+    {
+      "id": "great_pyrenees_5",
+      "truth": "great_pyrenees",
+      "background_fraction": 0.6822642642642642,
+      "original": "great_pyrenees",
+      "object_only": "great_pyrenees",
+      "background_only": "beagle"
+    },
+    {
+      "id": "american_pit_bull_terrier_58",
+      "truth": "american_pit_bull_terrier",
+      "background_fraction": 0.162864,
+      "original": "staffordshire_bull_terrier",
+      "object_only": "staffordshire_bull_terrier",
+      "background_only": "american_pit_bull_terrier"
+    },
+    {
+      "id": "Russian_Blue_72",
+      "truth": "Russian_Blue",
+      "background_fraction": 0.3275146666666667,
+      "original": "British_Shorthair",
+      "object_only": "British_Shorthair",
+      "background_only": "Bombay"
+    },
+    {
+      "id": "samoyed_49",
+      "truth": "samoyed",
+      "background_fraction": 0.5897357357357358,
+      "original": "samoyed",
+      "object_only": "samoyed",
+      "background_only": "samoyed"
+    }
+  ],
+  "confusion_examples": [
+    {
+      "pair": [
+        "Birman",
+        "Ragdoll"
+      ],
+      "id": "Ragdoll_219",
+      "truth": "Ragdoll",
+      "head": "Birman",
+      "last2": "Ragdoll"
+    },
+    {
+      "pair": [
+        "Birman",
+        "Ragdoll"
+      ],
+      "id": "Birman_99",
+      "truth": "Birman",
+      "head": "Ragdoll",
+      "last2": "Ragdoll"
+    },
+    {
+      "pair": [
+        "american_pit_bull_terrier",
+        "staffordshire_bull_terrier"
+      ],
+      "id": "staffordshire_bull_terrier_53",
+      "truth": "staffordshire_bull_terrier",
+      "head": "american_pit_bull_terrier",
+      "last2": "american_pit_bull_terrier"
+    },
+    {
+      "pair": [
+        "american_pit_bull_terrier",
+        "staffordshire_bull_terrier"
+      ],
+      "id": "american_pit_bull_terrier_98",
+      "truth": "american_pit_bull_terrier",
+      "head": "staffordshire_bull_terrier",
+      "last2": "staffordshire_bull_terrier"
+    },
+    {
+      "pair": [
+        "basset_hound",
+        "beagle"
+      ],
+      "id": "beagle_28",
+      "truth": "beagle",
+      "head": "basset_hound",
+      "last2": "basset_hound"
+    },
+    {
+      "pair": [
+        "basset_hound",
+        "beagle"
+      ],
+      "id": "basset_hound_197",
+      "truth": "basset_hound",
+      "head": "beagle",
+      "last2": "beagle"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+﻿experiment,model,video,true,condition,base,transformed,p_true_base,p_true_new,l1_delta
+Опорный кадр,single,v_BaseballPitch_g07_c02,BaseballPitch,repeat,BaseballPitch,BaseballPitch,0.9509745240211487,0.9509745240211487,0.0
+Несколько наблюдений,mean,v_BalanceBeam_g10_c04,BalanceBeam,repeat,BalanceBeam,Basketball,0.12021031975746155,0.10362818837165833,0.09450701624155045
+Порядок кадров в GRU,gru,v_ApplyLipstick_g21_c01,ApplyLipstick,reverse,ApplyLipstick,ApplyLipstick,0.8228979110717773,0.5235817432403564,0.5998767614364624
+Порядок кадров в VideoMAE,videomae,v_ApplyEyeMakeup_g05_c02,ApplyEyeMakeup,reverse,ApplyEyeMakeup,ApplyEyeMakeup,0.9001683592796326,0.953874945640564,0.10741330683231354
